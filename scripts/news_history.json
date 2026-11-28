@@ -1,19 +1,6 @@
 {
   "entries": [
     {
-      "title": "Nvidia Reports Record Q3 2027 Earnings as AI Chip Demand Fuels Over 150% Revenue Growth",
-      "urls": [
-        "https://en.wikipedia.org/wiki/Nvidia",
-        "https://cnbc.com/2026/11/17/nvidia-nvda-earnings-report-q3-2027.html",
-        "https://theverge.com/ai-artificial-intelligence/1036549/nvidia-amd-earnings-fall-2026-chips-pause-frontier-models",
-        "https://www.nvidia.com/en-in",
-        "https://nvidianews.nvidia.com",
-        "https://www.benzinga.com/markets/tech/26/11/63315070/nvidia-china-chip-stock-fallout",
-        "https://cnbc.com/2026/11/13/nvidia-ceo-exit-amd-broadcom-and-ai-trade-fallout-.html"
-      ],
-      "date": "2026-11-18T22:02:07.491501+00:00"
-    },
-    {
       "title": "India Faces Below‑Average Monsoon as El Nino Threatens Crop Yields in 2026",
       "urls": [
         "https://www.newindianexpress.com/india/2026/Oct/31/imd-predicts-warmer-and-drier-november-across-india-weaker-north-east-monsoon",
@@ -5424,7 +5411,15 @@
         "https://drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/27-11-2026"
       ],
       "date": "2026-11-28T21:33:12.466454+00:00"
+    },
+    {
+      "title": "Meta Launches Muse Wonder AI Model to Test User Willingness to Pay",
+      "urls": [
+        "https://www.cnbc.com/2026/10/12/meta-muse-wonder-ai-model-agent.html",
+        "https://www.theguardian.com/technology/2026/aug/10/mark-zuckerberg-superintelligent-ai-essay-meta"
+      ],
+      "date": "2026-11-28T22:03:32.596835+00:00"
     }
   ],
-  "lastUpdated": "2026-11-28T21:33:12.466534+00:00"
+  "lastUpdated": "2026-11-28T22:03:32.596902+00:00"
 }
