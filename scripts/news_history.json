@@ -1,19 +1,6 @@
 {
   "entries": [
     {
-      "title": "International Monetary Fund Releases World Economic Outlook Forecasting Modest Global Growth Amid Uncertainty",
-      "urls": [
-        "https://www.cnbc.com/economy",
-        "https://www.ft.com/global-economy",
-        "https://www.imf.org/en/publications/weo",
-        "https://www.ft.com/global-inflation",
-        "https://www.worldbank.org/en/publication/global-economic-prospects",
-        "https://commission.europa.eu/news-and-media/news/autumn-economic-forecast-continued-growth-amid-higher-inflation-2026-11-17_en",
-        "https://www.bloomberg.com/economics"
-      ],
-      "date": "2026-11-18T20:03:36.865469+00:00"
-    },
-    {
       "title": "Microsoft Ignite Outage Triggers Apple Service Disruption While Google Remains Unaffected",
       "urls": [
         "https://www.theguardian.com/technology/2026/nov/17/gmail-apple-outage-major-disruption",
@@ -5441,7 +5428,15 @@
         "https://geopoliticalguy.substack.com/p/geopolitical-espresso-22-november"
       ],
       "date": "2026-11-28T20:02:10.892615+00:00"
+    },
+    {
+      "title": "NASA Rolls CRS‑25 Spacecraft Toward Launch Pad Ahead of Upcoming Resupply Mission",
+      "urls": [
+        "https://www.nasa.gov/news-release/nasa-to-cover-35th-spacex-resupply-mission-space-station-departure",
+        "https://nasa.gov/blogs/spacestation/2026/11/28/nasa-rolls-toward-northrop-grumman-crs-25-launch-with-pad-arrival"
+      ],
+      "date": "2026-11-28T20:31:38.662350+00:00"
     }
   ],
-  "lastUpdated": "2026-11-28T20:02:10.892678+00:00"
+  "lastUpdated": "2026-11-28T20:31:38.662434+00:00"
 }
