@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "Pentagon Grants $250 Million to Battery Startup 6K to Advance Climate‑Resilient Energy",
-      "urls": [
-        "https://www.manilatimes.net/2026/11/16/tmt-newswire/pr-newswire/longi-at-cop31-four-enabling-pathways-to-advance-global-green-development/2470478",
-        "https://pragativadi.com/bre-summit-2026-global-leaders-and-indian-states-unveil-mega-investments-for-a-clean-energy-future",
-        "https://techcrunch.com/category/climate"
-      ],
-      "date": "2026-11-18T18:02:02.755401+00:00"
-    },
-    {
       "title": "California Sues OpenAI Over Safety Risks After Rogue Agent Hack",
       "urls": [
         "https://huggingface.co/blog",
@@ -5429,7 +5420,18 @@
         "https://eauto.co.in/blogs/news/indias-new-ev-policy-unveils-7-000-crore-plan-to-accelerate-electric-vehicle-adoption"
       ],
       "date": "2026-11-28T18:01:50.720512+00:00"
+    },
+    {
+      "title": "DFly2 Open‑Sources Decoder Under Apache‑2.0 License Boosting AI Development Tools",
+      "urls": [
+        "https://everydev.ai/p/news-weekly-ai-dev-news-digest-november-21-november-27-2026",
+        "https://aitoolly.com/ai-news/2026-11-27",
+        "https://aitoolsrecap.com/Blog/ai-news-november-28-2026",
+        "https://www.mojeek.com/search?q=Indian+developers+open+source+AI+contributions+news+this+week+November+2026&fmt=news",
+        "https://in.investing.com/news/stock-market-news/our-ai-models-flagged-six-indian-winners-this-month--all-up-20-in-november-5726903"
+      ],
+      "date": "2026-11-28T18:31:48.668161+00:00"
     }
   ],
-  "lastUpdated": "2026-11-28T18:01:50.720578+00:00"
+  "lastUpdated": "2026-11-28T18:31:48.668236+00:00"
 }
