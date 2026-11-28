@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "India Faces Below‑Average Monsoon as El Nino Threatens Crop Yields in 2026",
-      "urls": [
-        "https://www.newindianexpress.com/india/2026/Oct/31/imd-predicts-warmer-and-drier-november-across-india-weaker-north-east-monsoon",
-        "https://www.reuters.com/business/environment/how-el-nino-driven-weaker-monsoon-rains-could-impact-india-2026-04-16",
-        "https://www.dtnpf.com/agriculture/web/ag/blogs/ag-weather-forum/blog-post/2026/08/27/erratic-monsoon-challenges-indias",
-        "https://en.wikipedia.org/wiki/Agriculture_in_India",
-        "https://malaiindiancuisine.com"
-      ],
-      "date": "2026-11-18T22:32:03.626792+00:00"
-    },
-    {
       "title": "NVIDIA Launches Nemotron 3.5 Transcribe Open Speech Model for Forty‑Language Transcription",
       "urls": [
         "https://www.marktechpost.com/2026/10/28/nvidia-nemotron-3-5-transcribe-open-speech-llm",
@@ -5428,7 +5417,15 @@
         "https://timesofindia.indiatimes.com/science/a-super-el-nio-is-brewing-what-it-could-mean-for-indias-winter-and-summer-of-2027/articleshow/134919221.cms"
       ],
       "date": "2026-11-28T22:31:45.480392+00:00"
+    },
+    {
+      "title": "Notable Releases The tracker highlighted several high‑profile vendors whose standout models added new capabilities such as advanced language understanding and",
+      "urls": [
+        "https://af.net/realtime/ai-model-releases-november-2026",
+        "https://local-ai-zone.github.io/blog/November_2026_AI_Model_Updates.html"
+      ],
+      "date": "2026-11-28T23:01:52.648024+00:00"
     }
   ],
-  "lastUpdated": "2026-11-28T22:31:45.480466+00:00"
+  "lastUpdated": "2026-11-28T23:01:52.648082+00:00"
 }
