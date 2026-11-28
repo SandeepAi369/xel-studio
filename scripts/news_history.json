@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "NVIDIA Launches Nemotron 3.5 Transcribe Open Speech Model for Forty‑Language Transcription",
-      "urls": [
-        "https://www.marktechpost.com/2026/10/28/nvidia-nemotron-3-5-transcribe-open-speech-llm",
-        "https://pizza51.com",
-        "https://www.yelp.com/search?cflt=pizza&find_loc=Olathe%2C+KS&msockid=0bae53d2312b608b08f64bc730206131",
-        "https://www.pizzahut.com?msockid=0bae53d2312b608b08f64bc730206131",
-        "https://www.tripadvisor.com/Restaurants-g38954-c31-Olathe_Kansas.html"
-      ],
-      "date": "2026-11-18T23:02:08.762395+00:00"
-    },
-    {
       "title": "Hugo Robot Gains Expanded FDA Clearance for General Surgery Applications",
       "urls": [
         "https://news.mit.edu/topic/health",
@@ -5425,7 +5414,23 @@
         "https://local-ai-zone.github.io/blog/November_2026_AI_Model_Updates.html"
       ],
       "date": "2026-11-28T23:01:52.648024+00:00"
+    },
+    {
+      "title": "AIIMS Delhi Performs First Robotic Deep Brain Stimulation Surgery, Expanding Precision Neuroscience",
+      "urls": [
+        "https://rediff.com/news/report/aiims-delhi-performs-indias-first-robotic-dbs-for-parkinsons/20261128.htm",
+        "https://timesofindia.indiatimes.com/health/aiims-creates-medical-history-with-indias-first-fetal-spine-surgery-repairing-an-unborn-babys-defect-at-25-weeks-of-pregnancy/articleshow/135859531.cms",
+        "https://freejobalert.com/articles/aiims-new-delhi-project-research-scientist-ii-recruitment-2026-3085578",
+        "https://timesofindia.indiatimes.com/education/news/aiims-paramedical-2026-admit-card-released-at-aiimsexams-ac-in-direct-link-and-download-steps/articleshow/132044673.cms",
+        "https://timesofindia.indiatimes.com/education/news/aiims-paramedical-admit-card-2026-expected-today-at-aiimsexams-ac-in-heres-how-to-download/articleshow/132034813.cms",
+        "https://timesofindia.indiatimes.com/education/news/aiims-delhi-rotary-international-join-hands-to-set-up-centre-of-excellence-in-burns-and-reconstructive-surgery/articleshow/136245759.cms",
+        "https://aiims.edu/index.php?option=com_content&view=article&id=777&Itemid=975&lang=en",
+        "https://www.freejobalert.com/articles/aiims-gorakhpur-project-research-scientist-ii-recruitment-2026-3083730",
+        "https://ddnews.gov.in/tag/aiims-delhi-medical-breakthrough-2026",
+        "https://indianexpress.com/article/health-wellness/hope-for-alzheimers-early-diagnosis-why-aiims-blood-test-could-be-a-gamechanger-9445783"
+      ],
+      "date": "2026-11-28T23:31:46.675128+00:00"
     }
   ],
-  "lastUpdated": "2026-11-28T23:01:52.648082+00:00"
+  "lastUpdated": "2026-11-28T23:31:46.675197+00:00"
 }
