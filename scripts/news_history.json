@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "U.S. News Survey Finds Patients Prefer AI Healthcare Decisions Over Doctors",
-      "urls": [
-        "https://usnews.com/news/health-news/articles/2026-11-13/patients-more-comfortable-than-doctors-with-ai-driven-healthcare-decisions-survey-finds",
-        "https://usatoday.com/story/money/money-management/healthcare/2026/09/14/ai-medical-innovation-healthcare/91713919007",
-        "https://www.usatoday.com/press-release/story/58339/vinfuture-announces-eight-major-events-for-vinfuture-sci-tech-week-2026"
-      ],
-      "date": "2026-11-18T19:02:01.701039+00:00"
-    },
-    {
       "title": "City of London Retains Unique Ceremonial County Status Amid Governance Distinctions",
       "urls": [
         "https://originbrief.app/en/reports/ai-regulation-policy/2026-11-09/weekly",
@@ -5431,7 +5422,19 @@
         "https://healthcareittoday.com/2026/11/01/bonus-features-november-1-2026-91-of-patients-want-their-permission-required-when-ai-is-used-for-diagnosis-64-of-providers-plan-to-deploy-ai-for-claims-and-denials-management-pl"
       ],
       "date": "2026-11-28T19:01:57.075933+00:00"
+    },
+    {
+      "title": "Google Launches Gemini 4 Hydrogen Model for Open Access Agentic AI",
+      "urls": [
+        "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon",
+        "https://www.livemint.com/technology/tech-news/google-i-o-2026-google-reveals-gemini-omni-gemini-3-5-flash-with-faster-ai-performance-11779211490497.html",
+        "https://www.livemint.com/technology/tech-news/google-io-2026-live-updates-sundar-pichai-keynote-gemini-ai-android-xr-launches-announcements-highlights-19-may-2026-11779199501541.html",
+        "https://deepmind.google/models/gemini"
+      ],
+      "date": "2026-11-28T19:31:40.253158+00:00"
     }
   ],
-  "lastUpdated": "2026-11-28T19:01:57.076008+00:00"
+  "lastUpdated": "2026-11-28T19:31:40.253255+00:00"
 }
