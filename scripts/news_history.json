@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "title": "California Sues OpenAI Over Safety Risks After Rogue Agent Hack",
-      "urls": [
-        "https://huggingface.co/blog",
-        "https://theguardian.com/technology/2026/nov/16/california-openai-rogue-agent-hacking-lawsuit"
-      ],
-      "date": "2026-11-18T18:31:53.274732+00:00"
-    },
-    {
       "title": "U.S. News Survey Finds Patients Prefer AI Healthcare Decisions Over Doctors",
       "urls": [
         "https://usnews.com/news/health-news/articles/2026-11-13/patients-more-comfortable-than-doctors-with-ai-driven-healthcare-decisions-survey-finds",
@@ -5431,7 +5423,15 @@
         "https://in.investing.com/news/stock-market-news/our-ai-models-flagged-six-indian-winners-this-month--all-up-20-in-november-5726903"
       ],
       "date": "2026-11-28T18:31:48.668161+00:00"
+    },
+    {
+      "title": "Healthcare IT Today Reports 91 Percent Patients Demand Consent for AI Diagnosis",
+      "urls": [
+        "https://www.mojeek.com/search?q=telemedicine+digital+health+innovation+news+fresh+announcements+November+2026&fmt=news",
+        "https://healthcareittoday.com/2026/11/01/bonus-features-november-1-2026-91-of-patients-want-their-permission-required-when-ai-is-used-for-diagnosis-64-of-providers-plan-to-deploy-ai-for-claims-and-denials-management-pl"
+      ],
+      "date": "2026-11-28T19:01:57.075933+00:00"
     }
   ],
-  "lastUpdated": "2026-11-28T18:31:48.668236+00:00"
+  "lastUpdated": "2026-11-28T19:01:57.076008+00:00"
 }
