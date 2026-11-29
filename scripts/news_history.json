@@ -1,19 +1,6 @@
 {
   "entries": [
     {
-      "title": "Scientists Identify Key Protein Preventing Fat and Scar Build‑Up in Damaged Muscle",
-      "urls": [
-        "https://sciencedaily.com/news/health_medicine/stem_cells",
-        "https://www.nature.com/subjects/medical-and-health-technologies",
-        "https://en.wikipedia.org/wiki/NewsRx",
-        "https://www.slu.edu/medicine/index.php",
-        "https://en.wikipedia.org/wiki/Timeline_of_GB_News",
-        "https://www.webmd.com",
-        "https://en.wikipedia.org/wiki/GE_HealthCare"
-      ],
-      "date": "2026-11-19T02:31:52.093563+00:00"
-    },
-    {
       "title": "Iran Conflict Escalation Prompts IMF Warning of Global Recession Across Developing Nations",
       "urls": [
         "https://www.wsj.com/economy/global?msockid=3a0c2c4d62a263d72190345b638a62db",
@@ -5406,7 +5393,16 @@
         "https://www.secondtalent.com/resources/pytorch-vs-tensorflow-usage-popularity-and-performance"
       ],
       "date": "2026-11-29T02:02:00.024842+00:00"
+    },
+    {
+      "title": "Ayushman Bharat Shifts 112 Treatment Packages to Government Hospitals to Combat Private Sector Fraud",
+      "urls": [
+        "https://thehindubusinessline.com/news/national/ayushman-bharat-centre-plans-to-shift-112-treatment-packages-to-govt-hospitals-aims-to-curb-pvt-sector-fraud/article71754706.ece",
+        "https://ddnews.gov.in/en/india-crosses-100-crore-abha-linked-health-records-under-digital-health-mission",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2281466&reg=3&lang=1"
+      ],
+      "date": "2026-11-29T02:31:54.073828+00:00"
     }
   ],
-  "lastUpdated": "2026-11-29T02:02:00.024917+00:00"
+  "lastUpdated": "2026-11-29T02:31:54.073900+00:00"
 }
