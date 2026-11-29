@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "Hugging Face Exposes Hijacked Account That Altered Kokoro AI Model Weights",
-      "urls": [
-        "https://www.bleepingcomputer.com/news/security/researchers-hijack-hugging-face-account-for-popular-kokoro-ai-model",
-        "https://en.wikipedia.org/wiki/Artificial_intelligence_controversies",
-        "https://cryptobriefing.com/hugging-face-ceo-ai-attack-open-source"
-      ],
-      "date": "2026-11-19T02:01:50.754478+00:00"
-    },
-    {
       "title": "Scientists Identify Key Protein Preventing Fat and Scar Build‑Up in Damaged Muscle",
       "urls": [
         "https://sciencedaily.com/news/health_medicine/stem_cells",
@@ -5406,7 +5397,16 @@
         "https://vajiramandravi.com/current-affairs/daily-editorial-analysis-28-november-2026"
       ],
       "date": "2026-11-29T01:32:42.940364+00:00"
+    },
+    {
+      "title": "TorchTPU Launches Transparent Integration For Production AI Workloads Across TPU Hardware",
+      "urls": [
+        "https://pytorch.org/blog/introducing-torchtpu",
+        "https://pytorch.org/blog/driving-the-future-of-open-source-ai-an-update-from-pytorch-foundation-projects",
+        "https://www.secondtalent.com/resources/pytorch-vs-tensorflow-usage-popularity-and-performance"
+      ],
+      "date": "2026-11-29T02:02:00.024842+00:00"
     }
   ],
-  "lastUpdated": "2026-11-29T01:32:42.940438+00:00"
+  "lastUpdated": "2026-11-29T02:02:00.024917+00:00"
 }
