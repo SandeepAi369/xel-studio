@@ -1,28 +1,6 @@
 {
   "entries": [
     {
-      "title": "Assistive Technology Gaps Hinder Access for People With Disabilities Worldwide",
-      "urls": [
-        "https://www.ccfc.co.uk",
-        "https://mg.co.za/thought-leader/2026-09-04-assistive-tech-is-barrier-to-access-for-people-with-disabilities"
-      ],
-      "date": "2026-11-19T05:31:38.861958+00:00"
-    },
-    {
-      "title": "United States Issues Executive Order Driving Trustworthy AI Standards Across Agencies",
-      "urls": [
-        "https://cdt.org/insights/2026-state-and-federal-ai-legislation-updates",
-        "https://www.gunder.com/en/news-insights/insights/2026-ai-laws-update-key-regulations-and-practical-guidance",
-        "https://www.lexology.com/library/detail.aspx?g=82cda450-2005-4c33-a87f-d670efa9a736",
-        "https://vorplabs.com/ai-regulatory-updates/united-states",
-        "https://www.credo.ai/blog/latest-ai-regulations-update-what-enterprises-need-to-know",
-        "https://www.kiteworks.com/cybersecurity-risk-management/ai-regulation-2026-business-compliance-guide",
-        "https://www.whitecase.com/insight-our-thinking/ai-watch-global-regulatory-tracker-united-states",
-        "https://www.softwareimprovementgroup.com/blog/us-ai-legislation-overview"
-      ],
-      "date": "2026-11-19T06:01:43.307158+00:00"
-    },
-    {
       "title": "India Finance Ministry Sets ₹20 Lakh Cap, Makes Electric Vehicles Preferred for Government Fleet",
       "urls": [
         "https://hindustantimes.com/india-news/finance-ministry-makes-evs-preferred-choice-for-government-cars-sets-rs-20-lakh-cap-101794399530758.html",
@@ -5418,7 +5396,17 @@
         "https://www.sciencedaily.com/news/mind_brain/autism"
       ],
       "date": "2026-11-29T05:31:35.968652+00:00"
+    },
+    {
+      "title": "California Introduces AI-Powered Agricultural Robot to Boost Farm Efficiency in Field Operations",
+      "urls": [
+        "https://www.robotics247.com/news",
+        "https://www.mojeek.com/search?q=robotics+automation+humanoid+robot+news+news+today+November+2026&fmt=news",
+        "https://en.wikipedia.org/wiki/Agricultural_robot",
+        "https://buttondown.com/robotcafe/archive/today-in-robotics-monday-november-9-2026"
+      ],
+      "date": "2026-11-29T06:01:47.994704+00:00"
     }
   ],
-  "lastUpdated": "2026-11-29T05:31:35.968715+00:00"
+  "lastUpdated": "2026-11-29T06:01:47.994766+00:00"
 }
