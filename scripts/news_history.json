@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "title": "Italy Publishes Historic Foreign Policy Archive Revealing Cold War Diplomatic Strategies",
-      "urls": [
-        "https://www.business-standard.com/topic/g20",
-        "https://en.wikipedia.org/wiki/Foreign_relations_of_Italy"
-      ],
-      "date": "2026-11-19T07:02:18.741309+00:00"
-    },
-    {
       "title": "Digital Therapeutics Market Projects $12.77 Billion Growth By 2030 Driven By AI Platforms",
       "urls": [
         "https://uk.finance.yahoo.com/news/global-digital-therapeutics-dtx-mental-144100349.html",
@@ -5410,7 +5402,15 @@
         "https://www.drdo.gov.in/drdo/sites/default/files/publication-document/NL_Feb2026.pdf"
       ],
       "date": "2026-11-29T07:02:10.275500+00:00"
+    },
+    {
+      "title": "India's Ayushman Bharat Digital Mission Expands Scope Amid Operational Challenges",
+      "urls": [
+        "https://hmpi.org/2026/07/09/from-infrastructure-to-impact-operationalizing-indias-ayushman-bharat-digital-mission",
+        "https://www.bwhealthcareworld.com/article/arogya-manthan-2026-highlights-next-phase-of-digital-health-and-assurance-626350"
+      ],
+      "date": "2026-11-29T07:31:38.160458+00:00"
     }
   ],
-  "lastUpdated": "2026-11-29T07:02:10.275564+00:00"
+  "lastUpdated": "2026-11-29T07:31:38.160532+00:00"
 }
