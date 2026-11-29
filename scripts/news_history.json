@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "title": "UFC Fight Pass Secures Exclusive Streaming Deal With XFC Expanding MMA Content",
-      "urls": [
-        "https://www.ufc.com/events",
-        "https://www.espn.com/mma/story/_/id/21807736/mma-divisional-rankings-ufc-pfl-rankings-weight-class",
-        "https://globenewswire.com/news-release/2026/11/17/3404591/0/en/ufc-fight-pass-and-xfc-reach-exclusive-streaming-agreement.html",
-        "https://en.wikipedia.org/wiki/List_of_30_for_30_films",
-        "https://americanarenas.com/sports/fight-schedule",
-        "https://www.tennis.com"
-      ],
-      "date": "2026-11-19T16:31:59.242889+00:00"
-    },
-    {
       "title": "Apple Media Events List Highlights Steve Jobs Keynote and Introduction of iMac DV",
       "urls": [
         "https://news.microsoft.com/events/ignite/2026/book-of-news",
@@ -5400,7 +5388,20 @@
         "https://www.bcci.tv/news/article/fixtures-unveiled-for-team-india-s-international-home-season-2026-27"
       ],
       "date": "2026-11-29T16:31:44.057402+00:00"
+    },
+    {
+      "title": "IBM Walmart and Others Drive Blockchain Retail Market Toward $2.39 Billion by 2030",
+      "urls": [
+        "https://globenewswire.com/news-release/2026/11/27/3411269/28124/en/blockchain-in-retail-global-market-report-2026-capitalize-on-26-1-cagr-to-2-39-billion-by-2030-as-ibm-sap-oracle-aws-and-walmart-scale-baas-traceability-and-web3-loyalty.html",
+        "https://www.manilatimes.net/2026/11/23/tmt-newswire/globenewswire/mediax-agency-launches-revamped-platform-dedicated-to-crypto-press-release-distribution-services/2475927",
+        "https://techcrunch.com/category/cryptocurrency",
+        "https://www.cointribune.com/en/news/web3-news",
+        "https://www.cryptobreaking.com",
+        "https://cryptonews.net/news/analytics/33810474",
+        "https://en.coin-turk.com/ethereum-falls-45yuzde-in-2026-etf-outflows-hit-592-7-million-in-november"
+      ],
+      "date": "2026-11-29T17:01:53.625805+00:00"
     }
   ],
-  "lastUpdated": "2026-11-29T16:31:44.057477+00:00"
+  "lastUpdated": "2026-11-29T17:01:53.625870+00:00"
 }
