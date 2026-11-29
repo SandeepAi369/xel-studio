@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "Tropical Storm Kyle Threatens Coastal Flooding with Heavy Rainfall in the Gulf of Mexico",
-      "urls": [
-        "https://usatoday.com/story/news/weather/2026/11/19/flash-flooding-heavy-rain-florida/92856835007",
-        "https://theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
-        "https://finance.yahoo.com/real-estate/articles/america-riskiest-states-extreme-weather-155100475.html",
-        "https://www.reflector.com/news/national/america-s-riskiest-states-for-extreme-weather-flooding-hurricanes-and-storms-to-drive-biggest-losses/article_b2f95732-347e-5ad9-b1b1-0b46915df052.html",
-        "https://www.theguardian.com/us-news/2026/oct/23/severe-flooding-west-triggers-rescues-evacuations"
-      ],
-      "date": "2026-11-19T18:01:51.883517+00:00"
-    },
-    {
       "title": "Volkswagen Shares Receive D Rating Amid Profit Consistency Highlight In Market",
       "urls": [
         "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/11/global-economic-outlook-november-2026",
@@ -5398,7 +5387,16 @@
         "https://www.mojeek.com/search?q=India+renewable+energy+solar+power+transition+news+key+updates+November+2026&fmt=news"
       ],
       "date": "2026-11-29T18:01:49.913150+00:00"
+    },
+    {
+      "title": "BharatGPT Launches to Reduce Indian Developers' Dependence on Expensive Foreign AI Models",
+      "urls": [
+        "https://indianexpress.com/article/india/breaking-news-live-updates-27-november-2026-india-punjab-up-assembly-elections-kerala-delimitation-delhi-aqi-today-zakir-naik-tripura-civic-polls-accidents-10980437",
+        "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-29-november-2026-jharkhand-ramgarh-road-accident-pm-modi-ex-gratia-rahul-gandhi-sheikh-hasina-10983026",
+        "https://aitechnews.in/bharatgpt-and-hanooman-ai"
+      ],
+      "date": "2026-11-29T18:31:40.557476+00:00"
     }
   ],
-  "lastUpdated": "2026-11-29T18:01:49.913215+00:00"
+  "lastUpdated": "2026-11-29T18:31:40.557533+00:00"
 }
