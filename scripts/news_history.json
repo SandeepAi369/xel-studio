@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "Apple Restores Most Services After iCloud and App Store Outage Following Week of Disruptions",
-      "urls": [
-        "https://theguardian.com/technology/2026/nov/17/gmail-apple-outage-major-disruption",
-        "https://techrepublic.com/article/news-november-2026-tech-outages-timeline",
-        "https://finance.yahoo.com/markets/article/why-apple-is-down-in-a-week-of-outages-from-microsoft-to-chase-193424335.html"
-      ],
-      "date": "2026-11-19T03:31:43.305688+00:00"
-    },
-    {
       "title": "India Boosts Deep-Tech Growth With Sovereign Capital Grants Up to ₹10 Crore",
       "urls": [
         "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
@@ -5403,7 +5394,19 @@
         "https://www.premierleague.com/en/tables/premier-league"
       ],
       "date": "2026-11-29T03:02:03.795649+00:00"
+    },
+    {
+      "title": "Nvidia Restores Jensen Huang as CEO After Trump‑Mediated Board Reversal",
+      "urls": [
+        "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/default.aspx",
+        "https://educationtimes.com/news/school-assembly-news-headlines-for-november-28-2026-top-india-international-sports-and-business-news/articleshow/136218688.cms",
+        "https://joineta.org/blog/ai-news-roundup-november-2026",
+        "https://www.reuters.com/technology/nvidia-reinstates-jensen-huang-ceo-2026-11-23",
+        "https://www.theguardian.com/technology/2026/nov/23/jensen-huang-reinstated-as-nvidia-chief-executive",
+        "https://www.cio.com/article/230613/new-cio-appointments.html"
+      ],
+      "date": "2026-11-29T03:31:49.550863+00:00"
     }
   ],
-  "lastUpdated": "2026-11-29T03:02:03.795759+00:00"
+  "lastUpdated": "2026-11-29T03:31:49.550954+00:00"
 }
