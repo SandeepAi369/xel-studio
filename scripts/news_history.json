@@ -1,31 +1,6 @@
 {
   "entries": [
     {
-      "title": "Hugo Robot Gains Expanded FDA Clearance for General Surgery Applications",
-      "urls": [
-        "https://news.mit.edu/topic/health",
-        "https://scitechdaily.com",
-        "https://newsnetwork.mayoclinic.org/research",
-        "https://www.nih.gov/news-events/nih-research-matters",
-        "https://scitechdaily.com/news/health",
-        "https://www.medtechdive.com"
-      ],
-      "date": "2026-11-18T23:32:24.151938+00:00"
-    },
-    {
-      "title": "Meta Introduces Muse Ember Smallest Efficient AI Model for Edge Devices",
-      "urls": [
-        "https://llm-stats.com/llm-updates",
-        "https://www.tooljunction.io/new-ai-tools",
-        "https://launchaijam.com/new-ai-tools",
-        "https://headsupai.io/ai-news-and-updates/this-month",
-        "https://www.donvitocodes.com/ai-news",
-        "https://kingy.ai/ai-launches/today",
-        "https://explodingtopics.com/blog/most-popular-ai-tools"
-      ],
-      "date": "2026-11-19T00:02:13.760679+00:00"
-    },
-    {
       "title": "Legacy – By leaving his mark in the annals of record breaking, Rubén joins a select group of athletes whose",
       "urls": [
         "https://en.wikipedia.org/wiki/Guinness_World_Records",
@@ -5430,7 +5405,14 @@
         "https://indianexpress.com/article/health-wellness/hope-for-alzheimers-early-diagnosis-why-aiims-blood-test-could-be-a-gamechanger-9445783"
       ],
       "date": "2026-11-28T23:31:46.675128+00:00"
+    },
+    {
+      "title": "Besthunt AI Launches Rebuilt Platform and Introduces Airo Inbox Messaging Feature",
+      "urls": [
+        "https://besthunt.ai/data-studies/monthly-software-updates"
+      ],
+      "date": "2026-11-29T00:02:42.335484+00:00"
     }
   ],
-  "lastUpdated": "2026-11-28T23:31:46.675197+00:00"
+  "lastUpdated": "2026-11-29T00:02:42.335586+00:00"
 }
