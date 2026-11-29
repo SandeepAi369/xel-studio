@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "title": "Iran Conflict Escalation Prompts IMF Warning of Global Recession Across Developing Nations",
-      "urls": [
-        "https://www.wsj.com/economy/global?msockid=3a0c2c4d62a263d72190345b638a62db",
-        "https://www.theguardian.com/business/2026/apr/14/iran-war-global-recession-imf-uk-growth-forecasts-oil-prices",
-        "https://www.middleeasteye.net/news/iran-war-wreaks-havoc-global-economy-and-could-spark-recession-says-imf",
-        "https://en.wikipedia.org/wiki/Great_Recession",
-        "https://en.wikipedia.org/wiki/2021%E2%80%932023_inflation_surge",
-        "https://www.lbc.co.uk/article/uk-recession-2026-economy-forecast-5HjdY2N_2"
-      ],
-      "date": "2026-11-19T03:01:54.250106+00:00"
-    },
-    {
       "title": "Apple Restores Most Services After iCloud and App Store Outage Following Week of Disruptions",
       "urls": [
         "https://theguardian.com/technology/2026/nov/17/gmail-apple-outage-major-disruption",
@@ -5402,7 +5390,20 @@
         "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2281466&reg=3&lang=1"
       ],
       "date": "2026-11-29T02:31:54.073828+00:00"
+    },
+    {
+      "title": "NICDC Showcases Andhra Pradesh’s Industrial Potential, Highlighting Steel, Pharma, Clean Energy, Semiconductors",
+      "urls": [
+        "https://pib.gov.in/PressReleasePage.aspx?PRID=2098788",
+        "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-9-november-2026-mp-chhatarpur-firecracker-injuries-delhi-aqi-severe-us-diwali-jensen-huang-nvidia-us-china-10955929",
+        "https://www.mojeek.com/search?q=India+infrastructure+development+smart+city+project+news+recent+highlights+November+2026&fmt=news",
+        "https://www.india.gov.in/explore-india/facts-of-india/india-at-a-glance",
+        "https://www.kicker.de/premier-league/tabelle",
+        "https://indianmasterminds.com/news/government/nicdc-andhra-pradesh-industrial-potential-cii-partnership-summit-2026-250723",
+        "https://www.premierleague.com/en/tables/premier-league"
+      ],
+      "date": "2026-11-29T03:02:03.795649+00:00"
     }
   ],
-  "lastUpdated": "2026-11-29T02:31:54.073900+00:00"
+  "lastUpdated": "2026-11-29T03:02:03.795759+00:00"
 }
