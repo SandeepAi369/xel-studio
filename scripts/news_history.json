@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "Outperforms Generalist Doctors In Diagnosis Challenge Raising Trust Questions",
-      "urls": [
-        "https://emergent.sh/news/week-s-top-5-ai-stories-november-2026-roundup",
-        "https://aiomnifeed.com/research/how-ai-is-transforming-healthcare-in-2026-from-drug-discovery-to-diagnosis",
-        "https://medicalxpress.com/news/2026-11-patient-comfort-ai-driven-health.html",
-        "https://medicalxpress.com/news/2026-10-ai-generalist-doctors-medical.html",
-        "https://www.statnews.com/2026/11/06/women-medical-records-artificial-intelligence-diagnosis-mental-health-pain"
-      ],
-      "date": "2026-11-19T15:01:58.151723+00:00"
-    },
-    {
       "title": "TCS, Infosys, Wipro See Brand Value Plunge as AI and Visa Scrutiny Hit Indian IT Sector",
       "urls": [
         "https://www.ndtvprofit.com/business/tcs-infosys-wipro-lose-up-to-45-in-brand-value-ai-is-being-blamed-12350103",
@@ -5407,7 +5396,16 @@
         "https://www.thestarsfans.com/viewforum.php?f=1&start=25"
       ],
       "date": "2026-11-29T15:01:50.229977+00:00"
+    },
+    {
+      "title": "Anthropic Denies Claude Sabotage Claims Amid Ongoing AI Research Concerns",
+      "urls": [
+        "https://digitimes.com/news/a20261127PD203/anthropic-claude-data-security.html",
+        "https://indiatoday.in/technology/news/story/anthropic-denies-claude-sabotages-ai-research-explains-what-is-actually-happening-3048982-2026-11-28",
+        "https://www.storyboard18.com/amp/digital/anthropic-rejects-claims-of-claude-sabotaging-ai-research-and-development-115693.htm"
+      ],
+      "date": "2026-11-29T15:31:38.541973+00:00"
     }
   ],
-  "lastUpdated": "2026-11-29T15:01:50.230040+00:00"
+  "lastUpdated": "2026-11-29T15:31:38.542041+00:00"
 }
