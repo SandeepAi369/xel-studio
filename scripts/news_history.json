@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "Haryana Government Announces Technology Drive to Aid Speech and Hearing Impaired",
-      "urls": [
-        "https://www.hindustantimes.com/cities/chandigarh-news/use-technology-to-help-speech-and-hearing-impaired-people-haryana-governor-101664568892116.html",
-        "https://www.abc.net.au/news/2026-09-07/deaf-hearing-impaired-auslan-services-changes/107084016",
-        "https://en.wikipedia.org/wiki/List_of_children%27s_books_featuring_deaf_characters"
-      ],
-      "date": "2026-11-19T09:31:48.361305+00:00"
-    },
-    {
       "title": "TaskbarX Enables Windows Users to Center Icons and Add Smooth Animations",
       "urls": [
         "https://finance.yahoo.com/technology/ai/articles/tencent-launches-hy4-joining-ranks-111300379.html",
@@ -5406,7 +5397,15 @@
         "https://factsinstitute.com/countries/facts-about-kosovo"
       ],
       "date": "2026-11-29T09:31:34.612125+00:00"
+    },
+    {
+      "title": "LLM News Today Launches Comprehensive AI Model Release Tracker for Developers",
+      "urls": [
+        "https://llm-stats.com/ai-news",
+        "https://acecloud.ai/blog/best-open-source-llms"
+      ],
+      "date": "2026-11-29T10:01:54.025903+00:00"
     }
   ],
-  "lastUpdated": "2026-11-29T09:31:34.612199+00:00"
+  "lastUpdated": "2026-11-29T10:01:54.025973+00:00"
 }
