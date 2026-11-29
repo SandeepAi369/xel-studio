@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "title": "India Launches Vikram-1 Private Orbital Rocket Marking Entry Into Global Commercial Market",
-      "urls": [
-        "https://en.wikipedia.org/wiki/Satellite_navigation",
-        "https://www.bbc.co.uk/news/articles/clyekv7rld3o",
-        "https://www.isro.gov.in/recent_updates.html",
-        "https://www.rb-arnstorf.de/banking/banking/banking-pivatkunden/onlinebanking-fuer-privatkunden.html",
-        "https://www.rb-arnstorf.de/Meine-Bank.html",
-        "https://en.wikipedia.org/wiki/European_Space_Agency",
-        "https://www.business-standard.com/topic/isro",
-        "https://www.news18.com/india/indias-first-privately-developed-orbital-rocket-vikram-1-lifts-off-skyroot-aerospace-mission-aagaman-sriharikota-10219641.html",
-        "https://www.isro.gov.in/Careers.html"
-      ],
-      "date": "2026-11-19T09:02:02.661794+00:00"
-    },
-    {
       "title": "Haryana Government Announces Technology Drive to Aid Speech and Hearing Impaired",
       "urls": [
         "https://www.hindustantimes.com/cities/chandigarh-news/use-technology-to-help-speech-and-hearing-impaired-people-haryana-governor-101664568892116.html",
@@ -5411,7 +5396,17 @@
         "https://www.computerworld.com/article/4120916/anthropics-claude-ai-gets-a-new-constitution-embedding-safety-and-ethics-2.html"
       ],
       "date": "2026-11-29T09:01:45.809872+00:00"
+    },
+    {
+      "title": "Merriam-Webster Expands Screen Definition to Include Protective Barriers and Ornamental Partitions",
+      "urls": [
+        "https://www.merriam-webster.com/dictionary/screen",
+        "https://en.wikipedia.org/wiki/Amazon_Kindle_devices",
+        "https://www.afb.org/ios-27-accessibility",
+        "https://factsinstitute.com/countries/facts-about-kosovo"
+      ],
+      "date": "2026-11-29T09:31:34.612125+00:00"
     }
   ],
-  "lastUpdated": "2026-11-29T09:01:45.809934+00:00"
+  "lastUpdated": "2026-11-29T09:31:34.612199+00:00"
 }
