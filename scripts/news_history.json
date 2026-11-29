@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "title": "India Budget 2026‑27 Allocates Funds To Build Nationwide AI Data Centres",
-      "urls": [
-        "https://www.digitalindia.gov.in/press_release/budget-2026-27-lays-strong-foundation-for-ai-data-centres-and-semiconductor-ecosystem",
-        "https://www.digitalindia.gov.in/journey/2026"
-      ],
-      "date": "2026-11-19T14:31:55.501525+00:00"
-    },
-    {
       "title": "Outperforms Generalist Doctors In Diagnosis Challenge Raising Trust Questions",
       "urls": [
         "https://emergent.sh/news/week-s-top-5-ai-stories-november-2026-roundup",
@@ -5404,7 +5396,18 @@
         "https://finance.yahoo.com/technology/ai/articles/pytorch-foundation-welcomes-nine-members-160000211.html"
       ],
       "date": "2026-11-29T14:31:52.491883+00:00"
+    },
+    {
+      "title": "Healthcare Regulators Review Rules for Digital Mental Health Apps to Accelerate Access",
+      "urls": [
+        "https://healthcareittoday.com/2026/11/28/weekly-roundup-november-28-2026",
+        "https://www.who.int/europe/news/item/25-11-2026-digital-mental-health-technology-needs-a-tailored-regulatory-approach--who-forum-reports",
+        "https://medicalxpress.com/news/2026-11-mindfulness-linked-mental-health-beneficial.html",
+        "https://www.thestarsfans.com/viewforum.php?f=1",
+        "https://www.thestarsfans.com/viewforum.php?f=1&start=25"
+      ],
+      "date": "2026-11-29T15:01:50.229977+00:00"
     }
   ],
-  "lastUpdated": "2026-11-29T14:31:52.491961+00:00"
+  "lastUpdated": "2026-11-29T15:01:50.230040+00:00"
 }
