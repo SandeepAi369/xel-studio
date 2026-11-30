@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "title": "SpaceX Launches Starship Test Flight to Validate Reusable Rocket System for 2026 Missions",
-      "urls": [
-        "https://en.wikipedia.org/wiki/Commercial_Crew_Program",
-        "https://www.cnbc.com/2026/11/13/spacex-launches-starship-in-key-test-flight-of-massive-rocket.html",
-        "https://usatoday.com/story/tech/space/2026/10/16/nasa-spacex-missions-rocket-launches-space/92261097007",
-        "https://www.nasa.gov/2026-news-releases",
-        "https://www.spacex.com",
-        "https://nasa.gov/news-release/nasa-to-cover-35th-spacex-resupply-mission-space-station-departure",
-        "https://nasa.gov/blogs/spacestation/2026/11/18/nasa-spacex-stand-down-from-dragons-undocking-on-wednesday",
-        "https://en.as.com/latest_news/upcoming-spacex-launches-in-november-2026-dates-times-and-how-to-watch-from-home-f202611-n",
-        "https://www.nasa.gov"
-      ],
-      "date": "2026-11-20T17:02:06.326710+00:00"
-    },
-    {
       "title": "Royal Society Calls for Co‑Design of Digital Assistive Tools to Remove Accessibility Barriers",
       "urls": [
         "https://royalsociety.org/news/2025/06/disability-technology",
@@ -5374,7 +5359,14 @@
         "https://www.analyticsinsight.net/cryptocurrency-analytics-insight/november-2026-economic-releases-and-crypto-events-to-watch-us-cpi-fed-minutes-pce-inflation-and-token-unlocks"
       ],
       "date": "2026-11-30T17:02:02.884044+00:00"
+    },
+    {
+      "title": "Vissi Publishes Comprehensive AI and Automation Update Summary for November 2026",
+      "urls": [
+        "https://thevissi.com/blog/november-2026-ai-and-automation-updates"
+      ],
+      "date": "2026-11-30T17:31:42.625739+00:00"
     }
   ],
-  "lastUpdated": "2026-11-30T17:02:02.884110+00:00"
+  "lastUpdated": "2026-11-30T17:31:42.625815+00:00"
 }
