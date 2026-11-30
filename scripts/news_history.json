@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "Autism Spectrum Reports Rising Poverty Impact and Emerging Tech for Early Intervention",
-      "urls": [
-        "https://en.wikipedia.org/wiki/Neurodiversity",
-        "https://autismspectrumnews.org",
-        "https://www.newham.gov.uk/downloads/file/11597/autism-newsletter-november-2026",
-        "https://www.butterflylearnings.com/latest-tech-in-autism-2026"
-      ],
-      "date": "2026-11-20T05:31:37.360248+00:00"
-    },
-    {
       "title": "Insider Highlights Surprising Investment Surge in Early November Week",
       "urls": [
         "https://presenc.ai/research/ai-funding-rounds-november-2026",
@@ -5368,7 +5358,15 @@
         "https://www.bcci.tv/latest-videos"
       ],
       "date": "2026-11-30T05:02:25.664488+00:00"
+    },
+    {
+      "title": "Schools Adopt Inclusive Tech to Overcome Barriers for Visually Impaired Students",
+      "urls": [
+        "https://www.sciencedirect.com/science/article/pii/S2590291126003451",
+        "https://aljazeera.com/video/newsfeed/2026/11/16/ai-learning-tool-helps-blind-students-excel-in-malawi"
+      ],
+      "date": "2026-11-30T05:31:40.904563+00:00"
     }
   ],
-  "lastUpdated": "2026-11-30T05:02:25.664599+00:00"
+  "lastUpdated": "2026-11-30T05:31:40.904632+00:00"
 }
