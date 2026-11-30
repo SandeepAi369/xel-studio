@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "Meta Releases Open‑Source Llama Models Ranging Up to 70 Billion Parameters",
-      "urls": [
-        "https://en.wikipedia.org/wiki/Meta_AI",
-        "https://dev.meta.ai/llama",
-        "https://lmmarketcap.com/meta-llama-models"
-      ],
-      "date": "2026-11-20T22:01:57.133479+00:00"
-    },
-    {
       "title": "China Expands Solar Market with Golden Sun Incentive Scheme to Accelerate Renewable Adoption",
       "urls": [
         "https://en.wikipedia.org/wiki/Renewable_energy_in_China",
@@ -5356,7 +5347,16 @@
         "https://lexology.com/library/detail.aspx?g=e51dbeab-2a0b-4f67-b756-11cdc3fa4a86"
       ],
       "date": "2026-11-30T22:01:51.648686+00:00"
+    },
+    {
+      "title": "India Adds 35.2 GW Solar Capacity in First Nine Months, Installations Slip 17 Percent",
+      "urls": [
+        "https://powerpeakdigest.com/power-sector-news-roundup-for-november-30-2026",
+        "https://www.pv-magazine.com/2026/11/30/india-added-35-2-gw-of-solar-capacity-in-first-nine-months-of-2026",
+        "https://pib.gov.in/PressReleasePage.aspx?PRID=2209478&reg=3&lang=1"
+      ],
+      "date": "2026-11-30T22:31:38.793129+00:00"
     }
   ],
-  "lastUpdated": "2026-11-30T22:01:51.648763+00:00"
+  "lastUpdated": "2026-11-30T22:31:38.793164+00:00"
 }
