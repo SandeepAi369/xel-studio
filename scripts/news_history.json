@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "NaoX Protocol Price Surges in Sharp Recovery as Traders Watch Open Interest",
-      "urls": [
-        "https://www.forbes.com/sites/karlfreund/2026/11/05/nvidia-open-models-help-developers-accelerate-science-and-engineering",
-        "https://finance.yahoo.com/quote/VTSAX",
-        "https://siliconangle.com/2026/10/22/agentic-ai-foundation-adds-four-more-open-source-ai-tools",
-        "https://www.redcafe.net/forums/uniteds-womens-team.78",
-        "https://coinmarketcap.com/cmc-ai/naoris-protocol/price-analysis"
-      ],
-      "date": "2026-11-20T02:02:07.343750+00:00"
-    },
-    {
       "title": "United States Raises Tariffs on Indian Generic Drugs Threatening Export Revenues",
       "urls": [
         "https://www.thepharmaletter.com/insights/indias-push-for-more-reliable-drug-manufacturing",
@@ -5373,7 +5362,14 @@
         "https://indianexpress.com/about/delhi-air-pollution"
       ],
       "date": "2026-11-30T01:31:34.439314+00:00"
+    },
+    {
+      "title": "August 2026 saw the formal release of this initiative, with Mistral AI outlining goals to enable AI systems to perceive",
+      "urls": [
+        "https://en.wikipedia.org/wiki/Mistral_AI"
+      ],
+      "date": "2026-11-30T02:02:16.284790+00:00"
     }
   ],
-  "lastUpdated": "2026-11-30T01:31:34.439379+00:00"
+  "lastUpdated": "2026-11-30T02:02:16.284851+00:00"
 }
