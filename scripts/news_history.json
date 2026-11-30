@@ -1,20 +1,6 @@
 {
   "entries": [
     {
-      "title": "JetBrains Survey Shows Python Overtakes JavaScript While Rust Leads Future Adoption",
-      "urls": [
-        "https://www.nxcode.io/resources/news/best-ai-for-coding-2026-complete-ranking",
-        "https://www.cnbc.com/2026/11/20/ai-coding-tools-software-engineers.html",
-        "https://blog.logrocket.com/ai-dev-tool-power-rankings",
-        "https://www.developer-tech.com",
-        "https://www.infoworld.com",
-        "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-monday-november-2-2026",
-        "https://techrepublic.com/article/news-jetbrains-2026-python-javascript-rust-survey",
-        "https://www.technologyreview.com/2026/01/12/1130027/generative-coding-ai-software-2026-breakthrough-technology"
-      ],
-      "date": "2026-11-20T11:31:59.606144+00:00"
-    },
-    {
       "title": "Donald Trump Claims Midterm Results Set Nation Back as Democrats Secure Senate Control",
       "urls": [
         "https://en.wikipedia.org/wiki/2026_United_States_elections",
@@ -5360,7 +5346,17 @@
         "https://www.cnbc.com/2026/07/22/trump-generic-drugs-tariffs-medicine-trade-.html"
       ],
       "date": "2026-11-30T11:03:32.192955+00:00"
+    },
+    {
+      "title": "Labs Hold Bombshell Revelations Threatening Global Banking Security Systems",
+      "urls": [
+        "https://theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+        "https://aitoolly.com/ai-news/2026-11-30",
+        "https://www.sciencedaily.com/news/computers_math/artificial_intelligence",
+        "https://dev.to/rpgbyters/the-week-in-ai-november-30-2026-4iee"
+      ],
+      "date": "2026-11-30T11:32:00.126680+00:00"
     }
   ],
-  "lastUpdated": "2026-11-30T11:03:32.193030+00:00"
+  "lastUpdated": "2026-11-30T11:32:00.126746+00:00"
 }
