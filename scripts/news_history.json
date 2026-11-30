@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "title": "Education Week Highlights Generative AI's Growing Role in Modern Classrooms",
-      "urls": [
-        "https://en.wikipedia.org/wiki/Artificial_intelligence_in_education"
-      ],
-      "date": "2026-11-20T01:01:53.276569+00:00"
-    },
-    {
-      "title": "Delhi Braces for Pollution Season as Smog Engulfs Capital and Health Impact Evidence Sought",
-      "urls": [
-        "https://www.theguardian.com/world/gallery/2026/nov/06/delhi-braces-for-pollution-season-as-smog-shrouds-indias-capital-in-pictures",
-        "https://www.indiatoday.in/india/video/delhi-air-quality-enters-severe-category-as-stubble-burning-sparks-political-row-ytvd-3033051-2026-11-05",
-        "https://en.wikipedia.org/wiki/Smog",
-        "https://www.bbc.com/news/articles/cm78p0n09q3xo",
-        "https://www.livemint.com/news/india/india-seeks-clearer-evidence-of-air-pollutions-health-impact-as-smog-worsens-11793693651332.html"
-      ],
-      "date": "2026-11-20T01:31:33.146742+00:00"
-    },
-    {
       "title": "NaoX Protocol Price Surges in Sharp Recovery as Traders Watch Open Interest",
       "urls": [
         "https://www.forbes.com/sites/karlfreund/2026/11/05/nvidia-open-models-help-developers-accelerate-science-and-engineering",
@@ -5379,7 +5361,19 @@
         "https://im.com.au/newsletters/imtech-monday-30-november-2026"
       ],
       "date": "2026-11-30T01:01:48.490049+00:00"
+    },
+    {
+      "title": "Delhi Implements Higher Parking Fees and Mist Sprinklers to Combat Very Poor Diwali Air Quality",
+      "urls": [
+        "https://phys.org/news/2026-11-restrictions-delhi-pollution.html",
+        "https://www.thehindu.com/news/cities/Delhi/delhi-wakes-up-to-toxic-haze-on-deepavali-close-to-severe-aqi-at-383/article71680540.ece",
+        "https://www.bbc.com/news/articles/c699z8792n7ro",
+        "https://www.livemint.com/news/delhi-steps-up-winter-air-pollution-action-with-time-bound-measures-across-key-sectors-11790595253291.html",
+        "https://www.moneycontrol.com/news/opinion/delhi-s-smog-season-exposes-gaps-in-how-india-trains-climate-scientists-14082057.html",
+        "https://indianexpress.com/about/delhi-air-pollution"
+      ],
+      "date": "2026-11-30T01:31:34.439314+00:00"
     }
   ],
-  "lastUpdated": "2026-11-30T01:01:48.490109+00:00"
+  "lastUpdated": "2026-11-30T01:31:34.439379+00:00"
 }
