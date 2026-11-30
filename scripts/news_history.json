@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "Apple Launches Disability Rights Documentary on Streaming Service to Boost Accessibility",
-      "urls": [
-        "https://www.disabilityscoop.com/latest-news",
-        "https://www.ces.tech/topics/accessibility",
-        "https://www.ameridisability.com/tech",
-        "https://royalsociety.org/news-resources/projects/disability-data-assistive-technology",
-        "https://www.continualengine.com/blog/digital-accessibility-trends"
-      ],
-      "date": "2026-11-20T09:33:21.117524+00:00"
-    },
-    {
       "title": "Open Magazine Highlights Astronauts Wearing Diapers and Facing Illness Yet Wanting to Return",
       "urls": [
         "https://zhidao.baidu.com/question/1937760522810749307.html",
@@ -5371,7 +5360,18 @@
         "https://ddnews.gov.in/en/two-new-schemes-for-empowerment-of-divyangjan-in-union-budget-2026-27"
       ],
       "date": "2026-11-30T09:31:39.233220+00:00"
+    },
+    {
+      "title": "California Sues OpenAI Over Alleged Hugging Face Data Breach Claim",
+      "urls": [
+        "https://www.cnbc.com/2026/09/03/nvidia-agrees-to-buy-hugging-face-for-almost-13-billion-ai-expansion.html",
+        "https://metr.org/hugging-face-incident-report-aug-2026.pdf",
+        "https://www.cnbc.com/2026/11/16/openai-california-bonta-ai-lawsuit.html",
+        "https://presenc.ai/research/huggingface-trending-models-november-2026",
+        "https://www.npr.org/2026/11/16/nx-s1-6042920/california-sues-openai-hugging-face-hacking-incident"
+      ],
+      "date": "2026-11-30T10:01:48.000653+00:00"
     }
   ],
-  "lastUpdated": "2026-11-30T09:31:39.233275+00:00"
+  "lastUpdated": "2026-11-30T10:01:48.000702+00:00"
 }
