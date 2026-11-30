@@ -1,26 +1,6 @@
 {
   "entries": [
     {
-      "title": "Royal Society Calls for Co‑Design of Digital Assistive Tools to Remove Accessibility Barriers",
-      "urls": [
-        "https://royalsociety.org/news/2025/06/disability-technology",
-        "https://www.aol.com",
-        "https://www.aol.de",
-        "https://www.computerweekly.com/news/366643997/DfE-proposes-changes-to-student-funding-for-assistive-technology"
-      ],
-      "date": "2026-11-20T17:31:48.307338+00:00"
-    },
-    {
-      "title": "Bain Survey Highlights Battery Reliability and Charging Gaps as Key Barriers to India's EV Adoption",
-      "urls": [
-        "https://auto.economictimes.indiatimes.com/news/industry/battery-reliability-concerns-charging-gaps-remain-key-barriers-to-ev-adoption-in-india-bain-survey/135093327",
-        "https://www.nationpress.com/business/centre-makes-evs-must-for-govt-staff-cars",
-        "https://www.statista.com/topics/12011/electric-vehicles-in-india",
-        "https://www.moneycontrol.com/news/business/stocks/nomura-sees-ev-adoption-at-inflection-point-in-india-prefers-ather-m-m-hyundai-14051832.html"
-      ],
-      "date": "2026-11-20T18:02:04.335003+00:00"
-    },
-    {
       "title": "OpenJDK Vulnerability Enables Remote Code Execution Through Base64 Decoder Flaw",
       "urls": [
         "https://entrepreneur.economictimes.indiatimes.com/news/india-leads-global-open-source-ai-development-on-github/130639615",
@@ -5366,7 +5346,16 @@
         "https://thevissi.com/blog/november-2026-ai-and-automation-updates"
       ],
       "date": "2026-11-30T17:31:42.625739+00:00"
+    },
+    {
+      "title": "CNNC Completes 1.8 GW PV and 200 MW CSP Solar Complex in Lianyungang",
+      "urls": [
+        "https://taiyangnews.info/markets/china-solar-pv-news-snippets-november-30-2026",
+        "https://sustainableconstruction-now.com/article/565713/the-month-in-energy--november-2026",
+        "https://www.energyconnects.com/news/renewables/2026/november/solar-s-long-boom-faces-a-reckoning-as-chinese-growth-craters"
+      ],
+      "date": "2026-11-30T18:03:35.010054+00:00"
     }
   ],
-  "lastUpdated": "2026-11-30T17:31:42.625815+00:00"
+  "lastUpdated": "2026-11-30T18:03:35.010104+00:00"
 }
