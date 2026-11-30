@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "Founders Fund also took part in a follow‑on funding event in 2026, providing undisclosed capital to existing portfolio companies and",
-      "urls": [
-        "https://en.wikipedia.org/wiki/Founders_Fund",
-        "https://pricepertoken.com/news/funding",
-        "https://www.morningstar.com/funds/xnas/vtsax/quote",
-        "https://en.wikipedia.org/wiki/Y_Combinator",
-        "https://advisors.vanguard.com/investments/products/vtsax/vanguard-morningstar-total-stock-market-index-fund-admiral-shares"
-      ],
-      "date": "2026-11-20T15:31:33.224695+00:00"
-    },
-    {
       "title": "Rajnath Singh Approves DRDO Missile Technology Transfer to Boost Indian Defence Industry",
       "urls": [
         "https://timesofindia.indiatimes.com/defence/news/india-defence-companies-to-get-drdo-tech-data-what-it-means-and-how-it-will-change-the-defence-sector/articleshow/133505718.cms",
@@ -5365,7 +5354,15 @@
         "https://riorundown.substack.com/p/ai-news-nov-29-2026-ai-infrastructure"
       ],
       "date": "2026-11-30T15:02:46.274029+00:00"
+    },
+    {
+      "title": "Google DeepMind Advances Recursive AI With Gemini 4, Humans Guide Development",
+      "urls": [
+        "https://www.business-standard.com/amp/technology/artificial-intelligence/google-deepmind-chief-says-ai-models-are-now-helping-build-better-ai-126113000575_1.html",
+        "https://gadgetsnow.indiatimes.com/tech-news/google-deepminds-recursive-self-improvement-bet-ai-helps-build-gemini-4-humans-steer/articleshow/136268768.cms"
+      ],
+      "date": "2026-11-30T15:31:48.142966+00:00"
     }
   ],
-  "lastUpdated": "2026-11-30T15:02:46.274109+00:00"
+  "lastUpdated": "2026-11-30T15:31:48.143029+00:00"
 }
