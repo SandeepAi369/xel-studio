@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "title": "Great Smoky Mountains National Park Reports Arrival of Non‑Native Coyotes Impacting Ecosystem",
-      "urls": [
-        "https://en.wikipedia.org/wiki/Great_Smoky_Mountains_National_Park",
-        "https://www.motor-talk.de/forum/id-polo-t8455141.html",
-        "https://en.wikipedia.org/wiki/GitHub",
-        "https://www.nps.gov/grsm/planyourvisit/index.htm",
-        "https://www.motor-talk.de/forum/harley-davidson-rhein-neckar-insolvent-t8463015.html",
-        "https://www.nationalgeographic.com/travel/national-parks/article/great-smoky-mountains-national-park"
-      ],
-      "date": "2026-11-20T14:31:46.792568+00:00"
-    },
-    {
       "title": "Pfizer Shifts R&D Toward Higher‑Profit Antibiotics Amid Penicillin Price Decline",
       "urls": [
         "https://www.thepharmaletter.com/insights/the-companies-funding-and-developing-ai-for-drug-discovery",
@@ -5366,7 +5354,15 @@
         "https://sustainabilityonline.net/news/sustainabilityonline-the-sustainability-brief-30-november-2026"
       ],
       "date": "2026-11-30T14:02:07.692647+00:00"
+    },
+    {
+      "title": "PyTorch and TensorFlow Narrow Gap as Frameworks Converge in 2026",
+      "urls": [
+        "https://pytorch.org/blog/pytorch-foundation-welcomes-nine-new-members-as-momentum-builds-around-open-source-ai-center-of-gravity",
+        "https://www.spheron.network/blog/pytorch-vs-tensorflow"
+      ],
+      "date": "2026-11-30T14:32:00.278819+00:00"
     }
   ],
-  "lastUpdated": "2026-11-30T14:02:07.692715+00:00"
+  "lastUpdated": "2026-11-30T14:32:00.278902+00:00"
 }
