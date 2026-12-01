@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "Hugging Face Partners With OpenRouter to Boost Open-Weight Model Access",
-      "urls": [
-        "https://huggingface.co/models",
-        "https://thenewstack.io/hugging-face-openrouter-inference",
-        "https://the-decoder.com/hugging-face-now-routes-model-requests-through-openrouter-for-the-best-price-or-speed"
-      ],
-      "date": "2026-11-21T10:01:54.328272+00:00"
-    },
-    {
       "title": "Odisha Secures ₹1.17 Trillion Clean Energy Investment at Summit Boosting Renewable Shift",
       "urls": [
         "https://www.thehindu.com/opinion/op-ed/the-next-test-for-renewable-energy/article71682397.ece",
@@ -5380,7 +5371,19 @@
         "https://wpnews.pro/news/ai-news-december-01-2026-anthropic-crypto-paper-clears-nist-standards-next-model"
       ],
       "date": "2026-12-01T10:01:44.108218+00:00"
+    },
+    {
+      "title": "Delhi Faces Hazardous Post‑Diwali Air Quality Levels Threatening Public Health",
+      "urls": [
+        "https://theguardian.com/world/2026/nov/30/india-annual-pollution-season-public-health-crisis-delhi",
+        "https://www.thehindu.com/news/national/post-diwali-air-pollution-delhi-hits-severe-as-air-quality-index-aqi-soars-across-major-indian-cities/article71681352.ece",
+        "https://business-standard.com/amp/india-news/delhi-aqi-nears-400-pollution-equivalent-to-smoking-11-cigarettes-daily-126120100113_1.html",
+        "https://www.news18.com/india/delhis-post-diwali-smog-aqi-above-1000-or-below-500-why-the-readings-differ-ws-l-10418854.html",
+        "https://thehindu.com/news/cities/Delhi/delhis-air-quality-deteriorates-to-very-poor-as-aqi-rises-to-311/article71758183.ece",
+        "https://business-standard.com/amp/india-news/delhi-s-air-quality-turns-very-poor-experts-blame-reduced-wind-speed-126112900499_1.html"
+      ],
+      "date": "2026-12-01T10:31:31.703885+00:00"
     }
   ],
-  "lastUpdated": "2026-12-01T10:01:44.108278+00:00"
+  "lastUpdated": "2026-12-01T10:31:31.703950+00:00"
 }
