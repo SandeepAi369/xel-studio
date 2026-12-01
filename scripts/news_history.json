@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "U.S. Commerce Department Approves Nearly 900,000 AI Chip Exports to Chinese Military Firms",
-      "urls": [
-        "https://wccftech.com/trump-administration-approved-nearly-900000-nvidia-amd-ai-chips-for-china",
-        "https://en.wikipedia.org/wiki/AMD",
-        "https://benzinga.com/markets/tech/26/11/63464398/nvidia-advanced-micro-devices-us-approved-nearly-900000-chips-for-china-by-may",
-        "https://cnbc.com/2026/11/19/nvidia-amd-china-chip-sales-congress.html",
-        "https://www.techpowerup.com/review/future-hardware-releases"
-      ],
-      "date": "2026-11-21T06:01:50.484688+00:00"
-    },
-    {
       "title": "India Faces Weakest Monsoon in Over a Decade as El Niño Dampens Rainfall",
       "urls": [
         "https://www.techtimes.com/articles/328334/20260930/india-monsoon-2026-ends-worst-deficit-over-decade-imd-confirms.htm",
@@ -5362,7 +5351,17 @@
         "https://dev.to/vuhung16au/australia-daily-ai-llm-briefing-1-december-2026-447h"
       ],
       "date": "2026-12-01T05:32:11.087878+00:00"
+    },
+    {
+      "title": "The Neuron Publishes Daily AI Roundup Detailing Tuesday’s Key Developments",
+      "urls": [
+        "https://aitoolsrecap.com/Blog/upcoming-ai-models-2026-release-tracker",
+        "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026",
+        "https://gizmochina.com/2026/12/01/upcoming-launches-december-2026",
+        "https://www.mojeek.com/search?q=generative+AI+tools+products+launches+today+key+updates+December+2026&fmt=news"
+      ],
+      "date": "2026-12-01T06:02:01.388970+00:00"
     }
   ],
-  "lastUpdated": "2026-12-01T05:32:11.087951+00:00"
+  "lastUpdated": "2026-12-01T06:02:01.389035+00:00"
 }
