@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "title": "NVIDIA Announces CEO Transition as Jensen Huang Resigns and Harvey Takes Interim Role",
-      "urls": [
-        "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-CEO-Transition/default.aspx",
-        "https://www.theverge.com/tech"
-      ],
-      "date": "2026-11-21T03:31:49.369639+00:00"
-    },
-    {
-      "title": "Google Introduces AI-Powered Docs Creation Tool to Streamline Personal Files and Emails",
-      "urls": [
-        "https://about.google",
-        "https://about.google/company-info",
-        "https://ai.google",
-        "https://mail.google.com"
-      ],
-      "date": "2026-11-21T04:01:51.078898+00:00"
-    },
-    {
       "title": "Haile Gebrselassie Inspires New Generation as Track and Field Commerciality Surges Worldwide",
       "urls": [
         "https://en.wikipedia.org/wiki/Marathon",
@@ -5372,7 +5354,19 @@
         "https://gg.deals/blog/new-video-games-in-december-2026-pc-and-console-titles-to-wrap-up-this-year"
       ],
       "date": "2026-12-01T03:31:40.725218+00:00"
+    },
+    {
+      "title": "Google DeepMind Says New AI Models Accelerate Development and Cut Costs Across Domains",
+      "urls": [
+        "https://androidheadlines.com/2026/11/google-deepmind-gemini-helping-improve-itself.html",
+        "https://business-standard.com/amp/technology/artificial-intelligence/google-deepmind-chief-says-ai-models-are-now-helping-build-better-ai-126113000575_1.html",
+        "https://www.techtimes.com/articles/329582/20261028/deepmind-genie-4-adds-native-audio-gemini-powered-reasoning-real-time-world-simulation.htm",
+        "https://deepmind.google/research/publications",
+        "https://www.cnbc.com/2026/09/30/google-gemini-4-argon-ai.html",
+        "https://gemini.google/release-notes"
+      ],
+      "date": "2026-12-01T04:01:54.333262+00:00"
     }
   ],
-  "lastUpdated": "2026-12-01T03:31:40.725275+00:00"
+  "lastUpdated": "2026-12-01T04:01:54.333330+00:00"
 }
