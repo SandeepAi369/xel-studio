@@ -1,32 +1,6 @@
 {
   "entries": [
     {
-      "title": "Regina Barzilay and James Collins Win Pritzker Prize for AI and Health Innovation",
-      "urls": [
-        "https://www.sciencedaily.com/news/health_medicine/pharmaceuticals",
-        "https://news.mit.edu/2026/regina-barzilay-jim-collins-win-pritzker-prize-ai-and-science-research-excellence-1102",
-        "https://www.mlb.com/DODGERS?msockid=2cd102c6fd756ce32cd21adefcc96d94",
-        "https://markets.businessinsider.com/news/currencies/ai-is-changing-how-medicines-are-discovered-these-4-stocks-are-positioned-to-benefit-ant-meds-rxrx-sdgr-1036783721",
-        "https://www.mlb.com/dodgers/community/foundation/about/team?msockid=2cd102c6fd756ce32cd21adefcc96d94",
-        "https://en.wikipedia.org/wiki/Applications_of_artificial_intelligence",
-        "https://zhidao.baidu.com/question/1702052666980628100.html"
-      ],
-      "date": "2026-11-21T11:03:38.121284+00:00"
-    },
-    {
-      "title": "Numero AI Acquires Chennai-Based Finance Automation Firm Royu to Expand Global AI-Driven Fintech Solutions",
-      "urls": [
-        "https://tracxn.com/d/unicorns/unicorns-in-india/__ujYf3QI9FSnpS3x-zJCSwnay2nENQhm1kAN-U8-6Kfg",
-        "https://www.equitypandit.com/indian-startup-ecosystem-sees-fresh-funding-in-november",
-        "https://money.rediff.com/news/market/bengaluru-leads-india-s-ai-startup-funding-unicorns/58309220261118",
-        "https://en.wikipedia.org/wiki/Venture_capital",
-        "https://inc42.com/buzz",
-        "https://en.wikipedia.org/wiki/Sequoia_Capital",
-        "https://yourstory.com/2026/05/startup-news-and-updates-daily-roundup-may-14-2026"
-      ],
-      "date": "2026-11-21T11:31:44.418575+00:00"
-    },
-    {
       "title": "National Trade Authority Introduces New Export Control Regulations For Dual‑Use Items And Quota Management",
       "urls": [
         "https://alinegpt.com/en/news/november-2026-foreign-trade-regulations",
@@ -5384,7 +5358,19 @@
         "https://pharma.economictimes.indiatimes.com/news/policy-and-regulations/india-us-trade-deal-generic-drugmakers-to-get-negotiated-outcome-in-section-232-probe/128033554"
       ],
       "date": "2026-12-01T11:02:18.512009+00:00"
+    },
+    {
+      "title": "OpenAI Halts GPT-6 Astra Rollout Following Internal Safety Alignment Concerns",
+      "urls": [
+        "https://www.cnbc.com/2026/09/29/openai-devday-2026-live-updates.html",
+        "https://openai.com/news/company-announcements",
+        "https://openai.com/index/introducing-gpt-5-5",
+        "https://note.com/merry_cobra8999/n/ne5c070dcc9e6?hl=en",
+        "https://www.bbc.com/news/articles/cm5y5nynl75ko",
+        "https://openai.com/news"
+      ],
+      "date": "2026-12-01T11:39:04.085110+00:00"
     }
   ],
-  "lastUpdated": "2026-12-01T11:02:18.512069+00:00"
+  "lastUpdated": "2026-12-01T11:39:04.085187+00:00"
 }
