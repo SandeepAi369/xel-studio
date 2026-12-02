@@ -1,19 +1,6 @@
 {
   "entries": [
     {
-      "title": "Nashville International Airport Launches New Accessibility Service for Travelers with Disabilities",
-      "urls": [
-        "https://www.nvaccess.org/post/in-process-13th-november-2026",
-        "https://www.nvaccess.org/post/in-process-2nd-november-2026",
-        "https://www.loc.gov/nls/new-materials/talking-book-topics/talking-book-topics-november-december-2026",
-        "https://toptechtidbits.com/newsletter-11-19-2026",
-        "https://www.mojeek.com/search?q=screen+reader+accessibility+blind+people+technology+news+fresh+announcements+November+2026&fmt=news",
-        "https://www.disabilityin.org/articles-and-updates/november-digital-accessibility-roundup",
-        "https://ood.ohio.gov/accessible-ohio/accessible-ohio-blog/screen-reader-advancements-2026"
-      ],
-      "date": "2026-11-22T05:32:05.121912+00:00"
-    },
-    {
       "title": "Google Invests $5 Million in IIT Kharagpur to Accelerate AI Research Capacity",
       "urls": [
         "https://thehindu.com/education/news-from-the-world-of-education-november-18-2026/article71716129.ece",
@@ -5398,7 +5385,18 @@
         "https://www.voiceofsap.org/india-union-budget-2026-2027-push-toward-disability-inclusion-empowerment-and-economic-participation"
       ],
       "date": "2026-12-02T05:31:40.868278+00:00"
+    },
+    {
+      "title": "DeepMind Highlights Alignment Progress and Open Challenges in 2026 AI Safety Report",
+      "urls": [
+        "https://www.forbes.com/sites/siladityaray/2026/12/01/anthropic-reveals-ai-cryptography-breakthrough-but-says-existing-encryption-remains-safe",
+        "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+        "https://www.techtimes.com/articles/331899/20261201/anthropic-delays-ai-training-address-newly-discovered-safety-issues-ceo-says.htm",
+        "https://www.cio.com/article/4120901/anthropics-claude-ai-gets-a-new-constitution-embedding-safety-and-ethics.html",
+        "https://claude5.com/news/ai-safety-2026-alignment-progress-and-open-challenges"
+      ],
+      "date": "2026-12-02T06:01:54.648227+00:00"
     }
   ],
-  "lastUpdated": "2026-12-02T05:31:40.868335+00:00"
+  "lastUpdated": "2026-12-02T06:01:54.648284+00:00"
 }
