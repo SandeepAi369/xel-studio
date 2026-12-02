@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "title": "Best Buy Offers Apple Watch Discounts Highlighted By Digital Trends Black Friday Review",
-      "urls": [
-        "https://www.digitaltrends.com",
-        "https://www.mojeek.com/search?q=mental+health+digital+wellness+technology+news+new+developments+November+2026&fmt=news"
-      ],
-      "date": "2026-11-22T23:31:54.057928+00:00"
-    },
-    {
       "title": "AWS Showcases New AI Infrastructure and 78B Model at Las Vegas Conference",
       "urls": [
         "https://builder.aws.com/content/3LzfW9FotVt9721fGSrx2xjV07A/aws-november-2026-latest-innovations-in-ai-cloud-infrastructure-and-developer-tools",
@@ -5324,7 +5316,19 @@
         "https://www.secondtalent.com/resources/deep-learning-frameworks-open-source-community"
       ],
       "date": "2026-12-02T23:03:43.149559+00:00"
+    },
+    {
+      "title": "India Launches Free HPV Vaccination Drive for 11.5 Million Girls in 90 Days",
+      "urls": [
+        "https://www.mojeek.com/search?q=India+public+health+WHO+disease+prevention+news+latest+updates+December+2026&fmt=news",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13570285",
+        "https://cdn.who.int/media/docs/default-source/searo/whe/wherepib/2026_02_searo_epi_bulletin.pdf",
+        "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00128-2/fulltext",
+        "https://nhm.gov.in",
+        "https://www.who.int/southeastasia/outbreaks-and-emergencies/nipah-virus/2026-DON593"
+      ],
+      "date": "2026-12-02T23:32:01.947710+00:00"
     }
   ],
-  "lastUpdated": "2026-12-02T23:03:43.149619+00:00"
+  "lastUpdated": "2026-12-02T23:32:01.947789+00:00"
 }
