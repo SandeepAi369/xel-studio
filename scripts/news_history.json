@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "German States Adopt Nextcloud Collaboration for Schools, Chimera Linux Gains NVIDIA Driver Support",
-      "urls": [
-        "https://9to5linux.com/9to5linux-weekly-roundup-november-22nd-2026",
-        "https://opensource.googleblog.com/2026/11/this-week-in-open-source-nov-20.html",
-        "https://lwn.net/free",
-        "https://linuxiac.com/linuxiac-weekly-wrap-up-week-45-2026-november-2-8",
-        "https://www.tomshardware.com/software/operating-systems/linux"
-      ],
-      "date": "2026-11-22T14:31:36.360626+00:00"
-    },
-    {
       "title": "Imperial College London AI Spin‑Out Acquired By Neurotech Firm to Boost Brain Health Tools",
       "urls": [
         "https://www.digitalhealth.net/news",
@@ -5365,7 +5354,17 @@
         "https://time.com/article/2026/11/30/climate-2C-november-global-temperatures"
       ],
       "date": "2026-12-02T14:02:01.032767+00:00"
+    },
+    {
+      "title": "OpenAI Merges ChatGPT and Codex Usage Limits Into Shared Allowance Starting December",
+      "urls": [
+        "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-2-december-2026-writers-return-sharad-pawar-trust-awards-delimitation-tamil-nadu-rain-weather-stock-market-gold-price-aqi-accident-10987671",
+        "https://timesofindia.indiatimes.com/education/news/openai-to-combine-chatgpt-and-codex-usage-limits-from-december-what-plus-pro-and-business-subscribers-need-to-know-about-the-shared-allowance/articleshow/136188042.cms",
+        "https://blog.mean.ceo/open-source-ai-news-december-2026",
+        "https://economictimes.indiatimes.com/tech/information-tech/corover-ai-tech-mahindra-partner-on-india-origin-ai/articleshow/134414036.cms"
+      ],
+      "date": "2026-12-02T14:32:16.854527+00:00"
     }
   ],
-  "lastUpdated": "2026-12-02T14:02:01.032829+00:00"
+  "lastUpdated": "2026-12-02T14:32:16.854607+00:00"
 }
