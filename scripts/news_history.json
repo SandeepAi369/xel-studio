@@ -1,20 +1,6 @@
 {
   "entries": [
     {
-      "title": "TechNode Ranks Eleven Open-Source LLMs Highlighting Hy4’s 770B Parameters and 1M Token Context",
-      "urls": [
-        "https://geotoolbox.ai/blog/best-open-source-llms",
-        "https://www.buildmvpfast.com/articles/best-llms-2026-guide",
-        "https://artificialintelligenceherald.com/ai-news-today",
-        "https://thehype.news/calendar/releases",
-        "https://blog.mean.ceo/open-source-ai-news-november-2026",
-        "https://kanerika.com/blogs/recent-developments-in-ai",
-        "https://blog.mean.ceo/large-language-model-news-november-2026",
-        "https://linuxfoundation.org/blog/linux-foundation-newsletter-november-2026"
-      ],
-      "date": "2026-11-22T05:01:44.217956+00:00"
-    },
-    {
       "title": "Nashville International Airport Launches New Accessibility Service for Travelers with Disabilities",
       "urls": [
         "https://www.nvaccess.org/post/in-process-13th-november-2026",
@@ -5389,7 +5375,17 @@
         "https://globenewswire.com/news-release/2026/11/30/3412238/28124/en/sports-technology-global-strategic-business-report-2026-capitalize-on-18-7-cagr-and-a-us-57-5-billion-market-by-2032-benchmark-apple-cisco-ibm-adidas-ag-and-samsung.html"
       ],
       "date": "2026-12-02T04:31:43.756782+00:00"
+    },
+    {
+      "title": "TensorFlow and PyTorch Face Off as Developers Choose Learning Path in 2026",
+      "urls": [
+        "https://pytorch.org/blog/pytorch-day-japan-2026-comes-to-tokyo",
+        "https://itsourcecode.com/ai-framework/tensorflow-vs-pytorch-2026-complete-comparison",
+        "https://tekkix.com/articles/ai/2026/02/pytorch-vs-tensorflow-what-to-choose-for-deep",
+        "https://sharpskill.dev/en/blog/data-science/pytorch-vs-tensorflow-2026"
+      ],
+      "date": "2026-12-02T05:01:49.678543+00:00"
     }
   ],
-  "lastUpdated": "2026-12-02T04:31:43.756850+00:00"
+  "lastUpdated": "2026-12-02T05:01:49.678649+00:00"
 }
