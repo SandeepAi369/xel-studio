@@ -1,29 +1,6 @@
 {
   "entries": [
     {
-      "title": "USGS Releases Satellite Images Highlighting Hawaiian Volcano Activity and Safety Alerts",
-      "urls": [
-        "https://www.usgs.gov/programs/VHP/news",
-        "https://www.orbisweather.com/weekly-earth-watch-volcanoes-earthquakes-natural-hazards-november-16-22-2026",
-        "https://earthquake.usgs.gov/earthquakes/map/Earthquaketoday",
-        "https://www.tripadvisor.in/Restaurants-g304554-c8-Mumbai_Maharashtra.html",
-        "https://earthquake.usgs.gov/earthquakes/map?extent=47.37045%2C-123.20206&extent=47.90253%2C-122.20505&range=month&magnitude=all&listOnlyShown=true&baseLayer=street&settings=true",
-        "https://en.wikipedia.org/wiki/2023%E2%80%932025_Sundhn%C3%BAkur_eruptions",
-        "https://www.tripadvisor.in/Restaurants-g304551-c8-New_Delhi_National_Capital_Territory_of_Delhi.html"
-      ],
-      "date": "2026-11-23T01:32:08.045727+00:00"
-    },
-    {
-      "title": "NVIDIA Acquires Hugging Face to Boost Open-Weight AI Model Collaboration",
-      "urls": [
-        "https://builtin.com/articles/what-is-hugging-face",
-        "https://huggingface.co/blog/daya-shankar/open-source-llms",
-        "https://en.wikipedia.org/wiki/2026_cyberattacks_by_rogue_OpenAI_agents",
-        "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face"
-      ],
-      "date": "2026-11-23T02:01:50.887124+00:00"
-    },
-    {
       "title": "Ayushman Bharat Digital Mission Crosses 93.95 Crore IDs, Boosting Global Health Leadership",
       "urls": [
         "https://ddindia.co.in/2026/11/centre-reviews-ayushman-bharat-schemes-sets-roadmap-to-improve-healthcare-outcomes-and-digital-integration",
@@ -5340,7 +5317,16 @@
         "https://www.iea.org/reports/india-renewable-energy-market-report-2026/executive-summary"
       ],
       "date": "2026-12-03T01:31:40.491334+00:00"
+    },
+    {
+      "title": "PyTorch and TensorFlow Face Head‑to‑Head as Developers Seek Clear Guidance",
+      "urls": [
+        "https://www.toptal.com/developers/deep-learning/pytorch-vs-tensorflow",
+        "https://nerdleveltech.com/the-best-opensource-ai-tools-in-2025-power-freedom-and-practicality",
+        "https://uvik.net/blog/pytorch-vs-tensorflow"
+      ],
+      "date": "2026-12-03T02:02:05.219798+00:00"
     }
   ],
-  "lastUpdated": "2026-12-03T01:31:40.491389+00:00"
+  "lastUpdated": "2026-12-03T02:02:05.219867+00:00"
 }
