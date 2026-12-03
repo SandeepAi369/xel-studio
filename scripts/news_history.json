@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "title": "Mahindra and CoRover.ai Expand BharatGPT to Deliver Scalable Multilingual AI Across India",
-      "urls": [
-        "https://www.zeebiz.com/companies/news-tech-mahindra-partners-coroverai-to-expand-bharatgpt-sovereign-ai-globally-402730",
-        "https://timesofindia.indiatimes.com/india/coroverai-unveils-bharatgpt-indias-first-indigenous-generative-ai-llm/articleshow/106888408.cms",
-        "https://analyticsindiamag.com/ai-features/everything-you-need-to-know-about-bharatgpt",
-        "https://www.thebharatbiz.com/news-detail/bharatgpt-indias-indigenous-ai-engine-set-to-transform-the-nation",
-        "https://dev.to/nashetking/bharatgpt-the-next-generation-ai-language-model-296c",
-        "https://github.com/Anvesh-21/BharatGPT"
-      ],
-      "date": "2026-11-23T23:02:02.310262+00:00"
-    },
-    {
       "title": "NIH announced that a dedicated research team has begun laying the scientific groundwork for a new treatment specifically aimed at",
       "urls": [
         "https://www.nih.gov/news-events/news-releases",
@@ -5297,7 +5285,15 @@
         "https://casrai.org/news/mistral-releases-clipstral-open-multimodal-embedding-model-research-2026"
       ],
       "date": "2026-12-03T23:01:57.410226+00:00"
+    },
+    {
+      "title": "Congress Passes Defense Authorization Bill Accelerating Export Licenses for Advanced Technology",
+      "urls": [
+        "https://www.govinfo.gov/content/pkg/BILLS-116hr6395enr/pdf/BILLS-116hr6395enr.pdf",
+        "https://docs.house.gov/billsthisweek/20231211/FY24%20NDAA%20Conference%20Report%20-%20%20FINAL.pdf"
+      ],
+      "date": "2026-12-03T23:31:39.570811+00:00"
     }
   ],
-  "lastUpdated": "2026-12-03T23:01:57.410301+00:00"
+  "lastUpdated": "2026-12-03T23:31:39.570873+00:00"
 }
