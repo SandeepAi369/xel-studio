@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "Mojeek Appears as Sole Entry in Recent Search Result Compilation",
-      "urls": [
-        "https://htworld.co.uk/news/products/health-tech-innovation-roundup-november-2026",
-        "https://healthtechdigital.com/digital/telehealth",
-        "https://www.mojeek.com/search?q=telemedicine+digital+health+innovation+news+news+today+November+2026&fmt=news",
-        "https://en.wikipedia.org/wiki/Partners_In_Health"
-      ],
-      "date": "2026-11-23T19:01:56.642731+00:00"
-    },
-    {
       "title": "Google DeepMind Unveils Gemini 4 Neon Coding Agent and Robotics 2.5 Enhancements",
       "urls": [
         "https://deepmind.google/blog",
@@ -5285,7 +5275,17 @@
         "https://techcrunch.com/2026/07/04/what-is-mistral-ai-everything-to-know-about-the-openai-competitor"
       ],
       "date": "2026-12-03T18:32:16.750130+00:00"
+    },
+    {
+      "title": "Mojeek Appears As Only Entry In Recent Search Results Highlighting Limited Public Updates",
+      "urls": [
+        "https://mmm-online.com/news/five-things-for-pharma-marketers-december-3-2026",
+        "https://sciencedaily.com/news/top/health",
+        "https://healthitanswers.net/health-it-business-news-december-3-2026",
+        "https://www.mojeek.com/search?q=medical+technology+health+research+discovery+news+this+week+December+2026&fmt=news"
+      ],
+      "date": "2026-12-03T19:02:10.047642+00:00"
     }
   ],
-  "lastUpdated": "2026-12-03T18:32:16.750187+00:00"
+  "lastUpdated": "2026-12-03T19:02:10.047713+00:00"
 }
