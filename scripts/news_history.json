@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "title": "Chatbots Boost Mental Health Access as Survey Shows Growing Patient Use",
-      "urls": [
-        "https://www.healthitanswers.net",
-        "https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response",
-        "https://www.gov.uk/government/collections/digital-mental-health-technology",
-        "https://www.nature.com/articles/s41599-025-06441-z",
-        "https://www.apa.org/pubs/reports/chatbots-mental-health-2026",
-        "https://www.hindustantimes.com/lifestyle/spiritual/global-wellness-day-2026-why-the-new-generation-is-shifting-to-mental-wellness-post-pandemic-101781123722074.html"
-      ],
-      "date": "2026-11-23T07:31:38.065017+00:00"
-    },
-    {
       "title": "SpaceX Skips Booster Catch on Starship Launch to Focus on Reusability Testing",
       "urls": [
         "https://www.nasa.gov/blogs/spacestation/2026/10/13/spacex-dragon-counts-down-to-launch-for-station-resupply-mission",
@@ -5313,7 +5301,17 @@
         "https://www.sci.gov.in/all-updates"
       ],
       "date": "2026-12-03T07:01:58.126538+00:00"
+    },
+    {
+      "title": "HealthCare.gov Revamps Portal to Simplify Premium Payments and Eligibility Guidance",
+      "urls": [
+        "https://www.mojeek.com/search?q=healthcare+technology+innovation+AI+medical+news+this+week+December+2026&fmt=news",
+        "https://www.bls.gov/ooh/healthcare",
+        "https://www.healthcare.gov",
+        "https://www.fussballdaten.de/vereine/fc-arsenal/tabelle"
+      ],
+      "date": "2026-12-03T07:31:54.084566+00:00"
     }
   ],
-  "lastUpdated": "2026-12-03T07:01:58.126601+00:00"
+  "lastUpdated": "2026-12-03T07:31:54.084628+00:00"
 }
