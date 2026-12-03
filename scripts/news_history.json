@@ -1,19 +1,6 @@
 {
   "entries": [
     {
-      "title": "OpenAI Launches Local API Inference in India to Remove Deployment Barriers",
-      "urls": [
-        "https://opensourcegen.com/blog/open-source-ai-model-releases-november-2026",
-        "https://casrai.org/news/openai-india-api-inference-residency-november-2026",
-        "https://www.mojeek.com/search?q=Indian+developers+open+source+AI+contributions+news+fresh+announcements+November+2026&fmt=news",
-        "https://blog.mean.ceo/latest-ai-announcements-news-november-2026",
-        "https://newsbytesapp.com/news/science/openai-india-program-applications-open-november-30-3-seats-each/tldr",
-        "https://dev.to/gksu_demirci_56f752953e7/weekly-ai-digest-november-23-2026-2e2h",
-        "https://www.gla.ac.uk/schools/computing/research/researchsections/systems-section/events"
-      ],
-      "date": "2026-11-23T18:32:12.757239+00:00"
-    },
-    {
       "title": "Mojeek Appears as Sole Entry in Recent Search Result Compilation",
       "urls": [
         "https://htworld.co.uk/news/products/health-tech-innovation-roundup-november-2026",
@@ -5286,7 +5273,19 @@
         "https://www.mojeek.com/search?q=earthquake+volcano+natural+disaster+news+today+new+developments+December+2026&fmt=news"
       ],
       "date": "2026-12-03T18:02:33.014953+00:00"
+    },
+    {
+      "title": "Mistral AI Unveils Clipstral Embedder and Large 4 Model, Setting New Standards in Open‑Source Multimodal AI",
+      "urls": [
+        "https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral",
+        "https://mistral.ai/careers",
+        "https://semafor.com/article/12/03/2026/mistrals-latest-ai-model-tackles-physics-instead-of-language",
+        "https://builtin.com/articles/mistral-ai",
+        "https://siliconangle.com/2026/10/06/mistral-launches-open-source-mistral-large-4-details-ai-roadmap",
+        "https://techcrunch.com/2026/07/04/what-is-mistral-ai-everything-to-know-about-the-openai-competitor"
+      ],
+      "date": "2026-12-03T18:32:16.750130+00:00"
     }
   ],
-  "lastUpdated": "2026-12-03T18:02:33.015015+00:00"
+  "lastUpdated": "2026-12-03T18:32:16.750187+00:00"
 }
