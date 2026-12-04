@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "Mistral AI Unveils Mistral Large 2 Model to Boost Open‑Weight AI Capabilities",
-      "urls": [
-        "https://mistral.ai/news",
-        "https://techcrunch.com/2026/10/29/mistral-releases-weights-for-its-trillion-parameter-ai-model-targeting-cybersecurity",
-        "https://docs.mistral.ai/models",
-        "https://mistral.ai",
-        "https://intuitionlabs.ai/articles/mistral-large-3-moe-llm-explained"
-      ],
-      "date": "2026-11-24T14:31:46.957122+00:00"
-    },
-    {
       "title": "AIIMS Bhubaneswar Announces Research Officer Recruitment Result for National Medical Research Initiative",
       "urls": [
         "https://capfims.aiims.edu",
@@ -5286,7 +5275,21 @@
         "https://www.mojeek.com/search?q=extreme+weather+flooding+hurricane+disaster+news+this+week+December+2026&fmt=news"
       ],
       "date": "2026-12-04T14:02:15.571824+00:00"
+    },
+    {
+      "title": "Ecosia Switches To Chinese Open‑Source AI Models, Ends Mistral Partnership",
+      "urls": [
+        "https://www.semafor.com/article/12/03/2026/mistrals-latest-ai-model-tackles-physics-instead-of-language",
+        "https://www.heise.de/en/news/Adieu-Mistral-Ecosia-switches-to-Chinese-open-source-AI-models-11481432.html",
+        "https://casrai.org/news/mistral-crashtral-vehicle-crash-simulation-preview-2026",
+        "https://www.heise.de/en/news/Leanstral-1-5-Mistral-s-AI-model-for-formal-proofs-is-open-source-11355532.html",
+        "https://chat.mistral.ai/login?return_to=%2Fwork",
+        "https://www.koreaherald.com/article/10958013",
+        "https://chat.mistral.ai",
+        "https://console.mistral.ai/home"
+      ],
+      "date": "2026-12-04T14:32:07.570060+00:00"
     }
   ],
-  "lastUpdated": "2026-12-04T14:02:15.571898+00:00"
+  "lastUpdated": "2026-12-04T14:32:07.570129+00:00"
 }
