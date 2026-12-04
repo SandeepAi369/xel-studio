@@ -1,34 +1,6 @@
 {
   "entries": [
     {
-      "title": "World Economic Forum Highlights Ten Emerging Technologies Driving Clean Power",
-      "urls": [
-        "https://weforum.org/media/emerging-energy-technologies-clean-secure-future",
-        "https://unfccc.int/news/cop31-delivers-important-progress-across-negotiations-and-action-agenda-advancing-implementation-but",
-        "https://www.originbrief.app/en/reports/climate-tech-clean-energy/2026-11-23/weekly",
-        "https://blog.mean.ceo/cleantech-news-november-2026",
-        "https://www.sciencedaily.com/news/earth_climate/renewable_energy",
-        "https://sustainabilityonline.net/news/sustainabilityonline-the-sustainability-brief-24-november-2026",
-        "https://climateactapp.substack.com/p/your-weekly-dose-of-climate-hope-c42",
-        "https://www.mojeek.com/search?q=climate+technology+clean+energy+innovation+news+breaking+developments+November+2026&fmt=news",
-        "https://en.wikipedia.org/wiki/Renewable_energy"
-      ],
-      "date": "2026-11-24T22:31:44.235498+00:00"
-    },
-    {
-      "title": "FBI Issues Flash Alert on ARTEX AI Tool Enabling Machine‑Speed Cyberattacks",
-      "urls": [
-        "https://af.net/realtime/ovhcloud-releases-open-weight-7b-olala-mini-llm-under-apache-2-0",
-        "https://www.llm-releases.com",
-        "https://www.ic3.gov/CSA/2026/261113.pdf",
-        "https://www.fasken.com/en/knowledge/2026/11/fbi-warns-of-ai-driven-cyberattacks-operating-at-machine-speed",
-        "https://fortune.com/2026/11/24/openai-chief-scientist-thinks-perplexity-might-be-the-key-to-coordinating-an-ai-slowdown",
-        "https://www.infosecurity-magazine.com/news/chinese-ai-models-top",
-        "https://www.aha.org/news/headline/2026-11-18-advisory-details-cisa-alert-critical-java-vulnerability"
-      ],
-      "date": "2026-11-24T23:01:50.540280+00:00"
-    },
-    {
       "title": "All India Institute of Medical Sciences Expands Online Portal Features for Students and Staff",
       "urls": [
         "https://www.aiimsexams.ac.in/info/Course.html",
@@ -5288,7 +5260,18 @@
         "https://www.theguardian.com/australia-news/2026/apr/18/privately-protected-managed-land-australia-biodiversity-protection"
       ],
       "date": "2026-12-04T22:31:41.576621+00:00"
+    },
+    {
+      "title": "Mistral AI Introduces Sovereign Open‑Weight Models for Full Enterprise Control",
+      "urls": [
+        "https://mistral.ai/news",
+        "https://mistral.ai",
+        "https://docs.mistral.ai/models",
+        "https://www.cnbc.com/2026/10/06/mistral-ai-model-le-chonk.html",
+        "https://www.heise.de/en/news/Mistral-AI-New-Medium-3-5-Language-Model-and-Cloud-Coding-Agents-11278054.html"
+      ],
+      "date": "2026-12-04T23:02:15.411986+00:00"
     }
   ],
-  "lastUpdated": "2026-12-04T22:31:41.576712+00:00"
+  "lastUpdated": "2026-12-04T23:02:15.412053+00:00"
 }
