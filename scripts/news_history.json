@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "Yesil Science Introduces Automated Surgical Timestamp System to Cut Administrative Delays",
-      "urls": [
-        "https://yesilscience.com/the-brief-2026-11-23",
-        "https://hai.stanford.edu/ai-index/2026-ai-index-report/medicine",
-        "https://theneuron.ai/digest/everything-that-happened-in-ai-today-november-24-2026"
-      ],
-      "date": "2026-11-24T07:31:39.400580+00:00"
-    },
-    {
       "title": "Microsoft Showcases Frontier Ecosystem at Ignite 2026 Conference Driving Innovation Across Cloud AI and Developer Tools",
       "urls": [
         "https://blog.google/innovation-and-ai/technology/ai/google-io-2026-all-our-announcements",
@@ -5295,7 +5286,20 @@
         "https://indianbank.bank.in/en/internet-banking"
       ],
       "date": "2026-12-04T07:03:16.360481+00:00"
+    },
+    {
+      "title": "Telemedicine Drives $1.78 Trillion Digital Health Market Growth Amid Shifting Patient Use Patterns",
+      "urls": [
+        "https://en.wikipedia.org/wiki/Telehealth",
+        "https://en.wikipedia.org/wiki/Artificial_intelligence_in_healthcare",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11298029",
+        "https://finance.yahoo.com/healthcare/articles/global-digital-health-market-size-152700069.html",
+        "https://www.hopkinsmedicine.org/health/expert-qa/benefits-of-telemedicine",
+        "https://medicalxpress.com/news/2026-08-telemedicine-chronic-endocrine-behavioral-health.html",
+        "https://www.americantelemed.org/news"
+      ],
+      "date": "2026-12-04T07:31:42.941842+00:00"
     }
   ],
-  "lastUpdated": "2026-12-04T07:03:16.360553+00:00"
+  "lastUpdated": "2026-12-04T07:31:42.941910+00:00"
 }
