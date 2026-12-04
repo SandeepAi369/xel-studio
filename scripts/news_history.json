@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "AIIMS Bhubaneswar Announces Research Officer Recruitment Result for National Medical Research Initiative",
-      "urls": [
-        "https://capfims.aiims.edu",
-        "https://www.aiimsexams.ac.in/otr",
-        "https://www.aiimsmangalagiri.edu.in",
-        "https://aiimsbhubaneswar.nic.in"
-      ],
-      "date": "2026-11-24T15:02:04.222474+00:00"
-    },
-    {
       "title": "Anthropic Unveils Claude Fable 5.2 and Claude Mythos 5.2 Amid IPO Preparations",
       "urls": [
         "https://www.anthropic.com",
@@ -5289,7 +5279,15 @@
         "https://console.mistral.ai/home"
       ],
       "date": "2026-12-04T14:32:07.570060+00:00"
+    },
+    {
+      "title": "Telemedicine Digital Health Innovation News New Developments December 2026 — Latest Developments and Key Updates",
+      "urls": [
+        "https://www.sermo.com/resources/future-of-telemedicine",
+        "https://en.wikipedia.org/wiki/Partners_In_Health"
+      ],
+      "date": "2026-12-04T15:02:18.248184+00:00"
     }
   ],
-  "lastUpdated": "2026-12-04T14:32:07.570129+00:00"
+  "lastUpdated": "2026-12-04T15:02:18.248258+00:00"
 }
