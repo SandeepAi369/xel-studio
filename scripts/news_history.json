@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "CoRover.ai Taps NVIDIA Infrastructure To Deploy Offline BharatGPT Across India",
-      "urls": [
-        "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-24-november-2026-thirupparankundram-security-deepathoon-delhi-road-sweeping-machines-delay-10975898",
-        "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-13-november-2026-delhi-aqi-severe-aiims-iaf-officer-espionage-adani-satara-10961128",
-        "https://cio.economictimes.indiatimes.com/news/corporate-news/corover-ai-taps-nvidia-infrastructure-for-offline-bharatgpt-deployment/128813402"
-      ],
-      "date": "2026-11-24T05:01:56.898243+00:00"
-    },
-    {
       "title": "National Organization on Disability Launches Top Tech Tidbits Weekly Broadcast for Inclusive Technology",
       "urls": [
         "https://toptechtidbits.com/newsletter-11-12-2026",
@@ -5282,7 +5273,22 @@
         "https://sport.sky.de/olympia"
       ],
       "date": "2026-12-04T04:32:29.358745+00:00"
+    },
+    {
+      "title": "Radeon Releases Linux Driver Enhancements Boosting GPU Support Ahead of Kernel 6.19",
+      "urls": [
+        "https://opensource.googleblog.com/2026",
+        "https://www.phoronix.com/news/December-2025-Recap",
+        "https://lwn.net/daily",
+        "https://www.geeksforgeeks.org/linux-unix/linux-tutorial",
+        "https://www.geeksforgeeks.org/linux-unix/introduction-to-linux-operating-system",
+        "https://www.redhat.com/en/topics/linux/what-is-linux",
+        "https://www.linuxfoundation.org/blog/linux-foundation-newsletter-october-2026",
+        "https://distro.watch/distros",
+        "https://www.nhl.com/oilers/roster"
+      ],
+      "date": "2026-12-04T05:02:17.029677+00:00"
     }
   ],
-  "lastUpdated": "2026-12-04T04:32:29.358828+00:00"
+  "lastUpdated": "2026-12-04T05:02:17.029757+00:00"
 }
