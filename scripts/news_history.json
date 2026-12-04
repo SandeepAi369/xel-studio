@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "World Meteorological Organization Sets 2027 Goal for Global Multi‑Hazard Early Warning Network",
-      "urls": [
-        "https://wmo.int/themes/climate"
-      ],
-      "date": "2026-11-24T01:31:46.632492+00:00"
-    },
-    {
       "title": "Google Opens TorchTPU Source Code to Enable One‑Line PyTorch Switch to TPUs",
       "urls": [
         "https://www.techtimes.com/articles/329303/20261021/switch-your-pytorch-model-nvidia-google-tpus-one-line-torchtpu-now-open-source.htm",
@@ -5283,7 +5276,18 @@
         "https://thebetterindia.com/innovation/tacto-students-coding-device-visually-impaired-12050629"
       ],
       "date": "2026-12-04T01:15:31.698319+00:00"
+    },
+    {
+      "title": "Study Shows Human‑Driven Climate Change Makes Super El Niño Six Times More Likely",
+      "urls": [
+        "https://wmo.int/news/media-centre/state-of-climate-2026-gives-new-meaning-phrase-charts",
+        "https://creation.com/en/articles/climate-change",
+        "https://www.upi.com/Top_News/World-News/2026/12/02/australia-study-links-greater-El-Nino-intensity-human-induced-climate-change/9121796235594",
+        "https://phys.org/news/2026-12-climate-potentially-el-nio.html",
+        "https://www.merriam-webster.com/dictionary/climate"
+      ],
+      "date": "2026-12-04T01:31:57.473329+00:00"
     }
   ],
-  "lastUpdated": "2026-12-04T01:15:31.698408+00:00"
+  "lastUpdated": "2026-12-04T01:31:57.473401+00:00"
 }
