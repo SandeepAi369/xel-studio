@@ -1,35 +1,6 @@
 {
   "entries": [
     {
-      "title": "AMD Unveils Full‑Stack Compute Platform to Challenge Nvidia’s AI Chip Dominance",
-      "urls": [
-        "https://digitimes.com/news/a20261123PD211/amd-acquisition-ai-chip-nvidia-hardware.html",
-        "https://digitimes.com/news/a20261123VL210/nvidia-capacity-substrate-ai-chip-data-center.html",
-        "https://www.tomshardware.com/tech-industry/supercomputers/this-week-on-toms-hardware-premium-21-november-2026-amd-nvidia-and-more-show-off-the-future-of-high-performance-computing-at-sc26",
-        "https://ir.amd.com/news-events/press-releases/detail/1294/aai-2026-amd-delivers-full-stack-compute-for-the-agentic-ai-era",
-        "https://digitimes.com/news/a20261120PD233/nvidia-jensen-huang-president-google-component.html",
-        "https://www.cnbc.com/2026/05/08/wall-street-ai-chip-love-moves-from-nvidia-to-intel-amd-and-micron.html",
-        "https://www.hindustantimes.com/world-news/us-news/chip-stocks-decline-why-nvidia-amd-micron-and-sk-hynix-shares-are-falling-101783952497001.html",
-        "https://nvidianews.nvidia.com/online-press-kit/gtc-2026-news"
-      ],
-      "date": "2026-11-24T11:32:17.369780+00:00"
-    },
-    {
-      "title": "EU Countries Unveil Rwanda Deportation Plan Amid Migration Crackdown Targeting Asylum Seekers Across Member States",
-      "urls": [
-        "https://news.un.org/en/audio/2026/11/1168754",
-        "https://martinplaut.com/2026/11/19/eepa-situation-report-horn-of-africa-no-781-19-november-2026",
-        "https://www.migrationyorkshire.org.uk/kmr/news/migration-news-roundup-week-commencing-16-november-2026",
-        "https://www.thenewhumanitarian.org",
-        "https://www.ochaopt.org/content/humanitarian-situation-report-18-november-2026",
-        "https://www.ochaopt.org/content/humanitarian-situation-report-13-november-2026",
-        "https://reliefweb.int/report/yemen/unhcr-yemen-operational-update-november-2026",
-        "https://www.ochaopt.org/content/humanitarian-situation-report-5-november-2026",
-        "https://www.unhcr.org/news/stories/hungarian-refugee-crisis-offers-lessons-global-solidarity-70-years"
-      ],
-      "date": "2026-11-24T12:01:57.915244+00:00"
-    },
-    {
       "title": "Vithya Ramraj Sets Record Run, Earns National Recognition Amid Asian Games Success",
       "urls": [
         "https://sportstar.thehindu.com/other-sports/sportstar-aces-awards-2026-report-winners-full-list-highlights-details-indian-women-sport/article70740957.ece",
@@ -5311,7 +5282,17 @@
         "https://openai.com/index/introducing-gpt-4-5"
       ],
       "date": "2026-12-04T11:31:53.170394+00:00"
+    },
+    {
+      "title": "Rohit Pawar Resigns From NCP(SP) Prompting BJD Support for Delimitation Bills",
+      "urls": [
+        "https://indianexpress.com/about/supreme-court",
+        "https://www.supremecourtcases.com/category/latest-judgments",
+        "https://thehindu.com/news/top-news-of-the-day-on-december-3-2026/article71772825.ece",
+        "https://thehindu.com/news/top-news-of-the-day-on-december-2-2026/article71769179.ece"
+      ],
+      "date": "2026-12-04T12:02:09.946802+00:00"
     }
   ],
-  "lastUpdated": "2026-12-04T11:31:53.170461+00:00"
+  "lastUpdated": "2026-12-04T12:02:09.946876+00:00"
 }
