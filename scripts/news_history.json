@@ -1,20 +1,6 @@
 {
   "entries": [
     {
-      "title": "World Health Organization, FDA, and NICE Advance Global Digital Wellness Standards for Health Apps",
-      "urls": [
-        "https://brainwavepost.com/article/digital-mental-health-technologies-standards-2026",
-        "https://www.apna.org/news/psychiatric-mental-health-monthly-news-digest-november-2026",
-        "https://www.risingtrends.co/trends/mental-health-trends-2026",
-        "https://startupsavant.com/startups-to-watch/mental-health",
-        "https://news.mit.edu/topic/mental-health",
-        "https://link.springer.com/article/10.1186/s42269-026-01419-6",
-        "https://en.wikipedia.org/wiki/The_Anxious_Generation",
-        "https://www.healthline.com/health-news"
-      ],
-      "date": "2026-11-24T19:02:26.093910+00:00"
-    },
-    {
       "title": "Meta Unveils Llama 3.1 405B Model to Accelerate Open‑Source AI Development",
       "urls": [
         "https://www.secondtalent.com/resources/every-llama-ai-model-explained-compared",
@@ -5278,7 +5264,18 @@
         "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-3-2026"
       ],
       "date": "2026-12-04T18:32:22.779144+00:00"
+    },
+    {
+      "title": "India Government Says No AIIMS in Kerala Until 2031, Delays Tertiary Care Expansion",
+      "urls": [
+        "https://www.aiimsexams.ac.in",
+        "https://www.thehindu.com/news/national/kerala/no-aiims-for-kerala-for-now-centre-tells-kerala-high-court/article71773952.ece",
+        "https://newindianexpress.com/states/kerala/2026/Dec/03/no-aiims-for-keralam-before-2031-centre-in-kerala-hc",
+        "https://timesofindia.indiatimes.com/india/twenty-aiims-join-hands-to-create-pan-india-health-research-consortium/articleshow/127800065.cms",
+        "https://timesofindia.indiatimes.com/city/kochi/no-plan-to-set-up-aiims-in-keralam-till-2031-central-govt-tells-hc/articleshow/136425463.cms"
+      ],
+      "date": "2026-12-04T19:02:45.399217+00:00"
     }
   ],
-  "lastUpdated": "2026-12-04T18:32:22.779200+00:00"
+  "lastUpdated": "2026-12-04T19:02:45.399254+00:00"
 }
