@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "title": "India Meteorological Department Issues Fog Alerts for Eight States Amid Possible Heavy Rain",
-      "urls": [
-        "https://thehindu.com/news/top-news-of-the-day-november-22-2026/article71731458.ece",
-        "https://economictimes.indiatimes.com/news/new-updates/weather-update-for-november-24-will-tamil-nadu-kerala-see-heavy-rain-imd-issues-fog-alert-for-8-states/articleshow/136109725.cms"
-      ],
-      "date": "2026-11-24T06:31:44.293445+00:00"
-    },
-    {
       "title": "India Secures Third Spot in Asia Power Index Amid Border Tensions and Market Volatility",
       "urls": [
         "https://www.canada.ca/en/department-finance/news/2026/10/government-of-canada-to-release-budget-2026-on-november-5-2026.html",
@@ -5290,7 +5282,21 @@
         "https://timesofindia.indiatimes.com/city/mumbai/iit-placements-2026-fewer-software-companies-land-up-but-more-openings-in-ai-and-high-frequency-trading/articleshow/136303570.cms"
       ],
       "date": "2026-12-04T06:02:31.728354+00:00"
+    },
+    {
+      "title": "Southern California Storm Triggers Widespread Flash Floods and Emergency Rescues",
+      "urls": [
+        "https://mx.usembassy.gov/weather-alert-flooding-in-tijuana-december-1-2026",
+        "https://weather.com/2026/12/01/news/weather/liveblogs/live-updates-southern-california-catastrophic-flooding",
+        "https://usnews.com/news/top-news/articles/2026-12-01/powerful-storm-hits-southern-california-forecasters-warn-of-dangerous-flooding",
+        "https://www.theguardian.com/world/extreme-weather",
+        "https://www.mojeek.com/search?q=extreme+weather+flooding+hurricane+disaster+news+key+updates+December+2026&fmt=news",
+        "https://wusf.org/weather/2026-12-02/flood-weary-florida-is-more-high-water-on-the-way-in-december",
+        "https://homeriskmap.com/blog/southern-california-flash-flooding-debris-flows-december-2026",
+        "https://en.wikipedia.org/wiki/Hurricane_Katrina"
+      ],
+      "date": "2026-12-04T06:31:48.546074+00:00"
     }
   ],
-  "lastUpdated": "2026-12-04T06:02:31.728414+00:00"
+  "lastUpdated": "2026-12-04T06:31:48.546111+00:00"
 }
