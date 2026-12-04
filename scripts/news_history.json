@@ -1,29 +1,6 @@
 {
   "entries": [
     {
-      "title": "Google Opens TorchTPU Source Code to Enable One‑Line PyTorch Switch to TPUs",
-      "urls": [
-        "https://www.techtimes.com/articles/329303/20261021/switch-your-pytorch-model-nvidia-google-tpus-one-line-torchtpu-now-open-source.htm",
-        "https://helpnetsecurity.com/2026/10/21/torchtpu-pytorch-on-tpus",
-        "https://pytorch.org/newsletter/november-2026",
-        "https://pytorch.org/blog/pytorch-conference-north-america-2026-accelerating-open-intelligence-together",
-        "https://pytorch.org/blog/pytorch-conference-china-2026-advancing-the-open-source-ai-stack",
-        "https://pytorch.org/blog/pytorch-ambassador-community-highlights-november-2026",
-        "https://shattered.io/torchtpu-open-source-google-meta-native-pytorch-tpus-2026",
-        "https://futurumgroup.com/insights/pytorch-grows-up-open-source-ai-tooling-targets-enterprise-production",
-        "https://linuxfoundation.org/press/pytorch-foundation-welcomes-nine-new-members-as-momentum-builds-around-open-source-ai-center-of-gravity"
-      ],
-      "date": "2026-11-24T02:02:22.572545+00:00"
-    },
-    {
-      "title": "NCH Approves 2026 National Telemedicine Guidelines To Standardize Remote Care Across Country",
-      "urls": [
-        "https://www.healthcareitnews.com/topics/telehealth",
-        "https://tribuneonlineng.com/nch-approves-2026-national-telemedicine-guidelines"
-      ],
-      "date": "2026-11-24T02:31:35.735095+00:00"
-    },
-    {
       "title": "Iran Faces Deepening Cash Crunch as Oil Revenue Slumps and Sanctions Tighten",
       "urls": [
         "https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026",
@@ -5298,7 +5275,20 @@
         "https://github.com/huggingface"
       ],
       "date": "2026-12-04T02:01:56.252132+00:00"
+    },
+    {
+      "title": "Centre Tells Kerala High Court No New AIIMS Planned For State",
+      "urls": [
+        "https://aiimsbibinagar.edu.in",
+        "https://www.theweek.in/news/health/2026/11/22/the-week-health-summit-2026-advanced-healthcare-must-reach-patients-beyond-metros-and-pincodes-says-aiims-director.html",
+        "https://aiimspatna.edu.in",
+        "https://aiims.edu",
+        "https://www.aiims.edu/index.php/en/departments-and-centers/departments",
+        "https://aiimsexams.ac.in/all-application",
+        "https://thehindu.com/news/national/kerala/no-aiims-for-kerala-for-now-centre-tells-kerala-high-court/article71773952.ece"
+      ],
+      "date": "2026-12-04T02:31:54.381434+00:00"
     }
   ],
-  "lastUpdated": "2026-12-04T02:01:56.252182+00:00"
+  "lastUpdated": "2026-12-04T02:31:54.381502+00:00"
 }
