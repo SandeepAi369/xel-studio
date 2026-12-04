@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "OpenAI chief scientist put forward a proposal that AI developers adopt shared development limits, arguing that common safety boundaries are",
-      "urls": [
-        "https://about.fb.com/news/2026/11/advancing-science-together-highlights-from-the-open-source-ai-for-science-summit",
-        "https://killtheai.com/news/top-10-ai-news-today-november-23-2026",
-        "https://kombitz.com/2026/11/21/ai-image-video-model-news-roundup-november-21-2026",
-        "https://www.mojeek.com/search?q=open+source+AI+models+community+development+news+recent+highlights+November+2026&fmt=news",
-        "https://en.wikipedia.org/wiki/OpenAI"
-      ],
-      "date": "2026-11-24T10:02:02.219908+00:00"
-    },
-    {
       "title": "Florida Experiences Historic Flooding as St. Johns River Overflows and Schools Shut Down",
       "urls": [
         "https://www.foxweather.com/weather-news/florida-atlantic-coast-flooding-november-torrential-rain-2026",
@@ -5295,7 +5284,20 @@
         "https://mobilitydeck.com/best-wheelchairs"
       ],
       "date": "2026-12-04T09:32:08.939989+00:00"
+    },
+    {
+      "title": "Sentient Foundation Releases OS AI Field Notes Amid Claims of Concealment",
+      "urls": [
+        "https://sentient.foundation/news/os-ai-field-notes-december-4-2026",
+        "https://dev.to/autonomous/ai-news-december-3-2026-36j0",
+        "https://research.cs.wisc.edu/htcondor/new.html",
+        "https://explainx.ai/blog/openai-spacex-agreement-openai-models-stay-in-grok-build-astra-access-december-2026",
+        "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-4-2026",
+        "https://www.mojeek.com/search?q=open+source+AI+models+community+development+news+news+today+December+2026&fmt=news",
+        "https://aiedgeinsights.com/ai-news-today-7-major-artificial-intelligence-developments-december-2-2026"
+      ],
+      "date": "2026-12-04T10:02:05.920512+00:00"
     }
   ],
-  "lastUpdated": "2026-12-04T09:32:08.940077+00:00"
+  "lastUpdated": "2026-12-04T10:02:05.920576+00:00"
 }
