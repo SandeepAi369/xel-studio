@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "title": "India Advances Electric Mobility With PM E-DRIVE Scheme and 2026 EV Policy Updates",
-      "urls": [
-        "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/oct/doc_10062_20261001_19244601.pdf",
-        "https://indianexpress.com/article/cities/delhi/delhi-ev-policy-electric-auto-subsidy-applications-pollution-control-10977181",
-        "https://sancharexpress.com/article/latest-electric-vehicle-ev-policy-2026-pm-e-drive-updates-subsidies"
-      ],
-      "date": "2026-11-25T10:31:39.612164+00:00"
-    },
-    {
-      "title": "Telemedicine Expands Access To Care Through Remote Consultations And Monitoring",
-      "urls": [
-        "https://congenius.ch/medtech-news-november-2026",
-        "https://www.mojeek.com/search?q=telemedicine+digital+health+innovation+news+top+stories+November+2026&fmt=news",
-        "https://www.medicalnewstoday.com/articles/telemedicine"
-      ],
-      "date": "2026-11-25T11:01:52.649383+00:00"
-    },
-    {
       "title": "ISRO Chief Announces Gaganyaan Will Serve as Platform for Future Deep‑Space Missions",
       "urls": [
         "https://indianmasterminds.com/news/gaganyaan-mission-isro-launch-update-2026-253248",
@@ -5286,7 +5268,20 @@
         "https://mnre.gov.in/static/uploads/2026/10/dddd221c6d2f2bb411584c5624c71c4e.pdf"
       ],
       "date": "2026-12-05T10:31:38.974299+00:00"
+    },
+    {
+      "title": "Ayushman Bharat Expands Reach, Enrolling 1.36 Crore Elderly and Boosting Last‑Mile Care",
+      "urls": [
+        "https://india.com/news/india/india-story-indias-last-mile-healthcare-revolution-how-ayushman-bharat-health-and-wellness-centres-and-asha-workers-are-reaching-remote-communities-8550111",
+        "https://timesofindia.indiatimes.com/city/kolkata/hosps-write-to-state-ask-for-ayushman-rate-revision/articleshow/136463872.cms",
+        "https://abdm.gov.in/in-the-news",
+        "https://pib.gov.in/PressReleasePage.aspx?PRID=2266979",
+        "https://ddnews.gov.in/en/tag/ayushman-bharat-digital-mission",
+        "https://etvbharat.com/en/health/ayushman-bharat-centre-unveils-digital-tools-for-smarter-claims-and-secure-health-data-enn26092505601",
+        "https://thehansindia.com/tech/bharathcloud-sovereign-cloud-infrastructure-for-emergency-healthcare-built-in-hyderabad-1148687"
+      ],
+      "date": "2026-12-05T11:02:05.970832+00:00"
     }
   ],
-  "lastUpdated": "2026-12-05T10:31:38.974362+00:00"
+  "lastUpdated": "2026-12-05T11:02:05.970925+00:00"
 }
