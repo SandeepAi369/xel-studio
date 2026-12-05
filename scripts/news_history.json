@@ -1,25 +1,6 @@
 {
   "entries": [
     {
-      "title": "Indian Government Distributes ₹68 Crore Worth of Free Assistive Devices to Seniors and Disabled",
-      "urls": [
-        "https://thehindu.com/news/morning-digest-november-25-2026/article71740013.ece",
-        "https://www.bhaskar.com/local/uttar-pradesh/etawah/jaswantnagar/news/jaswantnagar-divyang-children-aid-distribution-camp-abhishek-singh-139797091.html",
-        "https://bhaskar.com/local/uttar-pradesh/varanasi/sewapuri/news/sevapuri-varanasi-divyangjan-empowerment-distribution-camp-2026-139745313.html",
-        "https://msn.com/en-in/news/other/free-assistive-devices-for-senior-citizens-and-divyangjan-government-distributes-equipment-worth-68-crore/ar-AA2ctTZW",
-        "https://bhaskar.com/local/bihar/sitamarhi/news/divyang-empowerment-400-experts-and-ministers-will-inaugurate-it-on-november-1-dbp-139490806.html",
-        "https://bhaskar.com/local/uttar-pradesh/sonbhadra/chopan/news/chopon-sanjeev-kumar-gaur-divyang-sahayak-upkaran-vitaran-shivir-139795762.html"
-      ],
-      "date": "2026-11-25T17:31:47.597423+00:00"
-    },
-    {
-      "title": "World Meteorological Organization Expands Climate Report With Detailed High‑Impact Weather Supplement",
-      "urls": [
-        "https://wmo.int/sites/default/files/2026-03/State_of_the_Global_Climate_2025_Extreme_Supplement.pdf"
-      ],
-      "date": "2026-11-25T18:01:50.026299+00:00"
-    },
-    {
       "title": "PyTorch and TensorFlow Face Ongoing Comparison as Developers Weigh Trade‑offs",
       "urls": [
         "https://pytorch.org/announcements",
@@ -5269,7 +5250,19 @@
         "https://www.aol.de/articles/unh%C3%B6fliche-jugend-gen-z-seltener-070052000.html"
       ],
       "date": "2026-12-05T17:31:41.272013+00:00"
+    },
+    {
+      "title": "India Meteorological Department Forecasts December Rain Across Major States And Cold Conditions",
+      "urls": [
+        "https://economictimes.indiatimes.com/news/new-updates/weather-today-december-4-no-cold-wave-rain-alert-imd-predicts-showers-across-india-up-punjab-tamil-nadu-delhi-ncr-to-see-rainfall/articleshow/136437976.cms",
+        "https://thehindu.com/news/national/tamil-nadu/tamil-nadu-may-witness-extended-rainfall-activity-with-fresh-weather-system-in-early-december-2026/article71750858.ece",
+        "https://techtimes.com/articles/328334/20260930/india-monsoon-2026-ends-worst-deficit-over-decade-imd-confirms.htm",
+        "https://www.indiatoday.in/science/story/india-report-2026-heatwaves-floods-climate-change-disasters-winter-monsoon-3048282-2026-11-30",
+        "https://news24online.com/photos/india/weather-news-today-december-5-2026-heavy-rain-alert-70-km-wind-in-17-states-cold-conditions-to-intensify-in-delhi-ncr-up-check-full-imd-forecast-959898",
+        "https://theopenpress.in/article/cyclone-update-today-5-december-2026-bay-of-bengal-imd"
+      ],
+      "date": "2026-12-05T18:01:57.007812+00:00"
     }
   ],
-  "lastUpdated": "2026-12-05T17:31:41.272071+00:00"
+  "lastUpdated": "2026-12-05T18:01:57.007885+00:00"
 }
