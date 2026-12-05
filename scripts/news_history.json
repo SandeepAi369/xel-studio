@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "title": "Emplifi Reports 66 Percent Consumers Use AI for Product Research Amid Rising Social Media Engagement",
-      "urls": [
-        "https://emplifi.io/resources/social-media-updates",
-        "https://www.pewresearch.org/internet/fact-sheet/social-media"
-      ],
-      "date": "2026-11-25T08:01:51.389302+00:00"
-    },
-    {
       "title": "Indian Premier League Registers Record 1,220 Players for 2027 Auction",
       "urls": [
         "https://indianexpress.com/article/sports/cricket/13-players-from-the-usa-10-from-the-uae-and-nepal-each-and-2-from-japan-are-among-1220-registered-for-ipl-auction-10977699",
@@ -5275,7 +5267,15 @@
         "https://globenewswire.com/news-release/2026/12/03/3414889/28124/en/global-health-and-social-care-technology-market-report-2026-2030-capitalize-on-9-cagr-in-ai-telemedicine-and-remote-care-with-oracle-abbott-medtronic-and-philips.html"
       ],
       "date": "2026-12-05T07:31:54.780566+00:00"
+    },
+    {
+      "title": "Companies Face Broad Layoffs in 2026 as TrueUp Tracker Reveals Sector Cuts",
+      "urls": [
+        "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-amazon-intel-disney-microsoft-apple-meta-and-others-131254161.html",
+        "https://applescoop.org/story/every-apple-event-launch-date-2026-2027-calendar-timeline"
+      ],
+      "date": "2026-12-05T08:01:58.869929+00:00"
     }
   ],
-  "lastUpdated": "2026-12-05T07:31:54.780641+00:00"
+  "lastUpdated": "2026-12-05T08:01:58.869985+00:00"
 }
