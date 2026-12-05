@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "All India Institute of Medical Sciences Expands Online Portal Features for Students and Staff",
-      "urls": [
-        "https://www.aiimsexams.ac.in/info/Course.html",
-        "https://www.aiims.edu/index.php?lang=en",
-        "https://aiimsnagpur.edu.in/news-and-updates",
-        "https://www.aiims.edu?lang=en"
-      ],
-      "date": "2026-11-24T23:31:56.538796+00:00"
-    },
-    {
       "title": "NVIDIA Stock Plunge Triggers AI Chip Market Divergence as Dow Rises 3 Percent",
       "urls": [
         "https://aigovernance.com/news",
@@ -5281,7 +5271,17 @@
         "https://www.mojeek.com/search?q=drug+discovery+AI+pharmaceutical+research+news+new+developments+December+2026&fmt=news"
       ],
       "date": "2026-12-04T23:31:51.903824+00:00"
+    },
+    {
+      "title": "OpenAI Launches GPT-5.3 to Remedy Faulty GPT-5.2 Release and Plans Future GPT-6.2 Model",
+      "urls": [
+        "https://developers.openai.com/api/docs/deprecations",
+        "https://www.scriptbyai.com/timeline-of-chatgpt",
+        "https://openai.com",
+        "https://www.mactechnews.de/news/article/OpenAI-stellt-GPT-5-3-als-Reaktion-auf-das-Katastrophen-Release-5-2-vor-und-schaltet-bald-5-1-ab-188952.html"
+      ],
+      "date": "2026-12-05T00:02:41.819887+00:00"
     }
   ],
-  "lastUpdated": "2026-12-04T23:31:51.903931+00:00"
+  "lastUpdated": "2026-12-05T00:02:41.819951+00:00"
 }
