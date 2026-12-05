@@ -1,19 +1,6 @@
 {
   "entries": [
     {
-      "title": "ISRO Chief Announces Gaganyaan Will Serve as Platform for Future Deep‑Space Missions",
-      "urls": [
-        "https://indianmasterminds.com/news/gaganyaan-mission-isro-launch-update-2026-253248",
-        "https://www.isro.gov.in/FutureMissions.html",
-        "https://www.isro.gov.in/Achievements_Department_of_Space_2025.html",
-        "https://www.isro.gov.in/SpacecraftMissions.html",
-        "https://www.thehindu.com/opinion/editorial/the-hindu-editorial-november-2-2026-slow-recovery-on-the-isros-gslv-f18-mission/article71654004.ece",
-        "https://www.theweek.in/news/sci-tech/2026/09/04/isro-successfully-launches-gslv-f-17-carrying-eos-05-satellite-why-its-a-milestone-for-india.html",
-        "https://spacecraftindia.com/category/space-missions"
-      ],
-      "date": "2026-11-25T11:31:43.045143+00:00"
-    },
-    {
       "title": "Ukraine Resumes Peace Talks After Nine-Month Hiatus, European Nations Urge Active Mediation",
       "urls": [
         "https://www.cnn.com/2026/11/09/europe/russia-ukraine-us-peace-talks-preview-intl",
@@ -5281,7 +5268,15 @@
         "https://thehansindia.com/tech/bharathcloud-sovereign-cloud-infrastructure-for-emergency-healthcare-built-in-hyderabad-1148687"
       ],
       "date": "2026-12-05T11:02:05.970832+00:00"
+    },
+    {
+      "title": "Google DeepMind Introduces SIMA 2 Agent That Plans and Explores Survival Games",
+      "urls": [
+        "https://www.livemint.com/technology/tech-news/meet-google-deepminds-sima-2-ai-that-can-think-plan-and-explore-games-like-a-human-11763171075837.html",
+        "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-june-2026"
+      ],
+      "date": "2026-12-05T11:31:54.024980+00:00"
     }
   ],
-  "lastUpdated": "2026-12-05T11:02:05.970925+00:00"
+  "lastUpdated": "2026-12-05T11:31:54.025054+00:00"
 }
