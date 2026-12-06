@@ -1,27 +1,6 @@
 {
   "entries": [
     {
-      "title": "WebAIM Shares 1,780 Screen Reader Users’ Feedback in Accessibility Study",
-      "urls": [
-        "https://disabilityworld.org/articles/assistive-tech-for-blind-people-2026",
-        "https://www.mojeek.com/search?q=screen+reader+accessibility+blind+people+technology+news+breaking+developments+November+2026&fmt=news",
-        "https://www.specialneeds.com/articles/assistive-tech/software/microsoft-accessibility-features-for-people-with-disabilities-whats-new-in-2026",
-        "https://accessibility.arizona.edu/news/what-1780-screen-reader-users-told-webaim-2026"
-      ],
-      "date": "2026-11-26T05:32:22.620060+00:00"
-    },
-    {
-      "title": "Google DeepMind Accelerates Quantum Algorithm Discovery Using AI Agents and Formal Verification",
-      "urls": [
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon",
-        "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-september-2026",
-        "https://deepmind.google",
-        "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
-        "https://cloud.google.com/blog/products/ai-machine-learning/what-google-cloud-announced-in-ai-this-month"
-      ],
-      "date": "2026-11-26T06:01:55.218955+00:00"
-    },
-    {
       "title": "Green Hydrogen Gains Momentum as Industry Pursues Cost Reductions to Boost Clean Energy Adoption",
       "urls": [
         "https://www.pmindia.gov.in/en/news_updates/pm-to-inaugurate-bharat-renewable-energy-summit-expo-2026-on-2nd-november",
@@ -5265,7 +5244,19 @@
         "https://mistral.ai/news/mistral-large"
       ],
       "date": "2026-12-06T05:31:45.326456+00:00"
+    },
+    {
+      "title": "India Strengthens Aadhaar and UPI Security to Counter AI‑Driven Threats",
+      "urls": [
+        "https://www.upi.com",
+        "https://indiatoday.in/technology/news/story/india-taking-us-crypto-warning-seriously-moves-to-shield-aadhaar-and-upi-from-ai-threats-3053640-2026-12-04",
+        "https://government.economictimes.indiatimes.com/news/digital-india/upi-at-10-indias-digital-payments-revolution-faces-its-next-testscale-security-sustainability/133554153",
+        "https://cnbc.com/2026/09/17/upi-payments-visa-amazon-phonepe.html",
+        "https://www.investopedia.com/terms/u/unified-payment-interface-upi.asp",
+        "https://www.legalserviceindia.com/Legal-Articles/fintech-digital-payments-laws-in-india-rbi-rules-upi-growth-data-protection-legal-challenges-explained"
+      ],
+      "date": "2026-12-06T06:01:55.695762+00:00"
     }
   ],
-  "lastUpdated": "2026-12-06T05:31:45.326525+00:00"
+  "lastUpdated": "2026-12-06T06:01:55.695832+00:00"
 }
