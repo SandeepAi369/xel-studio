@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "Ministry of Electronics and Information Technology coordinates the rollout, monitoring progress through regular updates, ensuring alignment with",
-      "urls": [
-        "https://www.meity.gov.in",
-        "https://www.indiangovtnews.com/digital-india-programme-2026-objectives-benefits-services-initiatives-latest-updates",
-        "https://pib.gov.in/PressReleasePage.aspx?PRID=2294910"
-      ],
-      "date": "2026-11-26T11:31:42.579400+00:00"
-    },
-    {
       "title": "Iran Reviews Concrete Nuclear Proposals for Potential Sanctions Relief and Regional Stability",
       "urls": [
         "https://gulfnews.com/world/mena/usisrael-iran-war-five-key-developments-uae-residents-should-know-this-evening-sunday-november-1-1.500731844",
@@ -5277,7 +5268,16 @@
         "https://community.openai.com/t/devday-2026-announcements-and-developer-resources/1402006"
       ],
       "date": "2026-12-06T11:31:41.394858+00:00"
+    },
+    {
+      "title": "Nigeria Conflict Drives Nearly 64,000 Refugees Into Niger Amid Worsening Humanitarian Crisis",
+      "urls": [
+        "https://www.ochaopt.org/content/humanitarian-situation-report-3-december-2026",
+        "https://news.un.org/en/story/2026/11/1168779",
+        "https://www.mojeek.com/search?q=refugee+migration+humanitarian+crisis+news+breaking+developments+December+2026&fmt=news"
+      ],
+      "date": "2026-12-06T12:02:01.917611+00:00"
     }
   ],
-  "lastUpdated": "2026-12-06T11:31:41.394931+00:00"
+  "lastUpdated": "2026-12-06T12:02:01.917684+00:00"
 }
