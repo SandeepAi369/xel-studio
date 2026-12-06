@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "title": "Gemini 4 Neon Expands AI Model Landscape With Latest Release",
-      "urls": [
-        "https://lmmarketcap.com/llm-updates",
-        "https://themodelgap.com/new-ai-models",
-        "https://aitoolly.com/ai-news/2026-11-25"
-      ],
-      "date": "2026-11-26T18:32:05.106007+00:00"
-    },
-    {
-      "title": "Global Digital Therapeutics Report Forecasts $12.77 Billion Market by 2030",
-      "urls": [
-        "https://www.samhsa.gov/mental-health",
-        "https://finance.yahoo.com/healthcare/articles/global-digital-therapeutics-dtx-mental-144100495.html",
-        "https://www.mumbaiindians.com"
-      ],
-      "date": "2026-11-26T19:01:59.902783+00:00"
-    },
-    {
       "title": "Coding Agents Boost Code Volume Yet Fail to Accelerate Software Delivery",
       "urls": [
         "https://www.techrepublic.com/article/news-tiobe-november-2026-java-overtakes-cpp",
@@ -5268,7 +5250,15 @@
         "https://labelyourdata.com/articles/pytorch-vs-tensorflow"
       ],
       "date": "2026-12-06T18:31:37.164985+00:00"
+    },
+    {
+      "title": "India Pharma Exports Projected To Top $33 Billion In FY27, Boosting Trade Balance",
+      "urls": [
+        "https://thewitfire.in/pharma-news-today-5-december-2026",
+        "https://manufacturing.economictimes.indiatimes.com/news/life-sciences/indias-pharma-exports-expected-to-top-33-bn-in-fy27-pharmexcil-dg/136104452"
+      ],
+      "date": "2026-12-06T19:02:27.390252+00:00"
     }
   ],
-  "lastUpdated": "2026-12-06T18:31:37.165059+00:00"
+  "lastUpdated": "2026-12-06T19:02:27.390350+00:00"
 }
