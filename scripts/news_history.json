@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "Mojeek Listed As Sole Search Result With No Additional Details Provided",
-      "urls": [
-        "https://www.npr.org/2026/11/22/nx-s1-6046195/cop31-climate-talks-close-disappointment",
-        "https://www.mojeek.com/search?q=climate+change+global+warming+research+news+today+this+week+November+2026&fmt=news",
-        "https://www.sciencedaily.com/releases/2026/08/260801093239.htm"
-      ],
-      "date": "2026-11-26T10:31:38.096670+00:00"
-    },
-    {
       "title": "University of Florida Medical Sciences Highlights Seven Trends Driving Healthcare Innovation in 2026",
       "urls": [
         "https://www.news-medical.net/category/Medical-Research-News.aspx",
@@ -5263,7 +5254,19 @@
         "https://en.wikipedia.org/wiki/Artificial_intelligence"
       ],
       "date": "2026-12-06T10:02:09.157795+00:00"
+    },
+    {
+      "title": "Delhi Records Very Poor Air Quality as AQI Hits 330 Amid Deepavali Smog",
+      "urls": [
+        "https://www.livemint.com/news/india/delhi-aqi-environment-ministry-unveils-new-rules-for-ncr-industries-amid-severe-pollution-levels-11764742172743.html",
+        "https://www.thehindu.com/news/national/in-pictures-india-air-pollution-deepavali-2026-smog-delhi-mumbai-chennai-hyderabad/article71681680.ece",
+        "https://frontline.thehindu.com/the-nation/public-health/delhi-air-pollution-crisis-structural-failure/article70415335.ece",
+        "https://independent.co.uk/asia/india/delhi-air-pollution-november-clean-air-b3097048.html",
+        "https://zeenews.india.com/india/live-updates/delhi-ncr-aqi-today-live-updates-pollution-protests-toxic-air-smog-layer-latest-news-2982318.html",
+        "https://thehindu.com/news/cities/Delhi/delhi-records-very-poor-air-quality-with-330-aqi/article71783104.ece"
+      ],
+      "date": "2026-12-06T10:32:08.127246+00:00"
     }
   ],
-  "lastUpdated": "2026-12-06T10:02:09.157857+00:00"
+  "lastUpdated": "2026-12-06T10:32:08.127317+00:00"
 }
