@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "Linux Foundation Highlights Costly, Time‑Intensive Nature of Open‑Source Projects in New Blog",
-      "urls": [
-        "https://www.linuxfoundation.org/blog",
-        "https://linuxiac.com/linuxiac-weekly-wrap-up-week-47-2026-november-16-22",
-        "https://www.mojeek.com/search?q=Linux+open+source+software+community+news+top+stories+November+2026&fmt=news",
-        "https://www.zdnet.com/article/best-linux-alternatives-windows-2026-not-mint"
-      ],
-      "date": "2026-11-26T05:02:11.278917+00:00"
-    },
-    {
       "title": "WebAIM Shares 1,780 Screen Reader Users’ Feedback in Accessibility Study",
       "urls": [
         "https://disabilityworld.org/articles/assistive-tech-for-blind-people-2026",
@@ -5267,7 +5257,15 @@
         "https://timesofindia.indiatimes.com/city/bengaluru/bluru-firm-funding-bharatgpt-indias-ai-platform-for-11-indian-languages/articleshow/106363531.cms"
       ],
       "date": "2026-12-06T05:01:51.777025+00:00"
+    },
+    {
+      "title": "Mistral AI Deprecates Large Model and Announces Open Engineering Benchmarks With Nvidia",
+      "urls": [
+        "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics",
+        "https://mistral.ai/news/mistral-large"
+      ],
+      "date": "2026-12-06T05:31:45.326456+00:00"
     }
   ],
-  "lastUpdated": "2026-12-06T05:01:51.777062+00:00"
+  "lastUpdated": "2026-12-06T05:31:45.326525+00:00"
 }
