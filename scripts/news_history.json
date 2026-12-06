@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "BharatGPT Targets Role as Meta of Indic Large Language Models",
-      "urls": [
-        "https://thehindu.com/news/top-news-of-the-day-november-24-2026/article71738347.ece",
-        "https://timesofindia.indiatimes.com/astrology/horoscope/daily-astrology-news-alert-26-november-2026-moon-moves-into-gemini-as-mercury-picks-up-speed-in-libra-calls-contracts-and-short-trips-turn-busy/articleshow/136022286.cms",
-        "https://analyticsindiamag.com/it-services/bharatgpt-aims-to-become-meta-of-indic-llms"
-      ],
-      "date": "2026-11-26T10:01:56.135199+00:00"
-    },
-    {
       "title": "Mojeek Listed As Sole Search Result With No Additional Details Provided",
       "urls": [
         "https://www.npr.org/2026/11/22/nx-s1-6046195/cop31-climate-talks-close-disappointment",
@@ -5259,7 +5250,20 @@
         "https://en.wikipedia.org/wiki/Americans_with_Disabilities_Act_of_1990"
       ],
       "date": "2026-12-06T09:31:55.211806+00:00"
+    },
+    {
+      "title": "India Accelerates Open‑Source AI Development With Record GitHub Contributions Driving Global Innovation",
+      "urls": [
+        "https://carnegieendowment.org/india/research/2026/05/outlooks-on-open-source-innovation-at-the-india-ai-impact-summit-2026",
+        "https://www.ciol.com/news/github-27-million-developers-india-open-source-ai-growth-11720405",
+        "https://en.wikipedia.org/wiki/GitHub",
+        "https://restofworld.org/2026/india-bhashini-open-source-offline-ai-hackathon",
+        "https://enterpriseai.economictimes.indiatimes.com/news/industry/india-champions-open-source-ai-amid-global-tech-restrictions/132111261",
+        "https://economictimes.indiatimes.com/tech/technology/india-eyes-open-source-homegrown-ai-amid-access-curbs-on-frontier-models/articleshow/132094233.cms",
+        "https://en.wikipedia.org/wiki/Artificial_intelligence"
+      ],
+      "date": "2026-12-06T10:02:09.157795+00:00"
     }
   ],
-  "lastUpdated": "2026-12-06T09:31:55.211883+00:00"
+  "lastUpdated": "2026-12-06T10:02:09.157857+00:00"
 }
