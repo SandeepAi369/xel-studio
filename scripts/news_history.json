@@ -1,20 +1,6 @@
 {
   "entries": [
     {
-      "title": "NVIDIA Drives 27.2 Percent Growth in Global Generative AI Drug Discovery Market",
-      "urls": [
-        "https://mmm-online.com/news/five-things-for-pharma-marketers-november-23-2026",
-        "https://www.mojeek.com/search?q=drug+discovery+AI+pharmaceutical+research+news+news+today+November+2026&fmt=news",
-        "https://www.nature.com/articles/s41573-026-01496-2",
-        "https://finance.yahoo.com/healthcare/articles/generative-ai-drug-discovery-global-151100822.html",
-        "https://seekingalpha.com/article/4954344-how-invest-ai-drug-discovery",
-        "https://ipwatchdog.com/2026/11/18/ai-drug-patents-super-fast-followers-threat-pharmaceutical-innovation",
-        "https://www.fda.gov/drugs",
-        "https://www.globenewswire.com/news-release/2026/11/23/3408586/28124/en/generative-ai-in-drug-discovery-global-market-report-2026-capitalize-on-27-2-cagr-as-nvidia-bayer-merck-kgaa-and-recursion-pharmaceuticals-accelerate-drug-design.html"
-      ],
-      "date": "2026-11-26T15:02:14.795937+00:00"
-    },
-    {
       "title": "Startups Secure Nearly Half of November Venture Funding as $49.9 Billion Invested",
       "urls": [
         "https://yourstory.com/2026/11/startup-news-and-updates-daily-roundup-november-12-2026",
@@ -5277,7 +5263,23 @@
         "https://www.theweek.in/news/health/2026/11/23/eliminating-cervical-cancer-in-india-why-prevention-and-fertility-care-must-align.html"
       ],
       "date": "2026-12-06T15:02:10.538480+00:00"
+    },
+    {
+      "title": "Meta Announces Llama Impact Grants While Delaying Avocado Model Amid Apple Partnership",
+      "urls": [
+        "https://explainx.ai/blog/meta-llama-4-open-source-models-guide-2026",
+        "https://ai.meta.com/blog/llamacon-llama-news",
+        "https://llama.online/what-is-llama",
+        "https://cnbc.com/2026/10/15/apple-meta-partner-ai.html",
+        "https://timesofindia.indiatimes.com/technology/tech-news/weeks-before-metas-highest-paid-employee-alexander-wang-told-the-world-that-the-companys-ai-model-update-is-coming-google-sent-meta-a-message-we-cannot-/articleshow/132215347.cms",
+        "https://www.moneycontrol.com/artificial-intelligence/how-qwen-overtook-meta-s-llama-in-the-open-source-ai-race-article-13969653.html",
+        "https://www.secondtalent.com/resources/every-llama-ai-model-explained-compared",
+        "https://www.thehindu.com/sci-tech/technology/meta-launches-llama-32-open-source-model-with-image-processing/article68685559.ece",
+        "https://www.digitimes.com/news/a20251211PD206/meta-llama-development-2026.html",
+        "https://ai.meta.com/blog/future-of-ai-built-with-llama"
+      ],
+      "date": "2026-12-06T15:31:48.529366+00:00"
     }
   ],
-  "lastUpdated": "2026-12-06T15:02:10.538519+00:00"
+  "lastUpdated": "2026-12-06T15:31:48.529428+00:00"
 }
