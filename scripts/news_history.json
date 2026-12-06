@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "title": "U.S. Geological Survey Reports Storm‑Triggered Landslides Across Southwest Colorado and Four Corners",
-      "urls": [
-        "https://www.usgs.gov/mission-areas/natural-hazards",
-        "https://www.orbisweather.com/global-natural-disasters-this-week-november-6-2026",
-        "https://www.sciencedaily.com/news/earth_climate/natural_disasters",
-        "https://dailykos.com/stories/2026/11/25/800134153/community/overnight-news-digest-november-25-2026",
-        "https://www.volcanosatlas.com/latest-eruptions",
-        "https://www.mojeek.com/search?q=earthquake+volcano+natural+disaster+news+today+new+developments+November+2026&fmt=news"
-      ],
-      "date": "2026-11-26T22:31:48.997690+00:00"
-    },
-    {
       "title": "Ecosia Switches From Mistral to Chinese Open‑Source AI Amid Quality Concerns",
       "urls": [
         "https://www.politico.eu/article/germany-ecosia-search-engine-mistral-china-open-source-ai",
@@ -5279,7 +5267,16 @@
         "https://www.eia.gov/energyexplained/renewable-sources"
       ],
       "date": "2026-12-06T22:31:43.376299+00:00"
+    },
+    {
+      "title": "RBI Raises Repo Rate 50 Basis Points, Signaling Tighter Monetary Policy",
+      "urls": [
+        "https://www.moneycontrol.com/technology/corover-s-bharatgpt-models-listed-on-indiaai-s-aikosh-platform-article-14064742.html",
+        "https://analyticsindiamag.com/it-services/bharatgpt-aims-to-become-meta-of-indic-llms",
+        "https://timesofindia.indiatimes.com/business/india-business/rbi-mpc-meeting-december-2026-live-updates-rbi-governor-sanjay-malhotra-mpc-repo-rate-cut-monetary-policy-committee-fd-rate-loan-emi-impact/liveblog/136438129.cms"
+      ],
+      "date": "2026-12-06T23:02:00.989714+00:00"
     }
   ],
-  "lastUpdated": "2026-12-06T22:31:43.376363+00:00"
+  "lastUpdated": "2026-12-06T23:02:00.989786+00:00"
 }
