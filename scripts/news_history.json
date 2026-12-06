@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "title": "Scientists Reveal Accelerating Global Heat Exceeding 1.47°C Above Pre‑Industrial Levels",
-      "urls": [
-        "https://www.rmets.org/news/cop31-begins-latest-climate-science-highlights-urgency-action-9-november-2026",
-        "https://climateandeconomy.com/2026/11/24/24th-november-2026-todays-round-up-of-climate-news",
-        "https://www.sciencedaily.com/news/earth_climate/global_warming",
-        "https://theguardian.com/environment/2026/nov/09/cop31-climate-extremes-earth-global-heating",
-        "https://carbonbrief.org/cited-24-november-2026-cop31-climate-science-fights-el-nino-a-public-health-emergency-ai-and-climate-disinformation",
-        "https://www.mojeek.com/search?q=climate+change+global+warming+research+news+today+key+updates+November+2026&fmt=news"
-      ],
-      "date": "2026-11-26T01:31:46.170920+00:00"
-    },
-    {
       "title": "BenchLM.ai Unveils 90‑Model Open‑Source LLM Leaderboard, Highlighting Top Five Performers",
       "urls": [
         "https://benchlm.ai/best/open-source",
@@ -5254,7 +5242,19 @@
         "https://www.levelupias.com/articles/mains-articles/formation-of-the-indian-national-congress"
       ],
       "date": "2026-12-06T01:31:36.498084+00:00"
+    },
+    {
+      "title": "Nvidia Leads New AI Safety Alliance After Hugging Face Hack Exposes Critical Vulnerabilities",
+      "urls": [
+        "https://huggingface.co/models",
+        "https://www.cnbc.com/2026/07/30/open-ai-hugging-face-hack-latest.html",
+        "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face",
+        "https://timesofindia.indiatimes.com/technology/tech-news/hugging-face-ceo-clement-delangue-has-2-demands-from-openai-after-chinese-ai-model-that-sam-altman-wants-banned-saved-worlds-biggest-ai-models-repository-from-disaster/articleshow/132650882.cms",
+        "https://www.rediff.com/business/report/nvidia-acquires-hugging-face-for-usd-129-billion/20260903.htm",
+        "https://www.livemint.com/companies/news/nvidia-microsoft-spacex-palantir-launch-ai-safety-pact-after-rogue-openai-cyberattack-on-hugging-face-china-ai-curbs-11785164054896.html"
+      ],
+      "date": "2026-12-06T02:02:00.217906+00:00"
     }
   ],
-  "lastUpdated": "2026-12-06T01:31:36.498155+00:00"
+  "lastUpdated": "2026-12-06T02:02:00.217978+00:00"
 }
