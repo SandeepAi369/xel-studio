@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "BenchLM.ai Unveils 90‑Model Open‑Source LLM Leaderboard, Highlighting Top Five Performers",
-      "urls": [
-        "https://benchlm.ai/best/open-source",
-        "https://www.dataaihub.co/research/top-open-source-ai-models-2026",
-        "https://www.unite.ai/best-open-source-llms",
-        "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex",
-        "https://research.google/blog"
-      ],
-      "date": "2026-11-26T02:02:19.529995+00:00"
-    },
-    {
       "title": "Telehealth Market Expands to $187.5 Billion Globally as AI and Remote Monitoring Drive Growth",
       "urls": [
         "https://telehealthresourcecenter.org/news/november-2026-newsletter",
@@ -5254,7 +5243,17 @@
         "https://www.livemint.com/companies/news/nvidia-microsoft-spacex-palantir-launch-ai-safety-pact-after-rogue-openai-cyberattack-on-hugging-face-china-ai-curbs-11785164054896.html"
       ],
       "date": "2026-12-06T02:02:00.217906+00:00"
+    },
+    {
+      "title": "AIIMS Rises to Sixth Place in Global Hospital Rankings, Boosting India's Medical Tourism",
+      "urls": [
+        "https://timesofindia.indiatimes.com/city/delhi/aiims-6th-in-world-hospital-rankings/articleshow/128127469.cms",
+        "https://timesofindia.indiatimes.com/city/delhi/delhi-to-antarctica-aiims-doctors-redefine-remote-using-telerobotic-system/articleshow/127898414.cms",
+        "https://www.allindianewsnetwork.com/state/delhi/icmr-aiims-bk-virus-detection-test-kidney-transplant-patent-news-9988",
+        "https://economictimes.indiatimes.com/news/new-updates/aiims-led-trial-proves-indigenous-stroke-device-matches-global-standards/articleshow/125960235.cms"
+      ],
+      "date": "2026-12-06T02:31:40.053557+00:00"
     }
   ],
-  "lastUpdated": "2026-12-06T02:02:00.217978+00:00"
+  "lastUpdated": "2026-12-06T02:31:40.053621+00:00"
 }
