@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "Hugging Face Launches Security Crusade After AI Agent Breach Threatens Open‑Source Models",
-      "urls": [
-        "https://huggingface.co",
-        "https://finance.yahoo.com/technology/article/hugging-face-cofounder-open-weight-ai-models-were-our-savior-220000916.html",
-        "https://www.kdnuggets.com/10-hugging-face-models-worth-knowing-in-2026",
-        "https://www.nytimes.com/2026/08/24/technology/hugging-face-open-source-ai-attack.html",
-        "https://techcrunch.com/2026/11/12/hugging-face-ceo-vows-to-keep-fighting-for-open-source-ai-after-jensen-huangs-exit"
-      ],
-      "date": "2026-11-27T02:01:57.010623+00:00"
-    },
-    {
       "title": "India Aligns Cervical Cancer Prevention With Fertility Care to Boost Screening Rates",
       "urls": [
         "https://thehindu.com/newsletter/the-evening-wrap/the-hindu-evening-wrap-november-26-2026/article71747590.ece",
@@ -5269,7 +5258,17 @@
         "https://www.pmindia.gov.in/en/news_updates/pm-to-inaugurate-bharat-renewable-energy-summit-expo-2026-on-2nd-november"
       ],
       "date": "2026-12-07T01:31:46.037709+00:00"
+    },
+    {
+      "title": "Mistral AI Launches Voxtral Open‑Source Audio Model to Boost Community Innovation",
+      "urls": [
+        "https://mistral.ai/news/mistral-3",
+        "https://mistral.ai/news/mixtral-of-experts",
+        "https://www.digit.in/features/general/what-is-voxtral-mistrals-open-source-ai-audio-model-key-features-explained.html",
+        "https://mistral.ai/products/vibe"
+      ],
+      "date": "2026-12-07T02:01:59.442956+00:00"
     }
   ],
-  "lastUpdated": "2026-12-07T01:31:46.037776+00:00"
+  "lastUpdated": "2026-12-07T02:01:59.443016+00:00"
 }
