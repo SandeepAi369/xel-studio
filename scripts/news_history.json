@@ -1,26 +1,6 @@
 {
   "entries": [
     {
-      "title": "PM-ABHIM Approves 19,983 Health Units, Expands Digital Integration Under Ayushman Bharat",
-      "urls": [
-        "https://ehealth.eletsonline.com/2026/11/pm-abhim-health-units-abdm",
-        "https://www.etvbharat.com/en/health/ayushman-bharat-centre-unveils-digital-tools-for-smarter-claims-and-secure-health-data-enn26092505601"
-      ],
-      "date": "2026-11-27T15:02:14.908800+00:00"
-    },
-    {
-      "title": "India Announces Indigenous GPU Development Within Two Years To Power AI",
-      "urls": [
-        "https://www.meity.gov.in/documents/act-and-policies",
-        "https://government.economictimes.indiatimes.com/news/digital-india/india-plans-indigenous-gpu-chips-in-24-months-says-meity-secretary-s-krishnan-on-ai-strategy/135508818",
-        "https://www.meity.gov.in/documents/act-and-policies?page=1",
-        "https://www.impriindia.com/insights/policy-update/manav",
-        "https://master-meity.digifootprint.gov.in/documents/orders-and-notices",
-        "https://mpms.meity.gov.in"
-      ],
-      "date": "2026-11-27T15:31:44.759451+00:00"
-    },
-    {
       "title": "European Digital Rights Publishes Report on Growing Surveillance Technologies Across EU",
       "urls": [
         "https://stateofsurveillance.org/news/daily-surveillance-briefing-november-27-2026",
@@ -5251,7 +5231,18 @@
         "https://www.rediff.com/news/report/aiims-delhi-performs-indias-first-robotic-dbs-for-parkinsons/20261128.htm"
       ],
       "date": "2026-12-07T15:02:03.385548+00:00"
+    },
+    {
+      "title": "RBI Reviews PhonePe Transfer‑Lending Unit Amid Rapid Growth of India’s Digital Payments",
+      "urls": [
+        "https://www.moneycontrol.com/news/business/banks/upi-accounts-for-87-of-payment-volumes-as-digital-transactions-dominate-rbi-14092038.html",
+        "https://www.zeebiz.com/india/news-fy27-digital-payment-volumes-grow-over-fourfold-between-2021-and-2025-RBI-406196",
+        "https://www.cnbctv18.com/india/invisible-payments-to-intelligent-finance-why-upis-next-decade-could-be-bigger-than-its-first-19995849.htm",
+        "https://indianexpress.com/article/explained/explained-economics/upi-10-years-mdr-costs-next-phase-growth-10829840",
+        "https://economictimes.indiatimes.com/topic/digital-payments-in-india"
+      ],
+      "date": "2026-12-07T15:31:55.418865+00:00"
     }
   ],
-  "lastUpdated": "2026-12-07T15:02:03.385619+00:00"
+  "lastUpdated": "2026-12-07T15:31:55.418947+00:00"
 }
