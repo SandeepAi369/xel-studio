@@ -1,30 +1,6 @@
 {
   "entries": [
     {
-      "title": "SpaceX Targets Space‑Based Data Centers With Starship to Transform Satellite Computing",
-      "urls": [
-        "https://www.npr.org/2026/11/13/nx-s1-6039312/spacex-nasa-starship-iss-dragon-falcon-musk",
-        "https://nasa.gov/blogs/spacestation/2026/11/24/crew-awaits-thanksgiving-day-delivery-as-another-cargo-craft-nears-launch",
-        "https://techtimes.com/articles/331504/20261125/ussf-266-launch-spacex-sends-another-classified-payload-orbit-us-space-force.htm",
-        "https://www.nasa.gov/international-space-station/space-station-research-and-technology/latest-news-from-space-station-research",
-        "https://www.nasa.gov/news-release/nasa-shares-progress-toward-early-artemis-moon-missions-with-crew",
-        "https://www.nytimes.com/live/2026/11/14/science/spacex-starship-launch"
-      ],
-      "date": "2026-11-27T03:32:11.886705+00:00"
-    },
-    {
-      "title": "Google is listed among the AI coding platforms examined, indicating that its offering appears in the small pool of tools",
-      "urls": [
-        "https://www.buildmvpfast.com/articles/best-llms-2026-guide/coding-ai",
-        "https://cnbc.com/2026/11/20/ai-coding-tools-software-engineers.html",
-        "https://aitoolsrecap.com/Blog/ai-news-november-26-2026",
-        "https://blog.jetbrains.com/research/2026/04/which-ai-coding-tools-do-developers-actually-use-at-work",
-        "https://aitoolsrecap.com/Blog/ai-news-november-23-2026",
-        "https://www.mojeek.com/search?q=AI+coding+programming+developer+tools+news+top+stories+November+2026&fmt=news"
-      ],
-      "date": "2026-11-27T04:01:53.943919+00:00"
-    },
-    {
       "title": "Ashvir Johal Guides Mumbai City Toward Improved ISL Performance in 2026‑27 Season",
       "urls": [
         "https://www.indiansuperleague.com/standings",
@@ -5271,7 +5247,16 @@
         "https://www.mojeek.com/search?q=tech+company+earnings+big+tech+stock+news+breaking+developments+December+2026&fmt=news"
       ],
       "date": "2026-12-07T03:31:36.415835+00:00"
+    },
+    {
+      "title": "Industry Emphasizes Agent Governance as Production Deployments Rise in 2026",
+      "urls": [
+        "https://digitechgenai.com/whats-new-in-ai-december-2026",
+        "https://lmmarketcap.com/llm-updates",
+        "https://launchidea.in/blog/artificial-intelligence/new-ai-models-launched-in-december-2026-features-and-updates"
+      ],
+      "date": "2026-12-07T04:01:58.957609+00:00"
     }
   ],
-  "lastUpdated": "2026-12-07T03:31:36.415871+00:00"
+  "lastUpdated": "2026-12-07T04:01:58.957685+00:00"
 }
