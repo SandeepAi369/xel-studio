@@ -1,26 +1,6 @@
 {
   "entries": [
     {
-      "title": "Delhi Installs 540 Public EV Chargers Across 180 Sites to Accelerate Electric Vehicle Adoption",
-      "urls": [
-        "https://indiatoday.in/cities/delhi/story/delhi-540-public-ev-chargers-180-locations-pm-e-drive-ptag-3046565-2026-11-25",
-        "https://www.intel.de/content/www/de/de/download/18293/intel-network-adapter-driver-for-windows-10.html",
-        "https://www.weforum.org/stories/health-and-healthcare-systems/a-visual-history-of-pandemics",
-        "https://www.intel.de/content/www/de/de/download/19351/intel-wireless-wi-fi-drivers-for-windows-10-and-windows-11.html",
-        "https://www.weforum.org/stories/health-and-healthcare-systems/10-technology-trends-coronavirus-covid19-pandemic-robotics-telehealth"
-      ],
-      "date": "2026-11-27T14:02:13.129498+00:00"
-    },
-    {
-      "title": "Danish Foundation Models Launches Munin 2.0, a 120 Billion Parameter Open‑Source Language Model",
-      "urls": [
-        "https://www.nocode.mba/ai-release-tracker/2026/11",
-        "https://www.shakudo.io/blog/top-9-large-language-models",
-        "https://aifront-page.com/llm-launches-november-2026"
-      ],
-      "date": "2026-11-27T14:32:21.414741+00:00"
-    },
-    {
       "title": "PM-ABHIM Approves 19,983 Health Units, Expands Digital Integration Under Ayushman Bharat",
       "urls": [
         "https://ehealth.eletsonline.com/2026/11/pm-abhim-health-units-abdm",
@@ -5254,7 +5234,16 @@
         "https://www.mojeek.com/search?q=wildlife+conservation+biodiversity+environmental+news+this+week+December+2026&fmt=news"
       ],
       "date": "2026-12-07T14:01:58.975258+00:00"
+    },
+    {
+      "title": "BenchLM Announces Surge of New AI Models With Industry‑Wide Catalog Expansion",
+      "urls": [
+        "https://benchlm.ai/model-updates/releases/december-2026",
+        "https://www.llmreference.com/changelog/2026-12",
+        "https://elma.sh/blog/december-2026-ai-releases"
+      ],
+      "date": "2026-12-07T14:33:50.454958+00:00"
     }
   ],
-  "lastUpdated": "2026-12-07T14:01:58.975341+00:00"
+  "lastUpdated": "2026-12-07T14:33:50.455014+00:00"
 }
