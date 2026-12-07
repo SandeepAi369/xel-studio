@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "Apple Reports Six Major Service Outages in One Week After Internal Update",
-      "urls": [
-        "https://news.microsoft.com/source/view-all",
-        "https://www.politico.com/news/2026/11/17/tech-outages-2026-nsa-faa-apple-what-we-know-01170887",
-        "https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem",
-        "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-disney-intel-amazon-microsoft-apple-meta-and-others-182529412.html",
-        "https://www.apple.com/newsroom/archive"
-      ],
-      "date": "2026-11-27T17:01:52.878095+00:00"
-    },
-    {
       "title": "Mahela Jayawardene Joins Delhi Capitals as WPL Director of Cricket",
       "urls": [
         "https://1000mobility.com/en/wheelchair-innovation-news-2026",
@@ -5244,7 +5233,17 @@
         "https://sports.ndtv.com/hockey/indian-womens-hockey-team-wins-sports-star-of-the-year-female-award-at-ndtv-indian-of-the-year-2026-12428726"
       ],
       "date": "2026-12-07T16:31:56.893299+00:00"
+    },
+    {
+      "title": "Microsoft Launches Copilot SDK 2.0 With Adaptive Review and Cross‑Repository Features",
+      "urls": [
+        "https://news.microsoft.com/events/ignite/2026/book-of-news?msockid=2a93fb5524ff68a11765e37d2580698c",
+        "https://note.com/chotto_bit/n/n5c717867e9f7?hl=en",
+        "https://news.microsoft.com/source/view-all?msockid=2a93fb5524ff68a11765e37d2580698c",
+        "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026"
+      ],
+      "date": "2026-12-07T17:01:59.930430+00:00"
     }
   ],
-  "lastUpdated": "2026-12-07T16:31:56.893367+00:00"
+  "lastUpdated": "2026-12-07T17:01:59.930497+00:00"
 }
