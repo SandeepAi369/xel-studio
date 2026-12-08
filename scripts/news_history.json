@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "title": "Meta Launches Muse Wonder AI Model to Test User Willingness to Pay",
-      "urls": [
-        "https://www.cnbc.com/2026/10/12/meta-muse-wonder-ai-model-agent.html",
-        "https://www.theguardian.com/technology/2026/aug/10/mark-zuckerberg-superintelligent-ai-essay-meta"
-      ],
-      "date": "2026-11-28T22:03:32.596835+00:00"
-    },
-    {
       "title": "India Braces for Super El Niño Impact on 2027 Winter and Summer Weather",
       "urls": [
         "https://mausam.imd.gov.in/responsive/monsooninformation.php",
@@ -5322,7 +5314,15 @@
         "https://en.wikipedia.org/wiki/Large_language_model"
       ],
       "date": "2026-12-08T22:02:01.709513+00:00"
+    },
+    {
+      "title": "Uniqus Releases Climate Pulse Report as Nations Seek Early Access Before COP33",
+      "urls": [
+        "https://energyconnects.com/news/renewables/2026/december/clean-tech-bets-backfire-as-investors-navigate-ai-recalibration",
+        "https://uniqus.com/sustainability-climate-pulse-december-2026"
+      ],
+      "date": "2026-12-08T22:31:44.833826+00:00"
     }
   ],
-  "lastUpdated": "2026-12-08T22:02:01.709595+00:00"
+  "lastUpdated": "2026-12-08T22:31:44.833889+00:00"
 }
