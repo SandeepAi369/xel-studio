@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "Proton continues Valve’s strategy to bring more Windows games to Linux, with the 11.0",
-      "urls": [
-        "https://www.linuxfoundation.org/blog/linux-foundation-newsletter-november-2026",
-        "https://linuxiac.com/linuxiac-weekly-wrap-up-week-46-2026-november-9-15",
-        "https://www.linuxjournal.com",
-        "https://linuxiac.com/linuxiac-weekly-wrap-up-week-43-2026-october-26-november-1",
-        "https://www.mojeek.com/search?q=Linux+open+source+software+community+news+new+developments+November+2026&fmt=news"
-      ],
-      "date": "2026-11-28T05:01:48.023045+00:00"
-    },
-    {
       "title": "India Announces Squad for West Indies ODI Series and Japan T20I Including Shreyas Iyer",
       "urls": [
         "https://www.news18.com/cricket/bcci-invites-application-for-new-selector-after-ajit-agarkars-tenure-ends-ws-l-10369999.html",
@@ -5275,7 +5264,15 @@
         "https://herwaysportsmedia.substack.com/p/whats-happened-6th-december-2026"
       ],
       "date": "2026-12-08T04:31:55.431884+00:00"
+    },
+    {
+      "title": "Mistral AI Launches Voxtral Open‑Source Audio Model to Accelerate Voice Innovation",
+      "urls": [
+        "https://mistral.ai/news/devstral",
+        "https://www.ibm.com/think/topics/mistral-ai"
+      ],
+      "date": "2026-12-08T05:02:22.284617+00:00"
     }
   ],
-  "lastUpdated": "2026-12-08T04:31:55.431946+00:00"
+  "lastUpdated": "2026-12-08T05:02:22.284695+00:00"
 }
