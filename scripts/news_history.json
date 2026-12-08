@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "title": "Healthcare IT Today Reports 91 Percent Patients Demand Consent for AI Diagnosis",
-      "urls": [
-        "https://www.mojeek.com/search?q=telemedicine+digital+health+innovation+news+fresh+announcements+November+2026&fmt=news",
-        "https://healthcareittoday.com/2026/11/01/bonus-features-november-1-2026-91-of-patients-want-their-permission-required-when-ai-is-used-for-diagnosis-64-of-providers-plan-to-deploy-ai-for-claims-and-denials-management-pl"
-      ],
-      "date": "2026-11-28T19:01:57.075933+00:00"
-    },
-    {
       "title": "Google Launches Gemini 4 Hydrogen Model for Open Access Agentic AI",
       "urls": [
         "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026",
@@ -5310,7 +5302,22 @@
         "https://hai.stanford.edu/ai-index/2026-ai-index-report/medicine"
       ],
       "date": "2026-12-08T19:01:53.997366+00:00"
+    },
+    {
+      "title": "Mean CEO Blog Highlights AI Regulation Differences for Startups In 2026 and 2027",
+      "urls": [
+        "https://aipolicytracker.org/updates",
+        "https://blog.mean.ceo/ai-regulation-news-december-2026",
+        "https://cdt.org/insights/2026-state-and-federal-ai-legislation-updates",
+        "https://www.mojeek.com/search?q=AI+regulation+policy+government+updates+breaking+developments+December+2026&fmt=news",
+        "https://originbrief.app/en/reports/ai-regulation-policy/2026-12-01/monthly",
+        "https://techieray.substack.com/p/how-ai-is-becoming-a-licensed-industry",
+        "https://lexology.com/library/detail.aspx?g=a49a8dda-374d-44fa-9b6c-b28d847df663",
+        "https://humanannabelle.substack.com/p/ai-news-weekly-briefing-28th-nov",
+        "https://en.wikipedia.org/wiki/Regulation_of_artificial_intelligence"
+      ],
+      "date": "2026-12-08T19:31:33.484041+00:00"
     }
   ],
-  "lastUpdated": "2026-12-08T19:01:53.997425+00:00"
+  "lastUpdated": "2026-12-08T19:31:33.484102+00:00"
 }
