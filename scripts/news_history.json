@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "BCCI Announces India A Squad Led By Tilak Varma Amid Siraj Selection Controversy",
-      "urls": [
-        "https://economictimes.indiatimes.com/news/sports/cricket/bcci-announces-india-a-squad-led-by-tilak-varma-with-abhishek-sharma-and-vaibhav-sooryavanshi/articleshow/135462592.cms",
-        "https://www.moneycontrol.com/sports/cricket/bcci-far-more-professional-today-sachin-tendulkar-recalls-dark-phase-opens-up-on-captaincy-struggles-article-14069735.html",
-        "https://news18.com/cricket/bcci-breaks-silence-on-mohammed-siraj-selection-controversy-dont-drag-him-ws-lt-10441923.html"
-      ],
-      "date": "2026-11-28T08:31:37.009680+00:00"
-    },
-    {
       "title": "Meta Announces Over 1.2 Billion Llama Downloads and Launches AI Glasses Partnership",
       "urls": [
         "https://dev.meta.ai/llama/models/llama-4",
@@ -5289,7 +5280,16 @@
         "https://en.wikipedia.org/wiki/J._Jayalalithaa"
       ],
       "date": "2026-12-08T08:31:36.282961+00:00"
+    },
+    {
+      "title": "India Classifies UPI As Export Product to Boost Global Remittance Revenue",
+      "urls": [
+        "https://www.techtimes.com/articles/327058/20260909/india-declares-upi-its-export-32-million-nris-3-remittance-fees-one-fix.htm",
+        "https://www.moneycontrol.com/news/business/economy/economic-survey-2025-26-upi-and-digital-payments-13792045.html",
+        "https://www.pwc.in/content/dam/pwc/in/en/assets/pdfs/the-indian-payments-handbook.pdf"
+      ],
+      "date": "2026-12-08T09:02:28.353230+00:00"
     }
   ],
-  "lastUpdated": "2026-12-08T08:31:36.283016+00:00"
+  "lastUpdated": "2026-12-08T09:02:28.353305+00:00"
 }
