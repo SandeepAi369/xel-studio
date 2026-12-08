@@ -1,27 +1,6 @@
 {
   "entries": [
     {
-      "title": "Industry observers say the recognition may encourage broader adoption of computational approaches across biotech, potentially reshaping how new medicines are",
-      "urls": [
-        "https://www.pharmabiz.com/NewsDetails.aspx?aid=191984&sid=2",
-        "https://ddw-online.com/this-week-in-drug-discovery-23-27-november-44884-202611",
-        "https://collaborativedrug.com/cdd-blog/drug-discovery-industry-roundup-with-barry-bunin-november-2026",
-        "https://www.mojeek.com/search?q=drug+discovery+AI+pharmaceutical+research+news+this+week+November+2026&fmt=news",
-        "https://newdelhitimes.com/lucknow-cdri-biosafety-research-facility-november-2026"
-      ],
-      "date": "2026-11-28T07:32:30.135153+00:00"
-    },
-    {
-      "title": "NASA Schedules Artemis II Lunar Mission and CRS‑25 Cargo Launch Amid Expanding 2026 Spaceflight Calendar",
-      "urls": [
-        "https://www.usatoday.com/story/tech/space/2026/10/16/nasa-spacex-missions-rocket-launches-space/92261097007",
-        "https://nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch",
-        "https://arstechnica.com/space/2026/10/spacex-no-longer-needs-nasa-and-thats-a-problem-for-americas-space-agency",
-        "https://www.nasa.gov/news-release/nasa-invites-media-to-northrop-grumman-crs-25-station-resupply-launch"
-      ],
-      "date": "2026-11-28T08:01:55.184099+00:00"
-    },
-    {
       "title": "BCCI Announces India A Squad Led By Tilak Varma Amid Siraj Selection Controversy",
       "urls": [
         "https://economictimes.indiatimes.com/news/sports/cricket/bcci-announces-india-a-squad-led-by-tilak-varma-with-abhishek-sharma-and-vaibhav-sooryavanshi/articleshow/135462592.cms",
@@ -5289,7 +5268,17 @@
         "https://www.timeanddate.com/sun/usa/knoxville"
       ],
       "date": "2026-12-08T07:31:38.879168+00:00"
+    },
+    {
+      "title": "Cygnus XL Begins Countdown to Falcon 9 Launch Delivering Supplies to International Space Station",
+      "urls": [
+        "https://theoptimist.news/spacex-starship-launch-schedule",
+        "https://nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-counts-down-to-launch-atop-falcon-9-rocket",
+        "https://www.thecodew.com/2026/12/aerospace-space-watch-december-7.html",
+        "https://www.nasa.gov/missions/station/commercial-crew/nasa-awards-spacex-three-crew-flights-to-space-station"
+      ],
+      "date": "2026-12-08T08:03:38.597218+00:00"
     }
   ],
-  "lastUpdated": "2026-12-08T07:31:38.879242+00:00"
+  "lastUpdated": "2026-12-08T08:03:38.597301+00:00"
 }
