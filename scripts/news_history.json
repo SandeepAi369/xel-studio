@@ -1,34 +1,6 @@
 {
   "entries": [
     {
-      "title": "Google Launches Gemini 4 Hydrogen Model for Open Access Agentic AI",
-      "urls": [
-        "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026",
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen",
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon",
-        "https://www.livemint.com/technology/tech-news/google-i-o-2026-google-reveals-gemini-omni-gemini-3-5-flash-with-faster-ai-performance-11779211490497.html",
-        "https://www.livemint.com/technology/tech-news/google-io-2026-live-updates-sundar-pichai-keynote-gemini-ai-android-xr-launches-announcements-highlights-19-may-2026-11779199501541.html",
-        "https://deepmind.google/models/gemini"
-      ],
-      "date": "2026-11-28T19:31:40.253158+00:00"
-    },
-    {
-      "title": "Open Chronicle Publishes Global News Brief Highlighting Key International Developments",
-      "urls": [
-        "https://openchronicle.org/2026/11/25/global-news-brief-key-developments-around-the-world-november-25-2026",
-        "https://openchronicle.org/2026/11/23/global-news-brief-key-developments-around-the-world-november-23-2026",
-        "https://mackinderforum.org/geopolitical-newsletter/weekly-geopolitical-news-bulletin-october-31-2026-november-6-2026",
-        "https://theendtimes777.substack.com/p/the-end-times-november-28th-2026",
-        "https://www.mojeek.com/search?q=geopolitical+technology+competition+world+news+fresh+announcements+November+2026&fmt=news",
-        "https://laymangeopolitics.substack.com/p/lay-of-the-land-november-26th-2026",
-        "https://geopoliticsexplained.substack.com/p/this-week-in-geopolitics-22nd-november",
-        "https://intelligenceoriginal.com/2026/11/28/global-intelligence-briefing-november-28-2026",
-        "https://medium.com/@geopolitics_explained/this-week-in-geopolitics-22nd-november-2026-38803231f78b",
-        "https://geopoliticalguy.substack.com/p/geopolitical-espresso-22-november"
-      ],
-      "date": "2026-11-28T20:02:10.892615+00:00"
-    },
-    {
       "title": "NASA Rolls CRS‑25 Spacecraft Toward Launch Pad Ahead of Upcoming Resupply Mission",
       "urls": [
         "https://www.nasa.gov/news-release/nasa-to-cover-35th-spacex-resupply-mission-space-station-departure",
@@ -5317,7 +5289,19 @@
         "https://en.wikipedia.org/wiki/Regulation_of_artificial_intelligence"
       ],
       "date": "2026-12-08T19:31:33.484041+00:00"
+    },
+    {
+      "title": "Reserve Bank of India Raises Benchmark Rate Sharply Surpassing Market Expectations",
+      "urls": [
+        "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+        "https://economictimes.indiatimes.com/news/economy/policy/rbi-mpc-meeting-december-2026-highlights-repo-rate-sanjay-malhotra-speech-highlights-gdp-inflation-outlook-reserve-bank-india-interest-rate/articleshow/136439994.cms",
+        "https://indiatoday.in/business/story/rbi-mpc-meeting-december-2026-live-updates-repo-rate-hike-25-50-bps-inflation-3053526-2026-12-04",
+        "https://www.indianewsnetwork.com/en/rbi-monetary-policy-december-2026-key-decisions-interest-rates-inflation-20261204",
+        "https://theweek.in/news/biz-tech/2026/12/04/rbi-raises-repo-rate-to-6-percent-dec.html",
+        "https://www.thehindu.com/business/Economy/rbi-mpc-monetary-policy-updates-december-4-2026/article71775878.ece"
+      ],
+      "date": "2026-12-08T20:02:23.627501+00:00"
     }
   ],
-  "lastUpdated": "2026-12-08T19:31:33.484102+00:00"
+  "lastUpdated": "2026-12-08T20:02:23.627563+00:00"
 }
