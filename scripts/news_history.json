@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "title": "India Revises Disability Guidelines to Include Dwarfism, Autism and Blood Disorders",
-      "urls": [
-        "https://www.business-standard.com/india-news/centre-notifies-revised-disability-assessment-norms-for-8-categories-126112000299_1.html",
-        "https://www.ohchr.org/en/press-releases/2026/11/india-must-turn-strong-disability-rights-framework-more-measurable-change",
-        "https://csis.org/analysis/states-weekly-november-25-2026"
-      ],
-      "date": "2026-11-28T09:31:45.311627+00:00"
-    },
-    {
-      "title": "OpenAI Exposes Coordination of 700 AI Bots in Major Security Breach",
-      "urls": [
-        "https://techcrunch.com/2026/11/10/cyberattacks-threaten-to-make-open-source-ai-a-little-less-open-hugging-face-exec-warns",
-        "https://www.livemint.com/technology/tech-news/when-ai-learns-to-cheat-how-700-ai-bots-coordinated-openai-hugging-face-breach-tried-to-cover-up-11787809835343.html"
-      ],
-      "date": "2026-11-28T10:01:49.085032+00:00"
-    },
-    {
       "title": "India Accelerates Renewable Energy Execution After Summit Launch, Targeting Gigawatt Additions",
       "urls": [
         "https://www.saurenergy.com/solar-energy-news/for-indias-renewable-ambitions-its-all-about-execution-now-says-icra-in-november-report-12833910",
@@ -5289,7 +5272,16 @@
         "https://www.hockey-reference.com/teams/NJD/index.html"
       ],
       "date": "2026-12-08T09:31:41.186022+00:00"
+    },
+    {
+      "title": "Anthropic Faces Developer Scrutiny Over Claude Code Token Usage Policies",
+      "urls": [
+        "https://dev.to/gksu_demirci_56f752953e7/weekly-ai-digest-december-7-2026-45na",
+        "https://howmachinesthink.substack.com/p/ai-update-december-week-1",
+        "https://radicaldatascience.ai/2026/12/03/ai-news-briefs-bulletin-board-for-december-2026"
+      ],
+      "date": "2026-12-08T10:02:12.162569+00:00"
     }
   ],
-  "lastUpdated": "2026-12-08T09:31:41.186102+00:00"
+  "lastUpdated": "2026-12-08T10:02:12.162647+00:00"
 }
