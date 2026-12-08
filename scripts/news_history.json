@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "title": "Mistral AI Launches Mistral Large 4 Model Nicknamed Le Chonk",
-      "urls": [
-        "https://docs.mistral.ai/models/mistral-large-4-0",
-        "https://www.marktechpost.com/2026/10/06/mistral-ai-releases-mistral-large-4-le-chonk-a-1-05t-parameter-open-weight-multimodal-moe"
-      ],
-      "date": "2026-11-28T14:31:50.773418+00:00"
-    },
-    {
-      "title": "Microsoft AI Outperforms Physicians in Diagnostic Study, Prompting Wider Clinical Adoption",
-      "urls": [
-        "https://openloophealth.com/blog/recent-digital-health-trends-insights-and-news-november-2026",
-        "https://diagnosticimaging.com/view/advances-ai-november-2026",
-        "https://www.mojeek.com/search?q=AI+healthcare+diagnosis+treatment+breakthrough+news+key+updates+November+2026&fmt=news",
-        "https://diagnosticimaging.com/view/top-five-radiology-content-november-2026"
-      ],
-      "date": "2026-11-28T15:01:54.508873+00:00"
-    },
-    {
       "title": "Fintechs Target Credit Market After Dominating India Payments Landscape Sector",
       "urls": [
         "https://www.bbc.com/news/articles/ckpd0y9gdp5lo",
@@ -5304,7 +5286,18 @@
         "https://www.sonyalpharumors.com/one-source-claims-sony-will-announce-some-kind-of-new-software-related-news-on-december-2/&gsessionid=uPwLNDPXsu0WTaNBEDalKZoYbcf_uAdT-vDXlpp5n5KH1pKYgou2yA"
       ],
       "date": "2026-12-08T14:31:45.405168+00:00"
+    },
+    {
+      "title": "Scientists Identify Two Brain Regions That Change Years Before Memory Loss",
+      "urls": [
+        "https://www.sciencetimes.com/articles/61266/20260205/7-breakthrough-medical-technologies-revolutionizing-healthcare-2026.htm",
+        "https://yesilscience.com/the-brief-2026-12-07",
+        "https://www.crescendo.ai/news/ai-in-healthcare-news",
+        "https://www.sciencedaily.com/news/health_medicine/today's_healthcare",
+        "https://www.mojeek.com/search?q=AI+healthcare+diagnosis+treatment+breakthrough+news+this+week+December+2026&fmt=news"
+      ],
+      "date": "2026-12-08T15:02:11.688789+00:00"
     }
   ],
-  "lastUpdated": "2026-12-08T14:31:45.405224+00:00"
+  "lastUpdated": "2026-12-08T15:02:11.688851+00:00"
 }
