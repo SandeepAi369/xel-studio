@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "title": "LLM News Today Launches Comprehensive AI Model Release Tracker for Developers",
-      "urls": [
-        "https://llm-stats.com/ai-news",
-        "https://acecloud.ai/blog/best-open-source-llms"
-      ],
-      "date": "2026-11-29T10:01:54.025903+00:00"
-    },
-    {
       "title": "COP31 Highlights Ten Clean Power Innovations Amid Absence Of Formal Deal",
       "urls": [
         "https://www.weforum.org/media/emerging-energy-technologies-clean-secure-future",
@@ -5340,7 +5332,19 @@
         "https://www.who.int/news-room/fact-sheets/detail/disability-and-health"
       ],
       "date": "2026-12-09T09:31:55.408848+00:00"
+    },
+    {
+      "title": "Hugging Face Expands Open‑Source AI Reach Through Model Growth and Robotics Acquisition",
+      "urls": [
+        "https://huggingface.co",
+        "https://huggingface.co/huggingface",
+        "https://www.androidheadlines.com/2026/11/hugging-face-ceo-doubles-down-open-source-ai-jensen-huang.html",
+        "https://huggingface.co/blog/huggingface/state-of-os-hf-spring-2026",
+        "https://huggingface.blog",
+        "https://huggingface.blog/topics/models"
+      ],
+      "date": "2026-12-09T10:02:37.566008+00:00"
     }
   ],
-  "lastUpdated": "2026-12-09T09:31:55.408923+00:00"
+  "lastUpdated": "2026-12-09T10:02:37.566075+00:00"
 }
