@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "Mojeek Registers as Only Entry in Recent Search Results Highlighting Data Scarcity",
-      "urls": [
-        "https://www.yelp.com/biz/ponderosa-pizza-coarsegold?msockid=326aa4daf3476ad51b2cbcfaf2086b5e",
-        "https://www.mojeek.com/search?q=Linux+open+source+software+community+news+news+today+November+2026&fmt=news",
-        "https://en.wikipedia.org/wiki/Linux_adoption"
-      ],
-      "date": "2026-11-29T05:01:54.279697+00:00"
-    },
-    {
       "title": "ScienceDaily Study Uncovers Hidden Link Between Autism and Neurological Factors",
       "urls": [
         "https://neurodivergentnews.co.uk/issues/2026-11-15",
@@ -5325,7 +5316,18 @@
         "https://sports.yahoo.com/cricket/articles/next-ipl-mega-auction-every-084427797.html"
       ],
       "date": "2026-12-09T04:31:51.324436+00:00"
+    },
+    {
+      "title": "Cognition Unveils Devin Plugin to Automate XBOX Game Development for Developers",
+      "urls": [
+        "https://headsupai.io/ai-news-and-updates/this-month",
+        "https://buildfastwithai.com/blogs/ai-weekly-recap-week-06-december-2026",
+        "https://benchlm.ai/best/open-source",
+        "https://en.wikipedia.org/wiki/15.ai",
+        "https://research.google/blog"
+      ],
+      "date": "2026-12-09T05:02:01.193419+00:00"
     }
   ],
-  "lastUpdated": "2026-12-09T04:31:51.324503+00:00"
+  "lastUpdated": "2026-12-09T05:02:01.193509+00:00"
 }
