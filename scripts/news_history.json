@@ -1,25 +1,6 @@
 {
   "entries": [
     {
-      "title": "India's Renewable Energy Expansion Avoids $100 Billion in Fuel Costs, Boosting Global Energy Transition",
-      "urls": [
-        "https://economictimes.indiatimes.com/industry/renewables/indias-renewable-energy-expansion-averts-100-bn-in-fuel-imports-savings-seen-at-240-bn-by-2030/articleshow/135739839.cms",
-        "https://solarquarter.com/2026/11/26/green-energy-stocks-witness-mixed-trading-as-solar-and-wind-shares-gain-while-battery-stocks-decline-26-november-2026",
-        "https://solarquarter.com/2026/11/27/green-energy-stocks-witness-mixed-trading-as-battery-segment-gains-amid-broader-market-sell-off-27-november-2026",
-        "https://vajiramandravi.com/current-affairs/daily-editorial-analysis-28-november-2026"
-      ],
-      "date": "2026-11-29T01:32:42.940364+00:00"
-    },
-    {
-      "title": "TorchTPU Launches Transparent Integration For Production AI Workloads Across TPU Hardware",
-      "urls": [
-        "https://pytorch.org/blog/introducing-torchtpu",
-        "https://pytorch.org/blog/driving-the-future-of-open-source-ai-an-update-from-pytorch-foundation-projects",
-        "https://www.secondtalent.com/resources/pytorch-vs-tensorflow-usage-popularity-and-performance"
-      ],
-      "date": "2026-11-29T02:02:00.024842+00:00"
-    },
-    {
       "title": "Ayushman Bharat Shifts 112 Treatment Packages to Government Hospitals to Combat Private Sector Fraud",
       "urls": [
         "https://thehindubusinessline.com/news/national/ayushman-bharat-centre-plans-to-shift-112-treatment-packages-to-govt-hospitals-aims-to-curb-pvt-sector-fraud/article71754706.ece",
@@ -5338,7 +5319,14 @@
         "https://en.wikipedia.org/wiki/List_of_disasters_by_cost"
       ],
       "date": "2026-12-09T01:31:37.339469+00:00"
+    },
+    {
+      "title": "PyTorch Conference China Advances Open Source AI Stack With Huawei Hosting",
+      "urls": [
+        "https://pytorch.org/blog/pytorch-conference-china-2026-advancing-the-open-source-ai-stack"
+      ],
+      "date": "2026-12-09T02:02:04.065694+00:00"
     }
   ],
-  "lastUpdated": "2026-12-09T01:31:37.339525+00:00"
+  "lastUpdated": "2026-12-09T02:02:04.065817+00:00"
 }
