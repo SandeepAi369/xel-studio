@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Besthunt AI Launches Rebuilt Platform and Introduces Airo Inbox Messaging Feature",
-      "urls": [
-        "https://besthunt.ai/data-studies/monthly-software-updates"
-      ],
-      "date": "2026-11-29T00:02:42.335484+00:00"
-    },
-    {
       "title": "BCCI Delays India Squad Selection for Sri Lanka Series Amid Rising Debate",
       "urls": [
         "https://theopenpress.in/article/india-vs-sri-lanka-2026-squad-selection-meeting-postponed"
@@ -5326,7 +5319,15 @@
         "https://finance.yahoo.com/markets/stocks/articles/move-over-nvidia-ai-stock-190000226.html"
       ],
       "date": "2026-12-09T00:02:04.891476+00:00"
+    },
+    {
+      "title": "India Announces Full White‑Ball Squad For Upcoming Sri Lanka Series",
+      "urls": [
+        "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/india-squad-announcement-live-updates-sri-lanka-series-odi-t20i-team-india-selection-virat-kohli-rohit-sharma-vaibhav-sooryavanshi-12415004",
+        "https://www.india.com/sports/cricket/bcci-announces-team-indias-squad-for-white-ball-series-against-sri-lanka-8550475"
+      ],
+      "date": "2026-12-09T00:31:46.120372+00:00"
     }
   ],
-  "lastUpdated": "2026-12-09T00:02:04.891555+00:00"
+  "lastUpdated": "2026-12-09T00:31:46.120445+00:00"
 }
