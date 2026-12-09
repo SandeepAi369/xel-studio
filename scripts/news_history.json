@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "title": "SpaceX Catches Starship Upper Stage In First Successful Recovery Test",
-      "urls": [
-        "https://nasaspaceflight.com/2026/11/launch-preview-111626",
-        "https://www.space.com/space-exploration/launches-spacecraft/spacex-chopsticks-catch-starship-upper-stage-flight-14"
-      ],
-      "date": "2026-11-29T08:02:01.370844+00:00"
-    },
-    {
       "title": "UFC 334 Delivers High Stakes Bouts as Gane and Harek Face Tactical Challenges",
       "urls": [
         "https://sports.yahoo.com/articles/ufc-334-live-updates-fight-211519113.html",
@@ -5351,7 +5343,18 @@
         "https://blog.google/innovation-and-ai/sundar-pichai-io-2026"
       ],
       "date": "2026-12-09T08:01:57.965911+00:00"
+    },
+    {
+      "title": "IPL Auction Sparks Bidding War as Ben Stokes Joins 350 Player Pool",
+      "urls": [
+        "https://www.rediff.com/cricket/report/who-will-spark-a-bidding-war-at-ipl-2027-auction/20261209.htm",
+        "https://indianexpress.com/section/sports/ipl",
+        "https://crictracker.com/cricket-news/we-needed-them-then-we-dont-need-them-today-lalit-modi-on-ipls-overseas-stars-5975",
+        "https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/ipl-auction-not-1355-only-350-players-will-go-under-the-hammer-on-december-16/articleshow/125857976.cms",
+        "https://www.iplt20.com"
+      ],
+      "date": "2026-12-09T08:31:35.339762+00:00"
     }
   ],
-  "lastUpdated": "2026-12-09T08:01:57.966009+00:00"
+  "lastUpdated": "2026-12-09T08:31:35.339830+00:00"
 }
