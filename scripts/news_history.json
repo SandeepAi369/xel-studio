@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "Merriam-Webster Expands Screen Definition to Include Protective Barriers and Ornamental Partitions",
-      "urls": [
-        "https://www.merriam-webster.com/dictionary/screen",
-        "https://en.wikipedia.org/wiki/Amazon_Kindle_devices",
-        "https://www.afb.org/ios-27-accessibility",
-        "https://factsinstitute.com/countries/facts-about-kosovo"
-      ],
-      "date": "2026-11-29T09:31:34.612125+00:00"
-    },
-    {
       "title": "LLM News Today Launches Comprehensive AI Model Release Tracker for Developers",
       "urls": [
         "https://llm-stats.com/ai-news",
@@ -5342,7 +5332,15 @@
         "https://resources.rework.com/tools/ai-tools/best-ai-coding-tools-2026"
       ],
       "date": "2026-12-09T09:01:56.009153+00:00"
+    },
+    {
+      "title": "World Health Organization Releases Updated Disability Inclusion Recommendations to Guide Global Policy",
+      "urls": [
+        "https://www.cdc.gov/disability-and-health/about/index.html",
+        "https://www.who.int/news-room/fact-sheets/detail/disability-and-health"
+      ],
+      "date": "2026-12-09T09:31:55.408848+00:00"
     }
   ],
-  "lastUpdated": "2026-12-09T09:01:56.009218+00:00"
+  "lastUpdated": "2026-12-09T09:31:55.408923+00:00"
 }
