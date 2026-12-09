@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "title": "Nvidia Restores Jensen Huang as CEO After Trump‑Mediated Board Reversal",
-      "urls": [
-        "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/default.aspx",
-        "https://educationtimes.com/news/school-assembly-news-headlines-for-november-28-2026-top-india-international-sports-and-business-news/articleshow/136218688.cms",
-        "https://joineta.org/blog/ai-news-roundup-november-2026",
-        "https://www.reuters.com/technology/nvidia-reinstates-jensen-huang-ceo-2026-11-23",
-        "https://www.theguardian.com/technology/2026/nov/23/jensen-huang-reinstated-as-nvidia-chief-executive",
-        "https://www.cio.com/article/230613/new-cio-appointments.html"
-      ],
-      "date": "2026-11-29T03:31:49.550863+00:00"
-    },
-    {
       "title": "Elitegrowthmarketing Lists Twenty New AI Tools Launched In Early November",
       "urls": [
         "https://elitegrowthmarketing.com/blog/new-ai-tools-november-2026",
@@ -5324,7 +5312,18 @@
         "https://www.mojeek.com/search?q=election+democracy+political+news+today+breaking+developments+December+2026&fmt=news"
       ],
       "date": "2026-12-09T03:02:06.604530+00:00"
+    },
+    {
+      "title": "Crypto News Today Links Market Decline To AI Cryptography Restrictions",
+      "urls": [
+        "https://thecryptobasic.com/2026/12/05/tcb-daily-edition-what-happened-in-crypto-on-december-5-2026",
+        "https://coinstats.app/ai/a/crypto-news-today",
+        "https://hipther.com/news/2026/12/08/162396/blocks-headlines-today-in-blockchain-december-8-2026-chainalysis-gen-labs-bloz-block-zero-toobit-bit",
+        "https://www.timesofblockchain.com",
+        "https://www.forbes.com/digital-assets"
+      ],
+      "date": "2026-12-09T03:32:10.561594+00:00"
     }
   ],
-  "lastUpdated": "2026-12-09T03:02:06.604600+00:00"
+  "lastUpdated": "2026-12-09T03:32:10.561671+00:00"
 }
