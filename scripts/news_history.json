@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "California Introduces AI-Powered Agricultural Robot to Boost Farm Efficiency in Field Operations",
-      "urls": [
-        "https://www.robotics247.com/news",
-        "https://www.mojeek.com/search?q=robotics+automation+humanoid+robot+news+news+today+November+2026&fmt=news",
-        "https://en.wikipedia.org/wiki/Agricultural_robot",
-        "https://buttondown.com/robotcafe/archive/today-in-robotics-monday-november-9-2026"
-      ],
-      "date": "2026-11-29T06:01:47.994704+00:00"
-    },
-    {
       "title": "POWER Magazine Highlights Solar Growth Despite Dark Skies in Latest Renewable Issue",
       "urls": [
         "https://www.energyconnects.com/news/renewables/2026/november",
@@ -5323,7 +5313,18 @@
         "https://www.aol.com/articles/meta-smart-glasses-helping-visually-231321000.html"
       ],
       "date": "2026-12-09T05:31:42.830546+00:00"
+    },
+    {
+      "title": "Austin, Texas served as the announcement venue, highlighting AZIO’s U.S. operational base and its strategy to broaden cloud‑infrastructure offerings beyond",
+      "urls": [
+        "https://www.thecodew.com/2026/12/cloud-computing-watch-december-7.html",
+        "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights",
+        "https://markets.businessinsider.com/news/currencies/azio-ai-holdings-nasdaq-azio-executes-first-enterprise-gpu-cloud-compute-services-agreement-1036814154",
+        "https://aitoolly.com/ai-news/2026-12-09",
+        "https://www.aboutamazon.com/amazon-aws-news"
+      ],
+      "date": "2026-12-09T06:02:05.155684+00:00"
     }
   ],
-  "lastUpdated": "2026-12-09T05:31:42.830612+00:00"
+  "lastUpdated": "2026-12-09T06:02:05.155752+00:00"
 }
