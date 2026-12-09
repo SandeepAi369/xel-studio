@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "title": "ScienceDaily Study Uncovers Hidden Link Between Autism and Neurological Factors",
-      "urls": [
-        "https://neurodivergentnews.co.uk/issues/2026-11-15",
-        "https://www.forbes.com/sites/drnancydoyle/2026/11/19/accessible-ai-keeps-neurodivergent-people-at-the-helm-of-their-careers",
-        "https://indiaautismcenter.org/blog/latest-tech-in-autism",
-        "https://specialeducationtoday.com/p/friday-catch-up-notes27-november",
-        "https://www.mojeek.com/search?q=autism+neurodiversity+technology+support+news+new+developments+November+2026&fmt=news",
-        "https://www.sciencedaily.com/news/mind_brain/autism"
-      ],
-      "date": "2026-11-29T05:31:35.968652+00:00"
-    },
-    {
       "title": "California Introduces AI-Powered Agricultural Robot to Boost Farm Efficiency in Field Operations",
       "urls": [
         "https://www.robotics247.com/news",
@@ -5327,7 +5315,15 @@
         "https://research.google/blog"
       ],
       "date": "2026-12-09T05:02:01.193419+00:00"
+    },
+    {
+      "title": "Meta Launches Smart Glasses Program Boosting Independence for Visually Impaired in Tampa Bay",
+      "urls": [
+        "https://www.mojeek.com/search?q=visually+impaired+blind+students+assistive+technology+news+recent+highlights+December+2026&fmt=news",
+        "https://www.aol.com/articles/meta-smart-glasses-helping-visually-231321000.html"
+      ],
+      "date": "2026-12-09T05:31:42.830546+00:00"
     }
   ],
-  "lastUpdated": "2026-12-09T05:02:01.193509+00:00"
+  "lastUpdated": "2026-12-09T05:31:42.830612+00:00"
 }
