@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "BharatGPT Launches to Reduce Indian Developers' Dependence on Expensive Foreign AI Models",
-      "urls": [
-        "https://indianexpress.com/article/india/breaking-news-live-updates-27-november-2026-india-punjab-up-assembly-elections-kerala-delimitation-delhi-aqi-today-zakir-naik-tripura-civic-polls-accidents-10980437",
-        "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-29-november-2026-jharkhand-ramgarh-road-accident-pm-modi-ex-gratia-rahul-gandhi-sheikh-hasina-10983026",
-        "https://aitechnews.in/bharatgpt-and-hanooman-ai"
-      ],
-      "date": "2026-11-29T18:31:40.557476+00:00"
-    },
-    {
       "title": "India Public Health Who Disease Prevention News This Week November 2026 — Latest Developments and Key Updates",
       "urls": [
         "https://healthandfamily.in/india-unlikely-to-achieve-2026-measles-rubella-elimination-target-despite-98-first-dose-vaccination-coverage-who-experts-say",
@@ -5352,7 +5343,16 @@
         "https://newsbytesapp.com/news/india/weather-forecast-for-december-7-2026/story"
       ],
       "date": "2026-12-09T18:02:00.118039+00:00"
+    },
+    {
+      "title": "Scientists Show Climate Change Makes El Niño Six Times More Likely",
+      "urls": [
+        "https://phys.org/news/2026-12-years-evidence-climate-human-health.html",
+        "https://www.theguardian.com/environment/2026/dec/02/global-heating-makes-current-el-nino-six-times-more-likely-and-more-intense-study-finds",
+        "https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027"
+      ],
+      "date": "2026-12-09T18:31:56.737949+00:00"
     }
   ],
-  "lastUpdated": "2026-12-09T18:02:00.118108+00:00"
+  "lastUpdated": "2026-12-09T18:31:56.738011+00:00"
 }
