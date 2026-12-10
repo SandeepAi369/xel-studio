@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "CNNC Completes 1.8 GW PV and 200 MW CSP Solar Complex in Lianyungang",
-      "urls": [
-        "https://taiyangnews.info/markets/china-solar-pv-news-snippets-november-30-2026",
-        "https://sustainableconstruction-now.com/article/565713/the-month-in-energy--november-2026",
-        "https://www.energyconnects.com/news/renewables/2026/november/solar-s-long-boom-faces-a-reckoning-as-chinese-growth-craters"
-      ],
-      "date": "2026-11-30T18:03:35.010054+00:00"
-    },
-    {
       "title": "AWS Launches TorchNeuron to Run PyTorch Models on Trainium Without Code Modifications",
       "urls": [
         "https://en.wikipedia.org/wiki/TensorFlow",
@@ -5381,7 +5372,17 @@
         "https://govonestop.com/nws/florida-severe-flood-warning-effective-12102026-0753-0"
       ],
       "date": "2026-12-10T18:02:20.519237+00:00"
+    },
+    {
+      "title": "Amazon Plans Sale‑Leaseback of GPUs to Unlock Capital for AI Infrastructure",
+      "urls": [
+        "https://finance.yahoo.com/markets/stocks/articles/3-indian-growth-stocks-december-191142204.html",
+        "https://devfeed.tech/articles/this-week-in-open-source-for-december-4-2026-172308",
+        "https://opensourceforu.com/2026/11/india-gets-sovereign-ai-powered-coding-infrastructure",
+        "https://www.mojeek.com/search?q=Indian+developers+open+source+AI+contributions+news+key+updates+December+2026&fmt=news"
+      ],
+      "date": "2026-12-10T18:31:51.409813+00:00"
     }
   ],
-  "lastUpdated": "2026-12-10T18:02:20.519305+00:00"
+  "lastUpdated": "2026-12-10T18:31:51.409879+00:00"
 }
