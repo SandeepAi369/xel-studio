@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "title": "System Detects Early Pancreatic Cancer Signs Years Before Diagnosis",
-      "urls": [
-        "https://www.usatoday.com/press-release/story/58339/vinfuture-announces-eight-major-events-for-vinfuture-sci-tech-week-2026",
-        "https://www.mojeek.com/search?q=AI+healthcare+diagnosis+treatment+breakthrough+news+news+today+November+2026&fmt=news",
-        "https://yesilscience.com/the-brief-2026-11-30",
-        "https://finance.yahoo.com/healthcare/articles/gene-therapy-ai-drug-discovery-130000336.html",
-        "https://www.indiatvnews.com/news/world/ai-to-bring-medical-breakthrough-anthropic-ceo-promises-cancer-alzheimer-s-will-be-history-in-10-years-2026-11-11-1059191",
-        "https://www.usnews.com/news/health-news/articles/2026-11-13/patients-more-comfortable-than-doctors-with-ai-driven-healthcare-decisions-survey-finds",
-        "https://medicalxpress.com/news/2026-10-ai-generalist-doctors-medical.html",
-        "https://www.sciencedaily.com/releases/2026/10/261024222031.htm",
-        "https://riorundown.substack.com/p/ai-news-nov-29-2026-ai-infrastructure"
-      ],
-      "date": "2026-11-30T15:02:46.274029+00:00"
-    },
-    {
       "title": "Google DeepMind Advances Recursive AI With Gemini 4, Humans Guide Development",
       "urls": [
         "https://www.business-standard.com/amp/technology/artificial-intelligence/google-deepmind-chief-says-ai-models-are-now-helping-build-better-ai-126113000575_1.html",
@@ -5375,7 +5360,21 @@
         "https://axis-intelligence.com/ai-drug-discovery-2026-complete-analysis"
       ],
       "date": "2026-12-10T15:02:21.441766+00:00"
+    },
+    {
+      "title": "Anthropic Bans Claude AI from Encryption Research to Safeguard Critical Infrastructure",
+      "urls": [
+        "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+        "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+        "https://euronews.com/2026/12/09/cybersecurity-concerns-anthropic-bans-the-use-of-claude-to-break-encryption",
+        "https://www.politico.com/news/2026/12/08/anthropic-claude-ban-encryption-01199469",
+        "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption",
+        "https://malaymail.com/news/money/2026/12/09/claude-ai-code-breaking-anthropic-prohibits-cryptographic-attacks-amid-nsa-warnings/246506",
+        "https://claude.com",
+        "https://apnews.com/article/microsoft-artificial-intelligence-ai-brad-smith-d5b36b40e9086d99e62387ff016e37dc"
+      ],
+      "date": "2026-12-10T15:31:43.551938+00:00"
     }
   ],
-  "lastUpdated": "2026-12-10T15:02:21.441818+00:00"
+  "lastUpdated": "2026-12-10T15:31:43.552010+00:00"
 }
