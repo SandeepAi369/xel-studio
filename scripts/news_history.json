@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "California Sues OpenAI Over Alleged Hugging Face Data Breach Claim",
-      "urls": [
-        "https://www.cnbc.com/2026/09/03/nvidia-agrees-to-buy-hugging-face-for-almost-13-billion-ai-expansion.html",
-        "https://metr.org/hugging-face-incident-report-aug-2026.pdf",
-        "https://www.cnbc.com/2026/11/16/openai-california-bonta-ai-lawsuit.html",
-        "https://presenc.ai/research/huggingface-trending-models-november-2026",
-        "https://www.npr.org/2026/11/16/nx-s1-6042920/california-sues-openai-hugging-face-hacking-incident"
-      ],
-      "date": "2026-11-30T10:01:48.000653+00:00"
-    },
-    {
       "title": "Substack Publishes Convivial Conservation Newsletter Highlighting Collaborative Environmental Efforts In November",
       "urls": [
         "https://www.mojeek.com/search?q=wildlife+conservation+biodiversity+environmental+news+key+updates+November+2026&fmt=news",
@@ -5381,7 +5370,18 @@
         "https://note.com/beginner17/n/n691d6a632b88?hl=en"
       ],
       "date": "2026-12-10T09:31:50.997381+00:00"
+    },
+    {
+      "title": "MiniMax M4 showcases a balanced trade‑off between model size and performance, enabling deployment on moderate‑capacity hardware while maintaining competitive accuracy",
+      "urls": [
+        "https://thecodew.com/2026/12/open-source-watch-december-10.html",
+        "https://indianexpress.com/article/education/today-news-headlines-for-school-assembly-december-10-2026-air-india-becomes-first-indian-airline-operate-airbus-a350-1000-10998106",
+        "https://timesofindia.indiatimes.com/india/latest-india-world-news-live-updates-today-breaking-news-december-8/liveblog/136540150.cms",
+        "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-9-2026",
+        "https://alextech.ai/en/news/github-digest-08-december-2026"
+      ],
+      "date": "2026-12-10T10:02:48.576135+00:00"
     }
   ],
-  "lastUpdated": "2026-12-10T09:31:50.997445+00:00"
+  "lastUpdated": "2026-12-10T10:02:48.576196+00:00"
 }
