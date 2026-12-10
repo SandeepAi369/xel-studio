@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "title": "AWS Launches TorchNeuron to Run PyTorch Models on Trainium Without Code Modifications",
-      "urls": [
-        "https://en.wikipedia.org/wiki/TensorFlow",
-        "https://infoq.com/news/2026/11/aws-torchneuron-trainium-pytorch"
-      ],
-      "date": "2026-11-30T18:32:07.935689+00:00"
-    },
-    {
-      "title": "Nh Wellness Centers Expands Safe Tattoo Removal Services to Reduce Scarring",
-      "urls": [
-        "https://who.int/europe/news/item/25-11-2026-digital-mental-health-technology-needs-a-tailored-regulatory-approach--who-forum-reports",
-        "https://psychiatrictimes.com/view/november-2026-in-review-updates-on-the-psychiatric-treatment-pipeline-fda-news",
-        "https://www.nhwellnesscenters.com",
-        "https://www.cdc.gov/mental-health/about/index.html"
-      ],
-      "date": "2026-11-30T19:01:55.279805+00:00"
-    },
-    {
       "title": "MeitY Issues 2026 AI Regulation Consultation Paper Targeting Deepfake Controls",
       "urls": [
         "https://hindustantimes.com/india-news/meity-revises-made-in-india-rules-for-govt-it-hardware-purchases-101795547800425.html",
@@ -5382,7 +5364,17 @@
         "https://www.mojeek.com/search?q=Indian+developers+open+source+AI+contributions+news+key+updates+December+2026&fmt=news"
       ],
       "date": "2026-12-10T18:31:51.409813+00:00"
+    },
+    {
+      "title": "Google Leads Big Tech Healthcare AI Push With High‑Accuracy Radiology Model",
+      "urls": [
+        "https://distilinfo.com/2026/12/09/big-tech-expands-healthcare-ai-models",
+        "https://healthcare.digital/single-post/nelson-advisors-this-week-in-european-healthtech-medtech-and-health-ai-11th-december-2026",
+        "https://beckershospitalreview.com/healthcare-information-technology/innovation/big-techs-healthcare-ai-model-push",
+        "https://www.mojeek.com/search?q=healthcare+technology+innovation+AI+medical+news+fresh+announcements+December+2026&fmt=news"
+      ],
+      "date": "2026-12-10T19:02:11.279877+00:00"
     }
   ],
-  "lastUpdated": "2026-12-10T18:31:51.409879+00:00"
+  "lastUpdated": "2026-12-10T19:02:11.279957+00:00"
 }
