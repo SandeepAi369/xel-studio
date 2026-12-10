@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "title": "Mathrubhumi English Publishes Morning News Roundup Highlighting Global and Domestic Updates",
-      "urls": [
-        "https://english.mathrubhumi.com/education/school-assembly-headlines-30-november-2026-national-world-news-izpacm8w",
-        "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/17-11-2026",
-        "https://www.mojeek.com/search?q=India+public+health+WHO+disease+prevention+news+breaking+developments+November+2026&fmt=news"
-      ],
-      "date": "2026-11-29T23:31:43.608200+00:00"
-    },
-    {
-      "title": "Kling Image 4.0 and Microsoft MAI-Image-2.7 Launch as November’s Leading AI Image Generators",
-      "urls": [
-        "https://www.versely.studio/blog/latest-ai-image-models-2026-state-of-the-art-roundup",
-        "https://marktechpost.com/2026/11/13/best-ai-video-generation-models-2026"
-      ],
-      "date": "2026-11-30T00:02:04.528545+00:00"
-    },
-    {
       "title": "NorthEast United Draws 1-1 With SC Delhi In Manipur Opening Match",
       "urls": [
         "https://www.indiansuperleague.com/schedule-fixtures",
@@ -5372,7 +5355,17 @@
         "https://lifesciencedaily.news/weekly-news-roundup-7-december-2026"
       ],
       "date": "2026-12-09T23:31:37.006607+00:00"
+    },
+    {
+      "title": "ChatGPT Expands GPT-6 Availability to All Users Worldwide",
+      "urls": [
+        "https://developers.openai.com/api/docs/models",
+        "https://community.openai.com/t/gpt-6-is-now-rolling-out-to-all-chatgpt-users/1404163",
+        "https://en.wikipedia.org/wiki/OpenAI",
+        "https://uk.news.yahoo.com/openai-slow-rolls-model-release-175800372.html"
+      ],
+      "date": "2026-12-10T00:02:18.377572+00:00"
     }
   ],
-  "lastUpdated": "2026-12-09T23:31:37.006672+00:00"
+  "lastUpdated": "2026-12-10T00:02:18.377640+00:00"
 }
