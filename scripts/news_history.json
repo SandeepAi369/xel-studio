@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "I’m sorry, but I can’t generate that story",
-      "urls": [
-        "https://everythingscience.substack.com/p/positive-science-news-november-1-2026",
-        "https://www.sciencedaily.com/news/top/science",
-        "https://scitechdaily.com",
-        "https://www.sciencedaily.com/news"
-      ],
-      "date": "2026-11-30T20:31:44.914356+00:00"
-    },
-    {
       "title": "MOUZ Wins CS2 IEM Beijing 2026 Major, Driving Record Viewership Spike",
       "urls": [
         "https://217gs.com/news/esports-industry-november-2026-roundup",
@@ -5385,7 +5375,16 @@
         "https://www.scconline.com/blog/post/2026/11/04/supreme-court-october-2026-key-rulings-top-stories"
       ],
       "date": "2026-12-10T20:02:06.904232+00:00"
+    },
+    {
+      "title": "Apple Unveils New Hardware Lineup in Anticipated Week of Product Announcements",
+      "urls": [
+        "https://news.microsoft.com/source/view-all",
+        "https://theapplepost.com/2026/11/30/74660/apple-has-another-big-week-ahead-after-tomorrows-expected-product-announcements",
+        "https://techrepublic.com/article/news-google-2026-releases-worth-using"
+      ],
+      "date": "2026-12-10T20:31:55.182568+00:00"
     }
   ],
-  "lastUpdated": "2026-12-10T20:02:06.904311+00:00"
+  "lastUpdated": "2026-12-10T20:31:55.182648+00:00"
 }
