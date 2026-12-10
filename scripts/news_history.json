@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "India Adds 35.2 GW Solar Capacity in First Nine Months, Installations Slip 17 Percent",
-      "urls": [
-        "https://powerpeakdigest.com/power-sector-news-roundup-for-november-30-2026",
-        "https://www.pv-magazine.com/2026/11/30/india-added-35-2-gw-of-solar-capacity-in-first-nine-months-of-2026",
-        "https://pib.gov.in/PressReleasePage.aspx?PRID=2209478&reg=3&lang=1"
-      ],
-      "date": "2026-11-30T22:31:38.793129+00:00"
-    },
-    {
       "title": "Kimi K3 Leads November 2026 Open Source LLM Rankings With Record Benchmarks",
       "urls": [
         "https://www.thundercompute.com/blog/best-open-source-llms",
@@ -5392,7 +5383,17 @@
         "https://www.exchange4media.com/budget-news/budget-202627-allocates-rs-21632-crore-to-meity-151546.html"
       ],
       "date": "2026-12-10T22:02:32.961102+00:00"
+    },
+    {
+      "title": "India Meteorological Department Issues Alerts As Strong El Niño Alters Winter Weather",
+      "urls": [
+        "https://economictimes.indiatimes.com/news/new-updates/weather-today-december-9-2026-imd-issues-fog-rainfall-and-snowfall-alerts-delhi-may-receive-rain-on-december-1011-check-city-wise-forecast-for-up-jk-himachal-and-more/articleshow/136578011.cms",
+        "https://internal.imd.gov.in/pages/press_release_mausam.php",
+        "https://mausam.imd.gov.in/responsive/seasonal_forecast.php",
+        "https://newindianexpress.com/india/2026/Dec/01/imd-predicts-warmer-winter-lesser-cold-wave-in-northern-india-eastern-western-parts-likely-to-get-more-cold"
+      ],
+      "date": "2026-12-10T22:31:47.839044+00:00"
     }
   ],
-  "lastUpdated": "2026-12-10T22:02:32.961174+00:00"
+  "lastUpdated": "2026-12-10T22:31:47.839108+00:00"
 }
