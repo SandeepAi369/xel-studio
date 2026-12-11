@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "title": "Hugging Face Reports Over 3 Million Open‑Source Models as Chinese Labs Lead New Uploads",
-      "urls": [
-        "https://huggingface.co/blog",
-        "https://blog.adafruit.com/2026/12/01/state-of-open-source-on-hugging-face-fall-2026",
-        "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-        "https://runtimewire.com/article/hugging-face-fall-2026-open-models-frontier-cost",
-        "https://www.aprenderhub.com/2026/05/hugging-face-explained-open-source-ai-platform.html",
-        "https://thechenabtimes.com/2026/12/01/hugging-face-report-open-source-ai-models-rival-proprietary-systems-in-coding-lag-in-science"
-      ],
-      "date": "2026-12-01T23:01:58.565143+00:00"
-    },
-    {
       "title": "India Pharma Exports Reach ₹2.46 Trillion Amid Analyst Warning on New Levies",
       "urls": [
         "https://fortuneindia.com/business-news/india-pharma-exports-powering-on-despite-global-trade-crisis/169376",
@@ -5352,7 +5340,17 @@
         "https://www.autocarindia.com/car-news/annual-ev-sales-cross-3-lakh-mark-for-the-first-time-in-2026-441297"
       ],
       "date": "2026-12-11T22:32:10.762426+00:00"
+    },
+    {
+      "title": "AIIMS Institutions Record 84 Percent Research Surge Amid Tribal Health Assessments",
+      "urls": [
+        "https://www.hindustantimes.com/india-news/new-aiims-institutions-record-84-pc-rise-in-research-publications-grants-more-than-double-101796981919109.html",
+        "https://www.aiimsmangalagiri.edu.in",
+        "https://www.aiimsexams.ac.in/otr",
+        "https://aninews.in/news/national/general-news/new-aiims-emerging-as-beacons-of-research-and-innovation-strengthening-india8217s-healthcare-research-ecosystem20261211141748"
+      ],
+      "date": "2026-12-11T23:02:20.791980+00:00"
     }
   ],
-  "lastUpdated": "2026-12-11T22:32:10.762507+00:00"
+  "lastUpdated": "2026-12-11T23:02:20.792072+00:00"
 }
