@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "title": "Google DeepMind Says New AI Models Accelerate Development and Cut Costs Across Domains",
-      "urls": [
-        "https://androidheadlines.com/2026/11/google-deepmind-gemini-helping-improve-itself.html",
-        "https://business-standard.com/amp/technology/artificial-intelligence/google-deepmind-chief-says-ai-models-are-now-helping-build-better-ai-126113000575_1.html",
-        "https://www.techtimes.com/articles/329582/20261028/deepmind-genie-4-adds-native-audio-gemini-powered-reasoning-real-time-world-simulation.htm",
-        "https://deepmind.google/research/publications",
-        "https://www.cnbc.com/2026/09/30/google-gemini-4-argon-ai.html",
-        "https://gemini.google/release-notes"
-      ],
-      "date": "2026-12-01T04:01:54.333262+00:00"
-    },
-    {
       "title": "Indian Express Launches Real‑Time Live Updates Covering Delhi, Mumbai and Global Headlines",
       "urls": [
         "https://indianexpress.com/article/india/breaking-news-live-updates-india-1-december-2026-ramlila-maidan-abhijit-gangopadhyay-death-delimitation-gold-price-today-petrol-diesel-price-pay-commission-delhi-aqi-today-accident-south-10985799",
@@ -5367,7 +5355,17 @@
         "https://verakworld.com/daily-tech-news-today-december-9-2026-60-major-updates-in-ai-apple-google-microsoft-chips-evs-indian-tech"
       ],
       "date": "2026-12-11T03:32:06.359678+00:00"
+    },
+    {
+      "title": "Mojeek Appears Alone In Search Results Highlighting Lack Of Detailed Information",
+      "urls": [
+        "https://thecodew.com/2026/12/developer-tools-watch-december-10.html",
+        "https://aitoolsrecap.com/Blog/ai-news-december-10-2026",
+        "https://headlinesbriefing.substack.com/p/developer-and-ai-wednesday-december-ebe",
+        "https://www.mojeek.com/search?q=AI+coding+programming+developer+tools+news+top+stories+December+2026&fmt=news"
+      ],
+      "date": "2026-12-11T04:02:03.959100+00:00"
     }
   ],
-  "lastUpdated": "2026-12-11T03:32:06.359756+00:00"
+  "lastUpdated": "2026-12-11T04:02:03.959160+00:00"
 }
