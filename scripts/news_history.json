@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "Australia Daily AI & LLM Briefing Adds Free Standard Plan for 1,500 Documents",
-      "urls": [
-        "https://aitoolly.com/ai-news/2026-12-01",
-        "https://thehansindia.com/tech/upcoming-ai-updates-in-december-2026-google-openai-and-more-1147442",
-        "https://www.mojeek.com/search?q=AI+assistive+technology+disability+inclusion+news+this+week+December+2026&fmt=news",
-        "https://dev.to/vuhung16au/australia-daily-ai-llm-briefing-1-december-2026-447h"
-      ],
-      "date": "2026-12-01T05:32:11.087878+00:00"
-    },
-    {
       "title": "The Neuron Publishes Daily AI Roundup Detailing Tuesday’s Key Developments",
       "urls": [
         "https://aitoolsrecap.com/Blog/upcoming-ai-models-2026-release-tracker",
@@ -5374,7 +5364,22 @@
         "https://www.apple.com/newsroom/2026/05/apple-unveils-new-accessibility-features-and-updates-with-apple-intelligence"
       ],
       "date": "2026-12-11T05:31:46.013246+00:00"
+    },
+    {
+      "title": "IIT Ropar Launches DeployAI 2026 Winter School Training 700 Students in AI and Robotics",
+      "urls": [
+        "https://newindianexpress.com/opinion/2026/Dec/09/ai-and-indias-technology-partnerships-with-the-world",
+        "https://indianexpress.com/article/technology/artificial-intelligence/openai-2026-report-india-user-trends-10999325",
+        "https://indiatoday.in/jobs/deep-dive/story/ai-jobs-losses-india-20-lakh-at-risk-40-lakh-new-roles-expected-report-educ-3057403-2026-12-09",
+        "https://educationtimes.com/news/iit-ropar-trains-700-participants-from-23-states-in-ai-robotics-and-drone-technology-what-is-deployai-2026/articleshow/136584692.cms",
+        "https://www.thehindu.com/education/news-from-the-world-of-education-december-10-2026/article71799722.ece",
+        "https://indiatoday.in/education-today/news/story/iit-ropar-deployai-2026-winter-school-sovereign-ai-training-3057051-2026-12-08",
+        "https://www.hindustantimes.com/india-news/iit-kanpur-receives-commitments-of-4-155-cr-in-fundraiser-101792005364126.html",
+        "https://education.economictimes.indiatimes.com/news/industry/iiit-bangalore-to-showcase-ai-research-digital-public-infrastructure-and-deep-tech-innovations-at-bengaluru-tech-summit-2026/135850790",
+        "https://indianexpress.com/article/education/who-is-missing-from-iit-campuses-this-year-ai-robotics-semiconductor-and-hft-kanpur-roorkee-madras-jee-main-iit-placement-10989822"
+      ],
+      "date": "2026-12-11T06:01:59.819807+00:00"
     }
   ],
-  "lastUpdated": "2026-12-11T05:31:46.013313+00:00"
+  "lastUpdated": "2026-12-11T06:01:59.819894+00:00"
 }
