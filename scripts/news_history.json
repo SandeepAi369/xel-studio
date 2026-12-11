@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "title": "Anthropic Clears NIST Crypto Standards While Delaying Next AI Model To January",
-      "urls": [
-        "https://www.index.dev/blog/open-source-ai-updates",
-        "https://wpnews.pro/news/ai-news-december-01-2026-anthropic-crypto-paper-clears-nist-standards-next-model"
-      ],
-      "date": "2026-12-01T10:01:44.108218+00:00"
-    },
-    {
       "title": "Delhi Faces Hazardous Post‑Diwali Air Quality Levels Threatening Public Health",
       "urls": [
         "https://theguardian.com/world/2026/nov/30/india-annual-pollution-season-public-health-crisis-delhi",
@@ -5357,7 +5349,18 @@
         "https://globenewswire.com/news-release/2026/12/08/3417474/0/en/challenged-athletes-foundation-and-national-wheelchair-basketball-association-partner-to-advance-wheelchair-basketball-development.html"
       ],
       "date": "2026-12-11T09:32:03.273672+00:00"
+    },
+    {
+      "title": "Google Halts TensorFlow Development, Shifts Focus to Next‑Generation AI Platforms",
+      "urls": [
+        "https://pytorch.org/blog/pytorch-foundation-in-2025-a-year-in-review",
+        "https://tech-insider.org/pytorch-vs-tensorflow-2026",
+        "https://www.spheron.network/blog/pytorch-vs-tensorflow",
+        "https://theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937",
+        "https://en.valley4techs.com/2026/12/pytorch-vs-tensorflow.html"
+      ],
+      "date": "2026-12-11T10:02:00.772743+00:00"
     }
   ],
-  "lastUpdated": "2026-12-11T09:32:03.273739+00:00"
+  "lastUpdated": "2026-12-11T10:02:00.772790+00:00"
 }
