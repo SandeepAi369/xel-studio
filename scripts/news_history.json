@@ -1,33 +1,6 @@
 {
   "entries": [
     {
-      "title": "Western Australia Announces Plan to Double Renewable Energy Generation with New Gas‑Fired Backup",
-      "urls": [
-        "https://www.eia.gov/todayinenergy/detail.php?id=67205",
-        "https://www.eia.gov/outlooks/aeo",
-        "https://www.iea.org/reports/global-energy-review-2026/technology-solar-pv-and-wind",
-        "https://cleantechnica.com/2026/08/26/renewable-energy-solar-wind-storage-us-energy-policy-trump-fail",
-        "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/09/us-renewable-energy-market-trends-solar-wind-storage-q2-2026-report",
-        "https://www.merriam-webster.com/dictionary/very%20good",
-        "https://www.abc.net.au/news/2026-10-27/bid-to-double-wa-renewable-energy-output-amid-price-rise-warning/107313754",
-        "https://ember-energy.org/latest-insights/global-electricity-review-2026"
-      ],
-      "date": "2026-12-01T01:32:03.013119+00:00"
-    },
-    {
-      "title": "Stanford HAI Releases 2026 AI Index Report Highlighting Global Model Concentration",
-      "urls": [
-        "https://www.mojeek.com/search?q=open+source+AI+models+community+development+news+latest+updates+December+2026&fmt=news",
-        "https://en.wikipedia.org/wiki/Open_source",
-        "https://en.wikipedia.org/wiki/List_of_large_language_models",
-        "https://developers.redhat.com/articles/2026/01/07/state-open-source-ai-models-2025",
-        "https://hai.stanford.edu/ai-index/2026-ai-index-report",
-        "https://www.technologyreview.com/2026/10/13/1146366/open-models-have-real-benefits-do-they-outweigh-the-risks",
-        "https://opensource.org/blog/category/news"
-      ],
-      "date": "2026-12-01T02:01:54.386655+00:00"
-    },
-    {
       "title": "Rocket Doctor Wins Best in Class Award at HLTH Digital Health and AI Competition",
       "urls": [
         "https://www.mojeek.com/search?q=healthcare+technology+innovation+AI+medical+news+latest+updates+December+2026&fmt=news",
@@ -5398,7 +5371,15 @@
         "https://en.wikipedia.org/wiki/List_of_disasters_in_Canada"
       ],
       "date": "2026-12-11T01:31:40.085692+00:00"
+    },
+    {
+      "title": "Microsoft Partners With Mistral To Accelerate European AI Competition In Bid To Challenge OpenAI Dominance",
+      "urls": [
+        "https://en.wikipedia.org/wiki/Mistral_AI",
+        "https://www.computerbase.de/news/wirtschaft/europaeischer-openai-konkurrent-microsoft-startet-partnerschaft-mit-ki-startup-mistral.87186"
+      ],
+      "date": "2026-12-11T02:02:04.451396+00:00"
     }
   ],
-  "lastUpdated": "2026-12-11T01:31:40.085762+00:00"
+  "lastUpdated": "2026-12-11T02:02:04.451472+00:00"
 }
