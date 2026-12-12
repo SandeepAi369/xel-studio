@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "DeepMind Highlights Alignment Progress and Open Challenges in 2026 AI Safety Report",
-      "urls": [
-        "https://www.forbes.com/sites/siladityaray/2026/12/01/anthropic-reveals-ai-cryptography-breakthrough-but-says-existing-encryption-remains-safe",
-        "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
-        "https://www.techtimes.com/articles/331899/20261201/anthropic-delays-ai-training-address-newly-discovered-safety-issues-ceo-says.htm",
-        "https://www.cio.com/article/4120901/anthropics-claude-ai-gets-a-new-constitution-embedding-safety-and-ethics.html",
-        "https://claude5.com/news/ai-safety-2026-alignment-progress-and-open-challenges"
-      ],
-      "date": "2026-12-02T06:01:54.648227+00:00"
-    },
-    {
       "title": "Sidoarjo Mud Volcano Projected to Cease by Decade's End, Experts Say",
       "urls": [
         "https://volcanolive.com/vl-news/news.php",
@@ -5346,7 +5335,18 @@
         "https://www.meity.gov.in/documents/press-release"
       ],
       "date": "2026-12-12T06:01:53.794044+00:00"
+    },
+    {
+      "title": "BirdLife International Reports Accelerating Bird Extinctions Across Eurasia and Africa With Signs of Hope",
+      "urls": [
+        "https://birdlife.org/news/2026/12/02/12-days-of-birdlife-our-2026-highlights",
+        "https://goodgoodgood.co/articles/good-news-this-week-december-12-2026",
+        "https://tandfonline.com/doi/full/10.1080/14888386.2026.2663853",
+        "https://www.sciencedaily.com/news/earth_climate/biodiversity",
+        "https://nature.com/articles/s41594-026-01970-w"
+      ],
+      "date": "2026-12-12T06:31:42.829683+00:00"
     }
   ],
-  "lastUpdated": "2026-12-12T06:01:53.794091+00:00"
+  "lastUpdated": "2026-12-12T06:31:42.829739+00:00"
 }
