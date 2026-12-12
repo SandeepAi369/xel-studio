@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "Delhi Unveils Draft 2026 Electric Vehicle Policy With Year‑Wise Incentives",
-      "urls": [
-        "https://www.mojeek.com/search?q=India+electric+vehicle+EV+adoption+policy+news+news+today+December+2026&fmt=news",
-        "https://www.state.gov/countries-areas/india",
-        "https://www.gov.uk/foreign-travel-advice/india",
-        "https://indianexpress.com/article/cities/delhi/draft-electric-vehicle-policy-2026-year-wise-incentives-to-buy-electric-autos-two-wheelers-also-for-women-transgenders-10577351"
-      ],
-      "date": "2026-12-02T18:13:19.208123+00:00"
-    },
-    {
       "title": "Shuka and Sarvam Lead India's Push for Sovereign AI Models",
       "urls": [
         "https://dev.to/go_learnsap_5ab6ad5074d7/indian-alternatives-to-chatgpt-the-best-sovereign-ai-models-built-in-bharat-2026-39hg",
@@ -5329,7 +5319,16 @@
         "https://www.theweek.in/news/sci-tech/2026/12/10/bioenergy-indias-missing-piece-in-the-net-zero-puzzle.html"
       ],
       "date": "2026-12-12T18:01:55.089113+00:00"
+    },
+    {
+      "title": "PyTorch Surpasses TensorFlow in Developer Preference and Powers New Transformer Model",
+      "urls": [
+        "https://pytorch.org/blog/driving-the-future-of-open-source-ai-an-update-from-pytorch-foundation-projects",
+        "https://pasqualepillitteri.it/en/news/41793/google-stops-developing-tensorflow-as-pytorch-stays-the-standard",
+        "https://www.secondtalent.com/resources/pytorch-vs-tensorflow-usage-popularity-and-performance"
+      ],
+      "date": "2026-12-12T18:31:38.783010+00:00"
     }
   ],
-  "lastUpdated": "2026-12-12T18:01:55.089170+00:00"
+  "lastUpdated": "2026-12-12T18:31:38.783083+00:00"
 }
