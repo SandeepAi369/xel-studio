@@ -1,20 +1,6 @@
 {
   "entries": [
     {
-      "title": "Nvidia Board Reinstates Jensen Huang as CEO Amid Political Influence",
-      "urls": [
-        "https://intellizence.com/insights/executive-appointments/latest-ceo-changes-and-appointments",
-        "https://globenewswire.com/news-release/2026/11/30/3412460/0/en/progress-software-announces-ceo-succession.html",
-        "https://apnews.com/article/nvidia-jensen-huang-39d4b34ffaa867b4e669893b5fd5028f",
-        "https://cnbctv18.com/technology/december-2026-tech-launches-from-motorola-to-oneplus-smartphones-and-gadgets-to-watch-out-for-20045701.htm",
-        "https://www.indiatvnews.com/technology/news/ai-impact-summit-2026-live-updates-bill-gates-elon-musk-anthropic-ceo-data-centre-health-ai-education-ai-1030609",
-        "https://yahoo.com/entertainment/articles/december-2026-community-updates-know-230636556.html",
-        "https://ceomedium.com/weekly-ceo-news-quiz-30-november-2026",
-        "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
-      ],
-      "date": "2026-12-02T03:33:28.239773+00:00"
-    },
-    {
       "title": "Anthropic Breaks Advanced Encryption, Raises Questions About Future Data Security",
       "urls": [
         "https://investor.anthropic.com/overview/default.aspx",
@@ -5354,7 +5340,20 @@
         "https://www.melp.com/employee-engagement/leadership"
       ],
       "date": "2026-12-12T03:31:40.840282+00:00"
+    },
+    {
+      "title": "OpenAI Unveils GPT-6.3 Astra Flagship Model With Faster Video Processing",
+      "urls": [
+        "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra",
+        "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+        "https://www.business-standard.com/technology/tech-news/openai-devday-2026-dots-gpt-6-1-sol-codex-developer-tools-126093000396_1.html",
+        "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not",
+        "https://openai.com/index/introducing-gpt-6-3-astra",
+        "https://openai.com/news",
+        "https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements"
+      ],
+      "date": "2026-12-12T04:02:00.214430+00:00"
     }
   ],
-  "lastUpdated": "2026-12-12T03:31:40.840369+00:00"
+  "lastUpdated": "2026-12-12T04:02:00.214516+00:00"
 }
