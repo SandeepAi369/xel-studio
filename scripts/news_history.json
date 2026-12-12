@@ -1,31 +1,6 @@
 {
   "entries": [
     {
-      "title": "MIT Sloan Sports Analytics Conference Highlights Data Power for NBA Teams",
-      "urls": [
-        "https://mobidev.biz/blog/sports-technology-trends-innovations-to-adopt-in-sports-apps",
-        "https://www.sportsbusinessjournal.com/Articles/2025/12/17/ai-data-on-the-minds-of-sports-tech-in-2026",
-        "https://www.mojeek.com/search?q=sports+technology+innovation+performance+analytics+news+recent+highlights+December+2026&fmt=news",
-        "https://news.mit.edu/2026/mit-sloan-sports-analytics-conference-shows-why-data-makes-difference-0310",
-        "https://www.psychologytoday.com/us",
-        "https://www.deloitte.com/us/en/insights/industry/technology/technology-media-telecom-outlooks/sports-industry-outlook.html",
-        "https://www.sportsbusinessjournal.com/Articles/2026/05/19/2026-sports-business-awards-tech-winners-unveiled",
-        "https://theballbusiness.com/6-sports-technology-innovations-transforming-the-industry-in-2026",
-        "https://globenewswire.com/news-release/2026/11/30/3412238/28124/en/sports-technology-global-strategic-business-report-2026-capitalize-on-18-7-cagr-and-a-us-57-5-billion-market-by-2032-benchmark-apple-cisco-ibm-adidas-ag-and-samsung.html"
-      ],
-      "date": "2026-12-02T04:31:43.756782+00:00"
-    },
-    {
-      "title": "TensorFlow and PyTorch Face Off as Developers Choose Learning Path in 2026",
-      "urls": [
-        "https://pytorch.org/blog/pytorch-day-japan-2026-comes-to-tokyo",
-        "https://itsourcecode.com/ai-framework/tensorflow-vs-pytorch-2026-complete-comparison",
-        "https://tekkix.com/articles/ai/2026/02/pytorch-vs-tensorflow-what-to-choose-for-deep",
-        "https://sharpskill.dev/en/blog/data-science/pytorch-vs-tensorflow-2026"
-      ],
-      "date": "2026-12-02T05:01:49.678543+00:00"
-    },
-    {
       "title": "Uttar Pradesh Government Distributes Over 20,000 Assistive Devices to Empower Disabled Citizens",
       "urls": [
         "https://www.phdcci.in/wp-content/uploads/2026/04/BROCHURE-Conference-on-AI-Powered-Assistive-Technology-for-Divyangjan-Empowerment.pdf",
@@ -5356,7 +5331,15 @@
         "https://khelnow.com/indian-sports-calendar-schedule/indian-sports-calendar-december-202611"
       ],
       "date": "2026-12-12T04:31:38.528539+00:00"
+    },
+    {
+      "title": "Google Highlights PyTorch Bugs While PyTorch Foundation Expands Cloud Support",
+      "urls": [
+        "https://pytorch.org",
+        "https://news.sulat.com/2026/12/12/tensorflow-release-post"
+      ],
+      "date": "2026-12-12T05:02:04.037103+00:00"
     }
   ],
-  "lastUpdated": "2026-12-12T04:31:38.528649+00:00"
+  "lastUpdated": "2026-12-12T05:02:04.037163+00:00"
 }
