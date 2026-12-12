@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "title": "Anthropic Breaks Advanced Encryption, Raises Questions About Future Data Security",
-      "urls": [
-        "https://investor.anthropic.com/overview/default.aspx",
-        "https://cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
-        "https://techxplore.com/news/2026-12-anthropic-delays-latest-ai-safety.html",
-        "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
-        "https://www.anthropic.com/research",
-        "https://trust.anthropic.com/updates"
-      ],
-      "date": "2026-12-02T04:02:13.908412+00:00"
-    },
-    {
       "title": "MIT Sloan Sports Analytics Conference Highlights Data Power for NBA Teams",
       "urls": [
         "https://mobidev.biz/blog/sports-technology-trends-innovations-to-adopt-in-sports-apps",
@@ -5353,7 +5341,22 @@
         "https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements"
       ],
       "date": "2026-12-12T04:02:00.214430+00:00"
+    },
+    {
+      "title": "Hyderabad officials plan to upgrade existing stadiums and training facilities, allocating ₹1.2 billion for infrastructure improvements to meet Commonwealth Games",
+      "urls": [
+        "https://olympic.ind.in",
+        "https://sports.yahoo.com/articles/dakar-2026-youth-olympics-games-112959412.html",
+        "https://www.newindianexpress.com/opinion/2026/Dec/10/india-playing-the-long-game-for-2036-olympic-dream",
+        "https://olympic.ind.in/news/glasgow-2026-the-minds-behind-indias-champions",
+        "https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3",
+        "https://www.outlookindia.com/sports/others/india-at-dakar-2026-youth-olympic-games-full-list-athletes-indian-contingent-all-you-need-to-know",
+        "https://indianexpress.com/article/sports/neeraj-chopra-returns-to-training-ahead-of-2027-season-11001375",
+        "https://indianexpress.com/about/india-olympics",
+        "https://khelnow.com/indian-sports-calendar-schedule/indian-sports-calendar-december-202611"
+      ],
+      "date": "2026-12-12T04:31:38.528539+00:00"
     }
   ],
-  "lastUpdated": "2026-12-12T04:02:00.214516+00:00"
+  "lastUpdated": "2026-12-12T04:31:38.528649+00:00"
 }
