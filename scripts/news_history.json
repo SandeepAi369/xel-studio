@@ -1,25 +1,6 @@
 {
   "entries": [
     {
-      "title": "Mojeek Appears As Only Entry In Recent Search Results Highlighting Limited Public Updates",
-      "urls": [
-        "https://mmm-online.com/news/five-things-for-pharma-marketers-december-3-2026",
-        "https://sciencedaily.com/news/top/health",
-        "https://healthitanswers.net/health-it-business-news-december-3-2026",
-        "https://www.mojeek.com/search?q=medical+technology+health+research+discovery+news+this+week+December+2026&fmt=news"
-      ],
-      "date": "2026-12-03T19:02:10.047642+00:00"
-    },
-    {
-      "title": "MyGov Takes National Space Day Winners on Guided Tour of ISRO Launch Centre",
-      "urls": [
-        "https://www.moneycontrol.com/science/isro-gslv-f18-launch-2026-tonight-nvs-03-liftoff-from-sriharikota-india-s-navic-mission-explained-watch-live-article-14064773.html",
-        "https://dw.com/en/india-news-space-agency-to-boost-gps-alternative-with-new-satellite/live-79803564",
-        "https://indianmasterminds.com/news/mygov-national-space-day-quiz-2026-isro-visit-255179"
-      ],
-      "date": "2026-12-03T19:31:40.299217+00:00"
-    },
-    {
       "title": "United Nations Receives $1.8 Billion U.S. Boost to Expand Global Humanitarian Operations",
       "urls": [
         "https://news.un.org/en/story/2026/05/1167513",
@@ -5288,7 +5269,17 @@
         "https://www.mojeek.com/search?q=telemedicine+digital+health+innovation+news+key+updates+December+2026&fmt=news"
       ],
       "date": "2026-12-13T19:01:57.072152+00:00"
+    },
+    {
+      "title": "Gemini 4 Argon Launches Frontier AI Model to Streamline Complex Software Workflows",
+      "urls": [
+        "https://www.heise.de/news/Gemini-4-Neon-macht-Googles-Spitzenmodell-Konkurrenz-11530483.html",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon",
+        "https://www.theinformation.com/articles/googles-new-ai-models-powering-return-rival-anthropic-openai",
+        "https://deepmind.google/models/gemini"
+      ],
+      "date": "2026-12-13T19:31:59.804889+00:00"
     }
   ],
-  "lastUpdated": "2026-12-13T19:01:57.072214+00:00"
+  "lastUpdated": "2026-12-13T19:31:59.804972+00:00"
 }
