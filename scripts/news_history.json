@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "Los Angeles Experiences Over 100 Aftershocks Following Offshore 5.0 Earthquake",
-      "urls": [
-        "https://cnn.com/2026/11/28/us/earthquake-california",
-        "https://reliefweb.int/report/world/global-weather-hazards-summary-december-03-2026-december-09-2026",
-        "https://wisevoter.com/world/2026/12/03/volcanic-ash-plumes-five-volcanoes-december-2026",
-        "https://volcanodiscovery.com/earthquakes/news/435303/World-earthquake-report-for-1-Dec-2026.html",
-        "https://www.mojeek.com/search?q=earthquake+volcano+natural+disaster+news+today+new+developments+December+2026&fmt=news"
-      ],
-      "date": "2026-12-03T18:02:33.014953+00:00"
-    },
-    {
       "title": "Mistral AI Unveils Clipstral Embedder and Large 4 Model, Setting New Standards in Open‑Source Multimodal AI",
       "urls": [
         "https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral",
@@ -5292,7 +5281,18 @@
         "https://www.mojeek.com/search?q=renewable+energy+solar+wind+power+news+fresh+announcements+December+2026&fmt=news"
       ],
       "date": "2026-12-13T18:02:04.061591+00:00"
+    },
+    {
+      "title": "TRACE Act Introduces New Rules to Track Open‑Weight AI Model Downloads",
+      "urls": [
+        "https://www.explainx.ai/news",
+        "https://kombitz.com/2026/12/12/ai-image-video-model-news-roundup-december-12-2026",
+        "https://aitoolly.com/ai-news/2026-12-13",
+        "https://releasebot.io/updates/openai",
+        "https://aitoolsrecap.com/Blog/ai-news-december-13-2026"
+      ],
+      "date": "2026-12-13T18:31:43.799128+00:00"
     }
   ],
-  "lastUpdated": "2026-12-13T18:02:04.061654+00:00"
+  "lastUpdated": "2026-12-13T18:31:43.799211+00:00"
 }
