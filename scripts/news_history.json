@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "HealthCare.gov Revamps Portal to Simplify Premium Payments and Eligibility Guidance",
-      "urls": [
-        "https://www.mojeek.com/search?q=healthcare+technology+innovation+AI+medical+news+this+week+December+2026&fmt=news",
-        "https://www.bls.gov/ooh/healthcare",
-        "https://www.healthcare.gov",
-        "https://www.fussballdaten.de/vereine/fc-arsenal/tabelle"
-      ],
-      "date": "2026-12-03T07:31:54.084566+00:00"
-    },
-    {
       "title": "SpaceX Achieves First Simultaneous Recovery of Starship and Super Heavy on Flight 15",
       "urls": [
         "https://www.nasa.gov/2026-news-releases",
@@ -5284,7 +5274,16 @@
         "https://indianexpress.com/about/aiims"
       ],
       "date": "2026-12-13T07:31:45.267100+00:00"
+    },
+    {
+      "title": "SpaceX Moves Starship Flight 16 Launch Window Earlier This Year",
+      "urls": [
+        "https://newspaceeconomy.ca/2026/12/11/starship-flight-16-december-20-provisional-launch-date",
+        "https://www.nasaspaceflight.com/news/spacex",
+        "https://www.nasa.gov/mission/nasas-spacex-crew-13"
+      ],
+      "date": "2026-12-13T08:01:52.695048+00:00"
     }
   ],
-  "lastUpdated": "2026-12-13T07:31:45.267160+00:00"
+  "lastUpdated": "2026-12-13T08:01:52.695110+00:00"
 }
