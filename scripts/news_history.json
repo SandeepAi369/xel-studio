@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "title": "Industry Analysts say the concurrent release of MolmoWeb",
-      "urls": [
-        "https://aitoolly.com/ai-news/2026-12-03",
-        "https://af.net/realtime/ai-model-releases-december-2026",
-        "https://www.mojeek.com/search?q=open+source+AI+models+community+development+news+recent+highlights+December+2026&fmt=news"
-      ],
-      "date": "2026-12-03T05:02:11.963648+00:00"
-    },
-    {
-      "title": "Humanity & Inclusion Calls for Inclusive Humanitarian Response on International Day of Persons with Disabilities",
-      "urls": [
-        "https://reliefweb.int/report/syrian-arab-republic/statement-humanity-inclusion-hi-syria-international-day-persons-disabilities-3-december-2026",
-        "https://www.mojeek.com/search?q=AI+assistive+technology+disability+inclusion+news+latest+updates+December+2026&fmt=news"
-      ],
-      "date": "2026-12-03T05:31:46.411172+00:00"
-    },
-    {
       "title": "ISRO Targets First Operational SSLV Launch by Year End to Expand Small Satellite Services",
       "urls": [
         "https://indianexpress.com/article/india/isro-first-operational-sslv-launch-december-pslv-modified-third-stage-10977044",
@@ -5291,7 +5274,15 @@
         "https://aitoolly.com/ai-news/2026-12-12"
       ],
       "date": "2026-12-13T05:02:02.845639+00:00"
+    },
+    {
+      "title": "The Neuron Highlights Open‑Weight AI Outlook for 2027 and Human‑AI Collaboration",
+      "urls": [
+        "https://theneuron.ai/digest/everything-that-happened-in-ai-today-december-11-2026",
+        "https://headlinesbriefing.substack.com/p/developer-and-ai-saturday-december-24d"
+      ],
+      "date": "2026-12-13T05:32:14.790246+00:00"
     }
   ],
-  "lastUpdated": "2026-12-13T05:02:02.845700+00:00"
+  "lastUpdated": "2026-12-13T05:32:14.790345+00:00"
 }
