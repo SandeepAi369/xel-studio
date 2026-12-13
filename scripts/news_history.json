@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "title": "Mistral AI Unveils Clipstral Embedder and Large 4 Model, Setting New Standards in Open‑Source Multimodal AI",
-      "urls": [
-        "https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral",
-        "https://mistral.ai/careers",
-        "https://semafor.com/article/12/03/2026/mistrals-latest-ai-model-tackles-physics-instead-of-language",
-        "https://builtin.com/articles/mistral-ai",
-        "https://siliconangle.com/2026/10/06/mistral-launches-open-source-mistral-large-4-details-ai-roadmap",
-        "https://techcrunch.com/2026/07/04/what-is-mistral-ai-everything-to-know-about-the-openai-competitor"
-      ],
-      "date": "2026-12-03T18:32:16.750130+00:00"
-    },
-    {
       "title": "Mojeek Appears As Only Entry In Recent Search Results Highlighting Limited Public Updates",
       "urls": [
         "https://mmm-online.com/news/five-things-for-pharma-marketers-december-3-2026",
@@ -5292,7 +5280,15 @@
         "https://aitoolsrecap.com/Blog/ai-news-december-13-2026"
       ],
       "date": "2026-12-13T18:31:43.799128+00:00"
+    },
+    {
+      "title": "LLMs Flag 97 Percent of Urgent Patient Portal Messages, Boosting Hospital Workflow",
+      "urls": [
+        "https://healthcareittoday.com/2026/12/13/bonus-features-december-13-2026-llms-can-flag-97-of-portal-messages-physicians-consider-urgent-onc-says-76-of-hospitals-engage-in-interoperable-exchange-plus-30-more-stories",
+        "https://www.mojeek.com/search?q=telemedicine+digital+health+innovation+news+key+updates+December+2026&fmt=news"
+      ],
+      "date": "2026-12-13T19:01:57.072152+00:00"
     }
   ],
-  "lastUpdated": "2026-12-13T18:31:43.799211+00:00"
+  "lastUpdated": "2026-12-13T19:01:57.072214+00:00"
 }
