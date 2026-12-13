@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "OpenAI Acquires Jony Ive AI Startup for $6.5 Billion, Expanding Beyond ChatGPT",
-      "urls": [
-        "https://aifunding.me/roundups/december-2026",
-        "https://genztech.blog/funding-tracker",
-        "https://techstartups.com/2026/12/01/startup-funding-news-today-december-1-2026-kepler-quandela-new-lantern-vuon-more",
-        "https://www.crescendo.ai/news/latest-vc-investment-deals-in-ai-startups",
-        "https://techstartups.com/2026/10/14/the-biggest-ai-startup-exits-of-2026-how-nvidia-meta-google-and-openai-are-buying-the-future-of-ai"
-      ],
-      "date": "2026-12-03T00:02:12.882996+00:00"
-    },
-    {
       "title": "Sub‑Two‑Hour Milestone establishes a new performance benchmark, confirming that the two‑hour barrier, long considered unattainable in open competition, can be",
       "urls": [
         "https://sports.yahoo.com/articles/2026-chicago-marathon-live-updates-110000044.html?fr=sycsrp_catchall",
@@ -5303,7 +5292,14 @@
         "https://thehealthinnovationnetwork.co.uk/newsletter/december-newsletter-2026"
       ],
       "date": "2026-12-12T23:33:31.944678+00:00"
+    },
+    {
+      "title": "RBI Delays UPI Market‑Share Cap Enforcement, Extending Deadline for Payment Aggregators",
+      "urls": [
+        "https://www.indiafintech.org/2026/12/02/deep-dive-upi-market-share-cap-delay"
+      ],
+      "date": "2026-12-13T00:02:39.593925+00:00"
     }
   ],
-  "lastUpdated": "2026-12-12T23:33:31.944752+00:00"
+  "lastUpdated": "2026-12-13T00:02:39.593999+00:00"
 }
