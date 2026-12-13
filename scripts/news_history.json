@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "title": "Eon Secures $250 Million Funding, Valuing Data Platform at $7 Billion",
-      "urls": [
-        "https://thecodew.com/2026/12/startup-funding-watch-december-2.html",
-        "https://blog.mean.ceo/ai-startup-funding-news-december-2026",
-        "https://blog.mean.ceo/venture-capital-news-december-2026",
-        "https://aifunding.me",
-        "https://bestproductivityresources.com/articles/ai-and-tech-news-3-december-2026",
-        "https://parsers.substack.com/p/funding-rounds-report-weekly-of-december"
-      ],
-      "date": "2026-12-03T11:31:38.478145+00:00"
-    },
-    {
       "title": "India’s defence community views the push as essential to reduce reliance on imports and to position the country among leading",
       "urls": [
         "https://www.drdo.gov.in/drdo/sites/default/files/publication-document/NL_Dec2026.pdf",
@@ -5272,7 +5260,21 @@
         "https://www.mojeek.com/search?q=healthcare+technology+innovation+AI+medical+news+this+week+December+2026&fmt=news"
       ],
       "date": "2026-12-13T11:02:45.578807+00:00"
+    },
+    {
+      "title": "Infosys, TCS and Wipro Deploy Microsoft 365 Copilot to Over 300,000 Users",
+      "urls": [
+        "https://economictimes.indiatimes.com/markets/stocks/news/infosys-tcs-other-it-stocks-rise-up-to-3-tech-mahindra-pares-losses-whats-behind-the-rally/articleshow/136551970.cms",
+        "https://indianexpress.com/article/explained/explained-global/us-perm-suspension-indian-it-firms-green-card-workers-explained-10913011",
+        "https://news.microsoft.com/source/asia/2026/06/03/infosys-tcs-and-wipro-scale-microsoft-365-copilot-to-over-300000-employees",
+        "https://www.tcs.com/who-we-are/newsroom",
+        "https://cnbctv18.com/market/infosys-tcs-persistent-systems-hcltech-tech-mahindra-share-price-downgrade-by-clsa-2027-top-picks-outllook-returns-20052697.htm",
+        "https://www.infosys.com/investors/news-events.html",
+        "https://m.timesofindia.com/business/india-business/indian-it-stocks-crash-infosys-tcs-wipro-down-up-to-6-why-launch-of-new-ai-tool-by-us-startup-anthropic-is-driving-the-fall/articleshow/127899406.cms",
+        "https://www.wipro.com/newsroom/wipro-in-the-news"
+      ],
+      "date": "2026-12-13T11:31:59.176788+00:00"
     }
   ],
-  "lastUpdated": "2026-12-13T11:02:45.578884+00:00"
+  "lastUpdated": "2026-12-13T11:31:59.176854+00:00"
 }
