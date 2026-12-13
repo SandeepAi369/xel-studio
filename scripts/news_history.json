@@ -1,20 +1,6 @@
 {
   "entries": [
     {
-      "title": "SpaceX Achieves First Simultaneous Recovery of Starship and Super Heavy on Flight 15",
-      "urls": [
-        "https://www.nasa.gov/2026-news-releases",
-        "https://www.spacex.com/launches",
-        "https://www.spacex.com",
-        "https://www.nasa.gov",
-        "https://www.spacex.com/news",
-        "https://www.space.com/news/live/spacex-starship-flight-15-live-updates-nov-14-2026-starship-first-double-landing-attempt",
-        "https://www.nasa.gov/blogs/spacestation/2026/11/18/nasa-spacex-stand-down-from-dragons-undocking-on-wednesday",
-        "https://nasa.gov/blogs/general-blog/2026/12/02/nasa-wallops-to-support-december-sounding-rocket-launch"
-      ],
-      "date": "2026-12-03T08:01:57.288129+00:00"
-    },
-    {
       "title": "India Announces Squad for Afghanistan T20I Series Including Bumrah and Singh",
       "urls": [
         "https://khelnow.com/cricket/major-update-indias-squad-sri-lanka-odi-202611",
@@ -5283,7 +5269,18 @@
         "https://www.nasa.gov/mission/nasas-spacex-crew-13"
       ],
       "date": "2026-12-13T08:01:52.695048+00:00"
+    },
+    {
+      "title": "BBC Sport Publishes Comprehensive December 2026 Football Scores and Fixtures Schedule",
+      "urls": [
+        "https://newsbreak.com/news/5063042732308-sports-business-daily-executive-transactions-december-11-2026",
+        "https://english.mathrubhumi.com/education/news/school-assembly-news-headlines-december-12-2026-national-international-sports-fng2f6p7",
+        "https://www.vnc.qld.edu.au/newsletter/villa-view-issue-19-21-november-2025",
+        "https://www.mojeek.com/search?q=football+soccer+basketball+cricket+incredible+play+news+fresh+announcements+December+2026&fmt=news",
+        "https://www.bbc.co.uk/sport/football/scores-fixtures"
+      ],
+      "date": "2026-12-13T08:31:36.875525+00:00"
     }
   ],
-  "lastUpdated": "2026-12-13T08:01:52.695110+00:00"
+  "lastUpdated": "2026-12-13T08:31:36.875624+00:00"
 }
