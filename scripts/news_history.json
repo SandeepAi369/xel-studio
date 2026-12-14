@@ -1,30 +1,6 @@
 {
   "entries": [
     {
-      "title": "India Government Says No AIIMS in Kerala Until 2031, Delays Tertiary Care Expansion",
-      "urls": [
-        "https://www.aiimsexams.ac.in",
-        "https://www.thehindu.com/news/national/kerala/no-aiims-for-kerala-for-now-centre-tells-kerala-high-court/article71773952.ece",
-        "https://newindianexpress.com/states/kerala/2026/Dec/03/no-aiims-for-keralam-before-2031-centre-in-kerala-hc",
-        "https://timesofindia.indiatimes.com/india/twenty-aiims-join-hands-to-create-pan-india-health-research-consortium/articleshow/127800065.cms",
-        "https://timesofindia.indiatimes.com/city/kochi/no-plan-to-set-up-aiims-in-keralam-till-2031-central-govt-tells-hc/articleshow/136425463.cms"
-      ],
-      "date": "2026-12-04T19:02:45.399217+00:00"
-    },
-    {
-      "title": "Google DeepMind Advances Gemini Self‑Improvement, Cutting Model Development Time By Up To Twenty Percent",
-      "urls": [
-        "https://www.androidheadlines.com/2026/11/google-deepmind-gemini-helping-improve-itself.html",
-        "https://deepmind.google/blog",
-        "https://gemini.google/latest-news",
-        "https://research.google",
-        "https://ai.google",
-        "https://deepmind.com/blog",
-        "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-july-2026"
-      ],
-      "date": "2026-12-04T19:31:38.949317+00:00"
-    },
-    {
       "title": "DRDO Launches Mandate Overhaul to Accelerate AI and Laser Defence Projects",
       "urls": [
         "https://news9live.com/india/drdo-restructuring-gazette-notification-new-roles-responsibilities-explained-3029645",
@@ -5272,7 +5248,14 @@
         "https://opengovasia.com/india-expands-digital-health-and-insurance-coverage-in-2026"
       ],
       "date": "2026-12-14T19:02:06.006094+00:00"
+    },
+    {
+      "title": "India Enables AI Agents to Conduct Small UPI Payments Without User Approval",
+      "urls": [
+        "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/indias-ai-agents-to-make-small-digital-payments-via-upi-without-approval/133674112"
+      ],
+      "date": "2026-12-14T19:31:43.643076+00:00"
     }
   ],
-  "lastUpdated": "2026-12-14T19:02:06.006158+00:00"
+  "lastUpdated": "2026-12-14T19:31:43.643138+00:00"
 }
