@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "title": "Olympic Athlete Achievement Gold Medal News Breaking Developments December 2026 — Latest Developments and Key Updates",
-      "urls": [
-        "https://sports.yahoo.com/articles/dakar-2026-youth-olympics-games-115728710.html",
-        "https://www.usatf.org/news",
-        "https://sports.yahoo.com/articles/olympic-officials-figured-why-medals-142846616.html",
-        "https://aims-worldrunning.org/news.html",
-        "https://ew.com/olympic-athletes-alysa-liu-and-breezy-johnson-report-damaged-gold-medals-11902710",
-        "https://sport.sky.de/olympia"
-      ],
-      "date": "2026-12-04T04:32:29.358745+00:00"
-    },
-    {
       "title": "Radeon Releases Linux Driver Enhancements Boosting GPU Support Ahead of Kernel 6.19",
       "urls": [
         "https://opensource.googleblog.com/2026",
@@ -5279,7 +5267,15 @@
         "https://www.patsfans.com/new-england-patriots/stats/2025/opp/records/patriots/pct"
       ],
       "date": "2026-12-14T04:31:50.927154+00:00"
+    },
+    {
+      "title": "Mistral AI SAS Launches Mistral Large 4, the Most Capable Open‑Source AI Model",
+      "urls": [
+        "https://mistral.ai/news/la-plateforme",
+        "https://siliconangle.com/2026/10/06/mistral-launches-open-source-mistral-large-4-details-ai-roadmap"
+      ],
+      "date": "2026-12-14T05:02:11.335010+00:00"
     }
   ],
-  "lastUpdated": "2026-12-14T04:31:50.927219+00:00"
+  "lastUpdated": "2026-12-14T05:02:11.335147+00:00"
 }
