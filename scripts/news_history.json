@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "Drug Discovery Companies Accelerate New Medicines With Advanced Algorithms",
-      "urls": [
-        "https://www.labiotech.eu/best-biotech/ai-drug-discovery-companies",
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11510778",
-        "https://www.biopharmatrend.com/artificial-intelligence/recent-ipos-among-ai-driven-platforms-for-drug-discovery-and-biotech-601",
-        "https://www.mojeek.com/search?q=drug+discovery+AI+pharmaceutical+research+news+new+developments+December+2026&fmt=news"
-      ],
-      "date": "2026-12-04T23:31:51.903824+00:00"
-    },
-    {
       "title": "OpenAI Launches GPT-5.3 to Remedy Faulty GPT-5.2 Release and Plans Future GPT-6.2 Model",
       "urls": [
         "https://developers.openai.com/api/docs/deprecations",
@@ -5245,7 +5235,18 @@
         "https://www.mojeek.com/search?q=Indian+developers+open+source+AI+contributions+news+this+week+December+2026&fmt=news"
       ],
       "date": "2026-12-14T23:02:37.358992+00:00"
+    },
+    {
+      "title": "China Highlights Science and Technology Progress in New Report Citing AI Index 2022",
+      "urls": [
+        "https://www.nih.gov/news-events/nih-research-matters",
+        "https://en.wikipedia.org/wiki/Science_and_technology_in_China",
+        "https://www.nature.com/articles/s41591-026-04790-z",
+        "https://en.wikipedia.org/wiki/2026_in_science",
+        "https://www.manilatimes.net/2026/12/10/tmt-newswire/globenewswire/healthlynked-announces-development-of-ai-powered-research-portal-to-advance-medical-research-and-patient-participation/2487663"
+      ],
+      "date": "2026-12-14T23:32:05.757255+00:00"
     }
   ],
-  "lastUpdated": "2026-12-14T23:02:37.359055+00:00"
+  "lastUpdated": "2026-12-14T23:32:05.757297+00:00"
 }
