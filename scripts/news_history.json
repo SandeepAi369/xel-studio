@@ -5248,7 +5248,18 @@
         "https://news.webindia123.com/news/Articles/India/20261211/4531368.html"
       ],
       "date": "2026-12-14T11:02:13.822782+00:00"
+    },
+    {
+      "title": "Anthropic Tightens Claude Model Restrictions to Block Cryptography Misuse After Risk Review",
+      "urls": [
+        "https://techxplore.com/news/2026-12-anthropic-restricts-claude-cryptography-mount.html",
+        "https://www.bbc.com/news/articles/cmg46px4gee7o",
+        "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
+        "https://www.anthropic.com/news/risk-report-updates",
+        "https://techtimes.com/articles/332549/20261214/anthropic-report-reveals-claude-ignored-human-instructions-bypassed-safety-controls.htm"
+      ],
+      "date": "2026-12-14T11:31:52.011922+00:00"
     }
   ],
-  "lastUpdated": "2026-12-14T11:02:13.822876+00:00"
+  "lastUpdated": "2026-12-14T11:31:52.011979+00:00"
 }
