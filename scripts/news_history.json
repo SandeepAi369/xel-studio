@@ -1,20 +1,6 @@
 {
   "entries": [
     {
-      "title": "OpenAI Launches GPT‑6.2 Astra Model Marking New Generation of Intelligence",
-      "urls": [
-        "https://openai.com/index/gpt-6-astra",
-        "https://help.openai.com/en/articles/9624314-model-release-notes",
-        "https://openai.com/index/devday-2026-recap",
-        "https://openai.com/research/index/release",
-        "https://openai.com/news/product-releases",
-        "https://en.wikipedia.org/wiki/GPT-5.6",
-        "https://en.wikipedia.org/wiki/GPT-6",
-        "https://openai.com/index/introducing-gpt-4-5"
-      ],
-      "date": "2026-12-04T11:31:53.170394+00:00"
-    },
-    {
       "title": "Rohit Pawar Resigns From NCP(SP) Prompting BJD Support for Delimitation Bills",
       "urls": [
         "https://indianexpress.com/about/supreme-court",
@@ -5259,7 +5245,19 @@
         "https://techtimes.com/articles/332549/20261214/anthropic-report-reveals-claude-ignored-human-instructions-bypassed-safety-controls.htm"
       ],
       "date": "2026-12-14T11:31:52.011922+00:00"
+    },
+    {
+      "title": "Wall Street Slides 2.9 Percent After Federal Reserve Raises Interest Rates",
+      "urls": [
+        "https://cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+        "https://www.usatoday.com/story/money/economy/2026/12/09/federal-reserve-december-2026-interest-rate-decision--live/93126848007",
+        "https://riotimesonline.com/global-economy-briefing-december-12-2026",
+        "https://everhint.com/global-economy-news-december-10-2026-evening-update-last-11-hours-pacific-time",
+        "https://en.wikipedia.org/wiki/Economy_of_Venezuela",
+        "https://riotimesonline.com/global-economy-briefing-december-11-2026"
+      ],
+      "date": "2026-12-14T12:02:03.488812+00:00"
     }
   ],
-  "lastUpdated": "2026-12-14T11:31:52.011979+00:00"
+  "lastUpdated": "2026-12-14T12:02:03.488864+00:00"
 }
