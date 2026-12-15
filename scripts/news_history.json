@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Startup CEO Highlights LLMs Drafting Pitch Decks, Code, and Investor Emails",
-      "urls": [
-        "https://blog.mean.ceo/large-language-model-news-december-2026"
-      ],
-      "date": "2026-12-05T18:31:40.714782+00:00"
-    },
-    {
       "title": "Substack Issue 1 Highlights Neuralink, CMS, and Emerging Wearable Tech Trends",
       "urls": [
         "https://www.marketscreener.com/news/butterfly-network-to-present-at-9th-annual-evercore-healthcare-conference-on-december-1-2026-ce785edcdf89f325",
@@ -5247,7 +5240,15 @@
         "https://theconversation.com/global-carbon-emissions-may-have-peaked-in-2026-but-only-time-will-tell-296152"
       ],
       "date": "2026-12-15T18:02:06.902187+00:00"
+    },
+    {
+      "title": "Google Halts New TensorFlow Features as PyTorch Becomes Dominant AI Framework",
+      "urls": [
+        "https://finance.biggo.com/news/b33269b3-b8da-468c-b070-1f256d44f9f2",
+        "https://www.tensorflow.org"
+      ],
+      "date": "2026-12-15T18:32:27.928778+00:00"
     }
   ],
-  "lastUpdated": "2026-12-15T18:02:06.902275+00:00"
+  "lastUpdated": "2026-12-15T18:32:27.928852+00:00"
 }
