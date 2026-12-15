@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "Neurodiversity – A referenced Psychology Today piece by Robison examines the ongoing controversy",
-      "urls": [
-        "https://iacc.hhs.gov/news/latest",
-        "https://www.cogitatiopress.com/socialinclusion/issue/download/480/474",
-        "https://en.wikipedia.org/wiki/Neurodiversity",
-        "https://news.mit.edu/topic/autism"
-      ],
-      "date": "2026-12-05T05:31:41.202558+00:00"
-    },
-    {
       "title": "ISRO Announces Ambitious Plan to Launch Fifty Satellites Annually With New Launchpads",
       "urls": [
         "https://economictimes.indiatimes.com/news/new-updates/nitin-gadkari-piyush-goyal-say-new-leap-for-indias-space-journey-isro-restores-navic-services-with-nvs-03-plans-50-satellite-launches-annually/articleshow/136450425.cms",
@@ -5237,7 +5227,15 @@
         "https://llm-stats.com/ai-trends"
       ],
       "date": "2026-12-15T05:02:05.734370+00:00"
+    },
+    {
+      "title": "Trump Signs Bill Restricting Disability Funding Amid National Congressional Controversy",
+      "urls": [
+        "https://www.disabilityscoop.com/latest-news",
+        "https://a11ynews.substack.com/p/december-2026-accessibility-and-inclusion"
+      ],
+      "date": "2026-12-15T05:32:12.493687+00:00"
     }
   ],
-  "lastUpdated": "2026-12-15T05:02:05.734435+00:00"
+  "lastUpdated": "2026-12-15T05:32:12.493770+00:00"
 }
