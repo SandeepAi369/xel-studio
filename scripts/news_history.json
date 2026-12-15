@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "title": "India Adds Record 34.6 GW Renewable Capacity While Weighing Chinese Solar Cell Deadline",
-      "urls": [
-        "https://energy.economictimes.indiatimes.com/news/renewable/india-achieves-historic-346-gw-non-fossil-fuel-capacity-growth-in-fy26/127765152",
-        "https://economictimes.indiatimes.com/topic/india-renewable-industry/news",
-        "https://www.usnews.com/news/news/articles/2026-11-13/india-seeks-to-triple-clean-energy-capacity-to-900-gigawatts-by-2035-but-major-hurdles-remain",
-        "https://www.pv-magazine.com/2026/10/24/renewable-energy-india-expo-2026-three-key-takeaways",
-        "https://www.thehindu.com/business/Industry/indias-energy-investment-to-hit-170-billion-in-2026-on-solar-grid-and-refining-push-international-energy-agency/article71032005.ece",
-        "https://indianinstituteofsolarenergy.com/current-scenario-of-solar-energy-in-india"
-      ],
-      "date": "2026-12-05T22:31:39.497953+00:00"
-    },
-    {
       "title": "LLM Gateway Reports Record Release of 261 Large Language Models From 38 Providers in 2026",
       "urls": [
         "https://llmgateway.io/timeline/2026"
@@ -5253,7 +5241,17 @@
         "https://indianexpress.com/about/iit-madras"
       ],
       "date": "2026-12-15T22:02:03.921874+00:00"
+    },
+    {
+      "title": "United States Clean Power Capacity Surpasses 400 Gigawatts, Marking New Renewable Milestone",
+      "urls": [
+        "https://renewableenergy.einnews.com",
+        "https://solarquarter.com/2026/12/15/green-energy-stocks-witness-mixed-trading-as-select-gains-offset-heavy-selling-pressure-15-december-2026",
+        "https://climateandeconomy.com/2026/12/15/15th-december-2026-todays-round-up-of-climate-news",
+        "https://cleanpower.org/news"
+      ],
+      "date": "2026-12-15T22:31:43.876170+00:00"
     }
   ],
-  "lastUpdated": "2026-12-15T22:02:03.921955+00:00"
+  "lastUpdated": "2026-12-15T22:31:43.876261+00:00"
 }
