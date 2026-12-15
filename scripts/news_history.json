@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "title": "Garage Launches Self‑Hosted Object Storage Platform to Fill Open‑Source Void",
-      "urls": [
-        "https://opensource.googleblog.com/2026/12/this-week-in-open-source-for-december-4.html",
-        "https://ubuntufree.com/linux-news-1-december-2026",
-        "https://www.mojeek.com/search?q=Linux+open+source+software+community+news+breaking+developments+December+2026&fmt=news",
-        "https://mactech.com/2026/12/04/software-announcements-for-november-30-december-4",
-        "https://alextech.ai/en/news/github-digest-03-december-2026",
-        "https://www.zdnet.com/article/linux-and-open-source-2026-predictions",
-        "https://selfh.st/weekly/2026-12-04",
-        "https://helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast",
-        "https://justsecurity.org/166729/early-edition-december-3-2026"
-      ],
-      "date": "2026-12-05T05:02:03.471398+00:00"
-    },
-    {
       "title": "Neurodiversity – A referenced Psychology Today piece by Robison examines the ongoing controversy",
       "urls": [
         "https://iacc.hhs.gov/news/latest",
@@ -5243,7 +5228,16 @@
         "https://posts.terabox.com/hub/how-ai-and-data-analytics-are-reshaping-sports-tech-news-and-performance-in-2026"
       ],
       "date": "2026-12-15T04:31:53.491648+00:00"
+    },
+    {
+      "title": "United States Maintains Lead Over China in AI Development, December 2026 Report Shows",
+      "urls": [
+        "https://aiweekly.co/ai-news-today/open-source-ai-news",
+        "https://aitoolsrecap.com/Month/December",
+        "https://llm-stats.com/ai-trends"
+      ],
+      "date": "2026-12-15T05:02:05.734370+00:00"
     }
   ],
-  "lastUpdated": "2026-12-15T04:31:53.491742+00:00"
+  "lastUpdated": "2026-12-15T05:02:05.734435+00:00"
 }
