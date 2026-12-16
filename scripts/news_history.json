@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Intel Highlights On‑Device AI Shift With BharatGPT at 2026 PC Innovation Day",
-      "urls": [
-        "https://economictimes.indiatimes.com/topic/bharatgpt"
-      ],
-      "date": "2026-12-06T14:31:39.400441+00:00"
-    },
-    {
       "title": "CDC Releases New COVID-19 Community Guidance to Strengthen Local Public Health Measures",
       "urls": [
         "https://insightsonindia.com/2026/12/01/upsc-current-affairs-1-december-2026",
@@ -5248,7 +5241,15 @@
         "https://www.mojeek.com/search?q=renewable+energy+solar+wind+power+news+top+stories+December+2026&fmt=news"
       ],
       "date": "2026-12-16T14:02:22.088577+00:00"
+    },
+    {
+      "title": "CoRover.ai unveils BharatGPT as a GenAI‑as‑a‑Service platform that caters to specific organizational needs, offering customizable language models and claiming the",
+      "urls": [
+        "https://inc42.com/buzz/corover-launches-offline-ai-device-bharatgpt-deskai-appliance",
+        "https://timesofindia.indiatimes.com/india/coroverai-unveils-bharatgpt-indias-first-indigenous-generative-ai-llm/articleshow/106888408.cms"
+      ],
+      "date": "2026-12-16T14:32:19.824430+00:00"
     }
   ],
-  "lastUpdated": "2026-12-16T14:02:22.088655+00:00"
+  "lastUpdated": "2026-12-16T14:32:19.824505+00:00"
 }
