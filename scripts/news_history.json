@@ -1,25 +1,6 @@
 {
   "entries": [
     {
-      "title": "CSUN 2026 Showcases Five Assistive Devices Aiming to Remove External Workarounds",
-      "urls": [
-        "https://www.merriam-webster.com/dictionary/accessible",
-        "https://www.innocaption.com/recentnews/top-5-assistive-technologies-at-csun",
-        "https://www.accessable.co.uk",
-        "https://www.disabled-world.com/news"
-      ],
-      "date": "2026-12-06T01:02:18.691943+00:00"
-    },
-    {
-      "title": "Western Joshua Tree Conservation Act Advances Under Endangered Species Act Framework",
-      "urls": [
-        "https://en.wikipedia.org/wiki/Endangered_Species_Act_of_1973",
-        "https://vajiramandravi.com/upsc-exam/foundation-of-indian-national-congress",
-        "https://www.levelupias.com/articles/mains-articles/formation-of-the-indian-national-congress"
-      ],
-      "date": "2026-12-06T01:31:36.498084+00:00"
-    },
-    {
       "title": "Nvidia Leads New AI Safety Alliance After Hugging Face Hack Exposes Critical Vulnerabilities",
       "urls": [
         "https://huggingface.co/models",
@@ -5273,7 +5254,19 @@
         "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V"
       ],
       "date": "2026-12-16T01:02:03.665004+00:00"
+    },
+    {
+      "title": "India Monsoon Forecast Predicts 92 Percent Rainfall, Raises Flood Concerns",
+      "urls": [
+        "https://indianexpress.com/article/india/el-nino-peak-december-wmo-heat-drought-flood-warning-10912504",
+        "https://www.indiawaterportal.org/climate-change/climate/indias-monsoon-forecast-2026-highlights-need-for-smarter-agriculture-and-water-planning",
+        "https://en.wikipedia.org/wiki/Weather_of_2023",
+        "https://internal.imd.gov.in/press_release/20261130_pr_5536.pdf",
+        "https://indianexpress.com/article/explained/explained-climate/india-extreme-rainfall-risk-monsoon-2026-forecast-10656567",
+        "https://en.wikipedia.org/wiki/Weather_of_2026"
+      ],
+      "date": "2026-12-16T01:31:43.335171+00:00"
     }
   ],
-  "lastUpdated": "2026-12-16T01:02:03.665084+00:00"
+  "lastUpdated": "2026-12-16T01:31:43.335212+00:00"
 }
