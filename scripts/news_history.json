@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "AIIMS Rises to Sixth Place in Global Hospital Rankings, Boosting India's Medical Tourism",
-      "urls": [
-        "https://timesofindia.indiatimes.com/city/delhi/aiims-6th-in-world-hospital-rankings/articleshow/128127469.cms",
-        "https://timesofindia.indiatimes.com/city/delhi/delhi-to-antarctica-aiims-doctors-redefine-remote-using-telerobotic-system/articleshow/127898414.cms",
-        "https://www.allindianewsnetwork.com/state/delhi/icmr-aiims-bk-virus-detection-test-kidney-transplant-patent-news-9988",
-        "https://economictimes.indiatimes.com/news/new-updates/aiims-led-trial-proves-indigenous-stroke-device-matches-global-standards/articleshow/125960235.cms"
-      ],
-      "date": "2026-12-06T02:31:40.053557+00:00"
-    },
-    {
       "title": "Ukraine Resumes Peace Talks in Abu Dhabi with United States and Russia After Nine Months",
       "urls": [
         "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-3-2026",
@@ -5263,7 +5253,18 @@
         "https://aitoolsrecap.com/ai-news-today"
       ],
       "date": "2026-12-16T02:02:27.846609+00:00"
+    },
+    {
+      "title": "DxO AI Beats Generalist Doctors With 83.2 Percent Accuracy in Complex Case Diagnosis",
+      "urls": [
+        "https://www.mojeek.com/search?q=AI+healthcare+diagnosis+treatment+breakthrough+news+top+stories+December+2026&fmt=news",
+        "https://www.snhu.edu/about-us/newsroom/stem/what-is-ai",
+        "https://aiuniversejournal.org/issues/2026-12-15",
+        "https://m.thewire.in/article/science/the-years-top-science-stories-2026-in-biomedicine",
+        "https://medicalxpress.com/news/2026-10-ai-generalist-doctors-medical.html"
+      ],
+      "date": "2026-12-16T02:31:41.520194+00:00"
     }
   ],
-  "lastUpdated": "2026-12-16T02:02:27.846695+00:00"
+  "lastUpdated": "2026-12-16T02:31:41.520275+00:00"
 }
