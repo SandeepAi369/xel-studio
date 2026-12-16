@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "RBI Raises Repo Rate 50 Basis Points, Signaling Tighter Monetary Policy",
-      "urls": [
-        "https://www.moneycontrol.com/technology/corover-s-bharatgpt-models-listed-on-indiaai-s-aikosh-platform-article-14064742.html",
-        "https://analyticsindiamag.com/it-services/bharatgpt-aims-to-become-meta-of-indic-llms",
-        "https://timesofindia.indiatimes.com/business/india-business/rbi-mpc-meeting-december-2026-live-updates-rbi-governor-sanjay-malhotra-mpc-repo-rate-cut-monetary-policy-committee-fd-rate-loan-emi-impact/liveblog/136438129.cms"
-      ],
-      "date": "2026-12-06T23:02:00.989714+00:00"
-    },
-    {
       "title": "Biotech Secures Ten Novel Drug Approvals in 16 Days, Expanding Options for Rare Disorders",
       "urls": [
         "https://reuters.com/legal/litigation/big-pharma-with-eye-anthropic-says-ai-is-shrinking-drug-discovery-timelines-2026-11-20",
@@ -5253,7 +5244,19 @@
         "https://evstory.in/india-ev-policy-state-wise-updates-2026"
       ],
       "date": "2026-12-16T22:31:53.759725+00:00"
+    },
+    {
+      "title": "Mistral Launches Small 4 Model to Advance Sovereign AI Capabilities",
+      "urls": [
+        "https://www.semafor.com/article/12/03/2026/mistrals-latest-ai-model-tackles-physics-instead-of-language",
+        "https://mistral.ai/news",
+        "https://www.cnbc.com/2026/10/06/mistral-ai-model-le-chonk.html",
+        "https://mistral.ai/news/mistral-ocr",
+        "https://techcrunch.com/2026/07/04/what-is-mistral-ai-everything-to-know-about-the-openai-competitor",
+        "https://mistral.ai"
+      ],
+      "date": "2026-12-16T23:02:20.861929+00:00"
     }
   ],
-  "lastUpdated": "2026-12-16T22:31:53.759783+00:00"
+  "lastUpdated": "2026-12-16T23:02:20.862004+00:00"
 }
