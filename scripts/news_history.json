@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "title": "Nvidia Leads New AI Safety Alliance After Hugging Face Hack Exposes Critical Vulnerabilities",
-      "urls": [
-        "https://huggingface.co/models",
-        "https://www.cnbc.com/2026/07/30/open-ai-hugging-face-hack-latest.html",
-        "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face",
-        "https://timesofindia.indiatimes.com/technology/tech-news/hugging-face-ceo-clement-delangue-has-2-demands-from-openai-after-chinese-ai-model-that-sam-altman-wants-banned-saved-worlds-biggest-ai-models-repository-from-disaster/articleshow/132650882.cms",
-        "https://www.rediff.com/business/report/nvidia-acquires-hugging-face-for-usd-129-billion/20260903.htm",
-        "https://www.livemint.com/companies/news/nvidia-microsoft-spacex-palantir-launch-ai-safety-pact-after-rogue-openai-cyberattack-on-hugging-face-china-ai-curbs-11785164054896.html"
-      ],
-      "date": "2026-12-06T02:02:00.217906+00:00"
-    },
-    {
       "title": "AIIMS Rises to Sixth Place in Global Hospital Rankings, Boosting India's Medical Tourism",
       "urls": [
         "https://timesofindia.indiatimes.com/city/delhi/aiims-6th-in-world-hospital-rankings/articleshow/128127469.cms",
@@ -5266,7 +5254,16 @@
         "https://en.wikipedia.org/wiki/Weather_of_2026"
       ],
       "date": "2026-12-16T01:31:43.335171+00:00"
+    },
+    {
+      "title": "Amazon Revives LLM Competition With Open‑Weight Model Ergo Challenging Proprietary AI",
+      "urls": [
+        "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855",
+        "https://thehindu.com/news/the-hindu-morning-digest-december-16-2026/article71820030.ece",
+        "https://aitoolsrecap.com/ai-news-today"
+      ],
+      "date": "2026-12-16T02:02:27.846609+00:00"
     }
   ],
-  "lastUpdated": "2026-12-16T01:31:43.335212+00:00"
+  "lastUpdated": "2026-12-16T02:02:27.846695+00:00"
 }
