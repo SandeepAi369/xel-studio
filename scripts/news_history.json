@@ -1,28 +1,6 @@
 {
   "entries": [
     {
-      "title": "Delhi Records Very Poor Air Quality as AQI Hits 330 Amid Deepavali Smog",
-      "urls": [
-        "https://www.livemint.com/news/india/delhi-aqi-environment-ministry-unveils-new-rules-for-ncr-industries-amid-severe-pollution-levels-11764742172743.html",
-        "https://www.thehindu.com/news/national/in-pictures-india-air-pollution-deepavali-2026-smog-delhi-mumbai-chennai-hyderabad/article71681680.ece",
-        "https://frontline.thehindu.com/the-nation/public-health/delhi-air-pollution-crisis-structural-failure/article70415335.ece",
-        "https://independent.co.uk/asia/india/delhi-air-pollution-november-clean-air-b3097048.html",
-        "https://zeenews.india.com/india/live-updates/delhi-ncr-aqi-today-live-updates-pollution-protests-toxic-air-smog-layer-latest-news-2982318.html",
-        "https://thehindu.com/news/cities/Delhi/delhi-records-very-poor-air-quality-with-330-aqi/article71783104.ece"
-      ],
-      "date": "2026-12-06T10:32:08.127246+00:00"
-    },
-    {
-      "title": "Scientists Identify Fifteen Gut Bacteria Potentially Driving Heart Disease Risk",
-      "urls": [
-        "https://www.sciencedaily.com/news/health_medicine",
-        "https://www.sciencedaily.com/news/health_medicine/medical_devices",
-        "https://healthcareittoday.com/2026/12/05/weekly-roundup-december-5-2026",
-        "https://www.mojeek.com/search?q=medical+technology+health+research+discovery+news+latest+updates+December+2026&fmt=news"
-      ],
-      "date": "2026-12-06T11:02:02.189558+00:00"
-    },
-    {
       "title": "Astra marks a notable advance in large language model safety and alignment, reflecting OpenAI's ongoing public commitment to responsible AI",
       "urls": [
         "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
@@ -5260,7 +5238,16 @@
         "https://sportstar.thehindu.com/other-sports/indian-sports-updates-wrap-december-5-saturday-results-today-headlines-india-games/article71781130.ece"
       ],
       "date": "2026-12-16T10:32:00.205912+00:00"
+    },
+    {
+      "title": "Mayo Clinic Explores Early Disease Detection Methods That Could Identify Illness Decades Ahead",
+      "urls": [
+        "https://www.nih.gov/news-events",
+        "https://newsnetwork.mayoclinic.org/research",
+        "https://mmm-online.com/news/five-things-for-pharma-marketers-december-14-2026"
+      ],
+      "date": "2026-12-16T11:02:11.787486+00:00"
     }
   ],
-  "lastUpdated": "2026-12-16T10:32:00.205967+00:00"
+  "lastUpdated": "2026-12-16T11:02:11.787555+00:00"
 }
