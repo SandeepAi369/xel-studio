@@ -1,19 +1,6 @@
 {
   "entries": [
     {
-      "title": "APOD is NASA’s daily astronomy picture series that shares images and explanations of recent space science findings. This entry highlights",
-      "urls": [
-        "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind",
-        "https://www.windpowermonthly.com/news",
-        "https://www.renewableenergymagazine.com",
-        "https://energyintel.com/000001a2-328d-dd09-a7f7-3afda1230000",
-        "https://gastopowerjournal.com/weekly-news/2026-december-4",
-        "https://www.mojeek.com/search?q=renewable+energy+solar+wind+power+news+this+week+December+2026&fmt=news",
-        "https://en.wikipedia.org/wiki/Enel_Green_Power"
-      ],
-      "date": "2026-12-06T18:02:04.547386+00:00"
-    },
-    {
       "title": "PyTorch Foundation Expands Cloud Native AI Stack at KubeCon Showcasing New Open‑Source Tools",
       "urls": [
         "https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects",
@@ -5265,7 +5252,17 @@
         "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.1832743/full"
       ],
       "date": "2026-12-16T17:31:47.126900+00:00"
+    },
+    {
+      "title": "PM E-DRIVE Accelerates India's Electric Mobility Push With 26 New Initiatives",
+      "urls": [
+        "https://www.mojeek.com/search?q=India+electric+vehicle+EV+adoption+policy+news+fresh+announcements+December+2026&fmt=news",
+        "https://en.wikipedia.org/wiki/Hyundai_Motor_Company",
+        "https://ddindia.co.in/2026/10/pm-e-drive-accelerates-indias-electric-mobility-push-with-26-59-lakh-ev-sales-%E2%82%B911900-crore-outlay",
+        "https://collegesimplified.in/blogs/india-s-electric-vehicle-industry-2026-innovation-manufacturing-and-the-future-of-mobility"
+      ],
+      "date": "2026-12-16T18:02:27.519603+00:00"
     }
   ],
-  "lastUpdated": "2026-12-16T17:31:47.126962+00:00"
+  "lastUpdated": "2026-12-16T18:02:27.519677+00:00"
 }
