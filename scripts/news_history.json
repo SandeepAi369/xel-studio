@@ -1,19 +1,6 @@
 {
   "entries": [
     {
-      "title": "India Accelerates Open‑Source AI Development With Record GitHub Contributions Driving Global Innovation",
-      "urls": [
-        "https://carnegieendowment.org/india/research/2026/05/outlooks-on-open-source-innovation-at-the-india-ai-impact-summit-2026",
-        "https://www.ciol.com/news/github-27-million-developers-india-open-source-ai-growth-11720405",
-        "https://en.wikipedia.org/wiki/GitHub",
-        "https://restofworld.org/2026/india-bhashini-open-source-offline-ai-hackathon",
-        "https://enterpriseai.economictimes.indiatimes.com/news/industry/india-champions-open-source-ai-amid-global-tech-restrictions/132111261",
-        "https://economictimes.indiatimes.com/tech/technology/india-eyes-open-source-homegrown-ai-amid-access-curbs-on-frontier-models/articleshow/132094233.cms",
-        "https://en.wikipedia.org/wiki/Artificial_intelligence"
-      ],
-      "date": "2026-12-06T10:02:09.157795+00:00"
-    },
-    {
       "title": "Delhi Records Very Poor Air Quality as AQI Hits 330 Amid Deepavali Smog",
       "urls": [
         "https://www.livemint.com/news/india/delhi-aqi-environment-ministry-unveils-new-rules-for-ncr-industries-amid-severe-pollution-levels-11764742172743.html",
@@ -5252,7 +5239,19 @@
         "https://www.sciencedirect.com/science/article/pii/S2590291126003451"
       ],
       "date": "2026-12-16T09:32:01.028697+00:00"
+    },
+    {
+      "title": "BharatGPT Receives Local Funding to Accelerate India’s Homegrown AI Model Deployment",
+      "urls": [
+        "https://opensource.googleblog.com/2026/12/this-week-in-open-source-for-december-4.html",
+        "https://indianexpress.com/article/india/india-news-live-updates-16-december-2026-delhi-mumbai-lucknow-rain-up-weather-breaking-news-punjab-elections-11007710",
+        "https://indianexpress.com/article/india/india-news-live-updates-15-december-2026-breaking-news-delhi-mumbai-weather-congress-india-us-trade-deal-g20-modi-11006053",
+        "https://economictimes.indiatimes.com/topic/bharatgpt/news",
+        "https://timesofindia.indiatimes.com/city/bengaluru/bluru-firm-funding-bharatgpt-indias-ai-platform-for-11-indian-languages/articleshow/106363531.cms",
+        "https://bharatgpt.ai"
+      ],
+      "date": "2026-12-16T10:02:13.336024+00:00"
     }
   ],
-  "lastUpdated": "2026-12-16T09:32:01.028774+00:00"
+  "lastUpdated": "2026-12-16T10:02:13.336087+00:00"
 }
