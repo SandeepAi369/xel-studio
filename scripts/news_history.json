@@ -1,23 +1,6 @@
 {
   "entries": [
     {
-      "title": "BenchLM Announces Surge of New AI Models With Industry‑Wide Catalog Expansion",
-      "urls": [
-        "https://benchlm.ai/model-updates/releases/december-2026",
-        "https://www.llmreference.com/changelog/2026-12",
-        "https://elma.sh/blog/december-2026-ai-releases"
-      ],
-      "date": "2026-12-07T14:33:50.454958+00:00"
-    },
-    {
-      "title": "AIIMS Bilaspur Launches Cognitive Research and Neuromonitoring Initiative",
-      "urls": [
-        "https://rediff.com/news/report/aiims-bilaspur-to-open-3-new-labs-for-enhanced-patient-safety/20261205.htm",
-        "https://www.rediff.com/news/report/aiims-delhi-performs-indias-first-robotic-dbs-for-parkinsons/20261128.htm"
-      ],
-      "date": "2026-12-07T15:02:03.385548+00:00"
-    },
-    {
       "title": "RBI Reviews PhonePe Transfer‑Lending Unit Amid Rapid Growth of India’s Digital Payments",
       "urls": [
         "https://www.moneycontrol.com/news/business/banks/upi-accounts-for-87-of-payment-volumes-as-digital-transactions-dominate-rbi-14092038.html",
@@ -5283,7 +5266,16 @@
         "https://timesofindia.indiatimes.com/technology/tech-news/hugging-face-ceo-clement-delangue-has-2-demands-from-openai-after-chinese-ai-model-that-sam-altman-wants-banned-saved-worlds-biggest-ai-models-repository-from-disaster/articleshow/132650882.cms"
       ],
       "date": "2026-12-17T14:33:00.038481+00:00"
+    },
+    {
+      "title": "ScienceDaily Reveals New Bone Regeneration Strategy to Slow Age‑Related Bone Loss",
+      "urls": [
+        "https://www.sciencedaily.com/news/health_medicine",
+        "https://www.mojeek.com/search?q=healthcare+technology+innovation+AI+medical+news+news+today+December+2026&fmt=news",
+        "https://aiuniversejournal.org/issues/2026-12-16"
+      ],
+      "date": "2026-12-17T15:02:07.010561+00:00"
     }
   ],
-  "lastUpdated": "2026-12-17T14:33:00.038536+00:00"
+  "lastUpdated": "2026-12-17T15:02:07.010641+00:00"
 }
