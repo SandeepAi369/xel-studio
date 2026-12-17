@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "Deaf Tech Report Highlights Eleven Companies Transforming Accessibility With AI Captions And Haptic Wearables",
-      "urls": [
-        "https://apnews.com/newsletter/morning-wire/december-4-2026",
-        "https://www.who.int/news-room/fact-sheets/detail/deafness-and-hearing-loss",
-        "https://gearpatrol.com/audio/best-tech-audio-hi-fi-releases-2026-december-week-1",
-        "https://enableall.com/blog/the-deaf-tech-stack-11-companies-changing-what-accessibility-looks-like-in-2026",
-        "https://www.theguardian.com/society/2026/feb/01/deaf-run-cafe-london-where-hearing-people-order-via-sign"
-      ],
-      "date": "2026-12-07T05:31:41.838802+00:00"
-    },
-    {
       "title": "Generative AI Official Update Shares Latest Official Announcements on Generative AI",
       "urls": [
         "https://aiedgeinsights.com/ai-news-today-december-6-2026-openai-anthropic-google-and-youtube-lead-5-major-ai-updates",
@@ -5270,7 +5259,18 @@
         "https://www.cnet.com/tech/services-and-software/mistral-new-le-chonk-ai-model-open-source-available"
       ],
       "date": "2026-12-17T05:02:30.713452+00:00"
+    },
+    {
+      "title": "India Introduces Draft Rules to Enforce Accessibility Conformance Reports for All ICT Products",
+      "urls": [
+        "https://www.impriindia.com/insights/policy-update/persons-with-disabilities-2026-crpd",
+        "https://thehindu.com/news/the-hindu-morning-digest-december-17-2026/article71825322.ece",
+        "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-editorials/08-12-2026",
+        "https://law.asia/india-digital-accessibility-rules",
+        "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2079945"
+      ],
+      "date": "2026-12-17T05:31:49.026526+00:00"
     }
   ],
-  "lastUpdated": "2026-12-17T05:02:30.713527+00:00"
+  "lastUpdated": "2026-12-17T05:31:49.026595+00:00"
 }
