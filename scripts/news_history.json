@@ -1,27 +1,6 @@
 {
   "entries": [
     {
-      "title": "Northwest Territories Unveils 2050 Energy Roadmap and Commits $16 Million for Early Implementation",
-      "urls": [
-        "https://www.energyconnects.com/news/renewables/2026/december",
-        "https://globalrenewablenews.com",
-        "https://taiyangnews.info/markets/europe-solar-pv-news-snippets-december-4-2026",
-        "https://www.mojeek.com/search?q=renewable+energy+solar+wind+power+news+breaking+developments+December+2026&fmt=news",
-        "https://www.pmindia.gov.in/en/news_updates/pm-to-inaugurate-bharat-renewable-energy-summit-expo-2026-on-2nd-november"
-      ],
-      "date": "2026-12-07T01:31:46.037709+00:00"
-    },
-    {
-      "title": "Mistral AI Launches Voxtral Open‑Source Audio Model to Boost Community Innovation",
-      "urls": [
-        "https://mistral.ai/news/mistral-3",
-        "https://mistral.ai/news/mixtral-of-experts",
-        "https://www.digit.in/features/general/what-is-voxtral-mistrals-open-source-ai-audio-model-key-features-explained.html",
-        "https://mistral.ai/products/vibe"
-      ],
-      "date": "2026-12-07T02:01:59.442956+00:00"
-    },
-    {
       "title": "Drug Discovery Ai Pharmaceutical Research News Recent Highlights December 2026 — Latest Developments and Key Updates",
       "urls": [
         "https://www.mojeek.com/search?q=drug+discovery+AI+pharmaceutical+research+news+recent+highlights+December+2026&fmt=news",
@@ -5272,7 +5251,14 @@
         "https://phys.org/news/2026-11-india-pollution-overwhelmed-toxic-smog.html"
       ],
       "date": "2026-12-17T01:31:43.187171+00:00"
+    },
+    {
+      "title": "Hugging Face Releases Open vs Closed Model Security Memo to Guide AI Deployment",
+      "urls": [
+        "https://explainx.ai/blog/hugging-face-memo-series-open-vs-closed-models-security-three-policy-recommendations-december-2026"
+      ],
+      "date": "2026-12-17T02:02:06.252738+00:00"
     }
   ],
-  "lastUpdated": "2026-12-17T01:31:43.187240+00:00"
+  "lastUpdated": "2026-12-17T02:02:06.252805+00:00"
 }
