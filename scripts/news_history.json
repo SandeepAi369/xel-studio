@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "Tencent's Hy4 Model Solves Over One‑Third of Open AI Challenges, Marking Major Progress",
-      "urls": [
-        "https://aitoolly.com/ai-news/2026-12-07",
-        "https://www.opensourceforu.com/2026/11/india-gets-sovereign-ai-powered-coding-infrastructure",
-        "https://aiweekly.co/ai-news-today",
-        "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down"
-      ],
-      "date": "2026-12-07T23:02:06.124154+00:00"
-    },
-    {
       "title": "Primary Care Physicians Demand AI to Secure Financial Stability Amid Governance Gaps",
       "urls": [
         "https://healthcareittoday.com/2026/12/06/bonus-features-december-6-2026-75-of-pcps-say-ai-is-necessary-for-financial-and-operational-stability-two-thirds-of-healthcare-orgs-lack-a-completed-board-level-ai-policy-plus-2",
@@ -5274,7 +5264,14 @@
         "https://blog.mean.ceo/cleantech-news-december-2026"
       ],
       "date": "2026-12-17T22:32:17.959531+00:00"
+    },
+    {
+      "title": "Mistral Unveils Two New AI Models to Challenge China’s Open AI Market",
+      "urls": [
+        "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models"
+      ],
+      "date": "2026-12-17T23:02:32.636743+00:00"
     }
   ],
-  "lastUpdated": "2026-12-17T22:32:17.959606+00:00"
+  "lastUpdated": "2026-12-17T23:02:32.636826+00:00"
 }
