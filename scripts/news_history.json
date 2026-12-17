@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "Telangana Reports Two Nipah Virus Deaths Amid Emerging State Outbreak",
-      "urls": [
-        "https://timesofindia.indiatimes.com/india/latest-india-world-news-live-updates-today-breaking-news-december-7/liveblog/136507320.cms",
-        "https://insightsonindia.com/2026/12/07/upsc-current-affairs-7-december-2026",
-        "https://en.wikipedia.org/wiki/India",
-        "https://newsminimalist.com/articles/indias-2026-health-threats-10-key-challenges-e55abbdc"
-      ],
-      "date": "2026-12-07T19:02:53.017936+00:00"
-    },
-    {
       "title": "Anthropic Blocks State‑Sponsored Attempts to Access Advanced Claude AI Models",
       "urls": [
         "https://www.anthropic.com/news",
@@ -5291,7 +5281,18 @@
         "https://www.goodgoodgood.co/articles/good-news-this-week-december-5-2026"
       ],
       "date": "2026-12-17T19:02:46.404057+00:00"
+    },
+    {
+      "title": "Indian Startup Ecosystem Secures $410 Million in Funding Across 27 Deals This Week",
+      "urls": [
+        "https://www.localsamosa.com/news/startup-roundup-second-week-of-december-2026-12898128",
+        "https://www.startupwire.in/post/indian-startups-raise-410-million-weekly-funding-december-2026",
+        "https://theunicornmagazine.com/report/funding-in-indian-startups-this-week-indian-startups-raised-410-mn-this-week-dec-5-to-dec-11",
+        "https://www.localsamosa.com/news/startup-roundup-first-week-of-december-2026-12865126",
+        "https://parsers.substack.com/p/funding-rounds-report-weekly-of-december-038"
+      ],
+      "date": "2026-12-17T19:31:53.325542+00:00"
     }
   ],
-  "lastUpdated": "2026-12-17T19:02:46.404145+00:00"
+  "lastUpdated": "2026-12-17T19:31:53.325608+00:00"
 }
