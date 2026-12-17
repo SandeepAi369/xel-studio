@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "CleanTech Startups featured in a startup‑edition blog illustrate how small teams can win by targeting niche clean‑energy markets, securing",
-      "urls": [
-        "https://blog.mean.ceo/cleantech-news-december-2026",
-        "https://sustainabilityonline.net/news/sustainabilityonline-the-sustainability-brief-7-december-2026",
-        "https://www.nature.com/nclimate",
-        "https://www.mojeek.com/search?q=climate+technology+clean+energy+innovation+news+new+developments+December+2026&fmt=news",
-        "https://about.bnef.com/insights"
-      ],
-      "date": "2026-12-07T18:02:18.217887+00:00"
-    },
-    {
       "title": "Open‑Source Developer Challenges Synaptics Patents Over DisplayLink Driver Amid Legal Threats",
       "urls": [
         "https://9to5linux.com/9to5linux-weekly-roundup-december-6th-2026",
@@ -5294,7 +5283,18 @@
         "https://www.ready.gov"
       ],
       "date": "2026-12-17T18:02:02.567336+00:00"
+    },
+    {
+      "title": "Indian Businesses Shift 83% of AI Output to Autonomous Agents, Up From 4% in January",
+      "urls": [
+        "https://timesofindia.indiatimes.com/technology/tech-news/ai-summit-2026-us-china-eu-and-a-total-of-88-countries-sign-new-delhi-declaration-on-global-ai-impact-whats-in-it-and-why-it-matters/articleshow/128648923.cms",
+        "https://dev.to/xzawed/5-ai-stories-from-december-2026-every-developer-should-know-26om",
+        "https://www.mojeek.com/search?q=Indian+developers+open+source+AI+contributions+news+recent+highlights+December+2026&fmt=news",
+        "https://blog.4sapi.com/blog/ai-industry-trends-december-2026-developers",
+        "https://indianexpress.com/article/technology/artificial-intelligence/openai-report-ai-agent-adoption-indian-businesses-2026-11008805"
+      ],
+      "date": "2026-12-17T18:31:47.636975+00:00"
     }
   ],
-  "lastUpdated": "2026-12-17T18:02:02.567400+00:00"
+  "lastUpdated": "2026-12-17T18:31:47.637050+00:00"
 }
