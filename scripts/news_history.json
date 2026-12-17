@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "title": "ScanX Highlights Five Diverse Indian Stocks to Watch Amid Market Shifts",
-      "urls": [
-        "https://indianexpress.com/article/india/india-breaking-news-today-live-updates-6-december-2026-vandalur-zoo-tiger-delimitation-bill-pm-modi-madurai-visit-tamil-nadu-weather-delhi-mumbai-10993551",
-        "https://scanx.trade/stock-market-news/markets/stocks-watch-today-december-7-2026-galaxy-surfactants-zydus-life/58152618"
-      ],
-      "date": "2026-12-07T05:02:08.422761+00:00"
-    },
-    {
       "title": "Deaf Tech Report Highlights Eleven Companies Transforming Accessibility With AI Captions And Haptic Wearables",
       "urls": [
         "https://apnews.com/newsletter/morning-wire/december-4-2026",
@@ -5270,7 +5262,15 @@
         "https://www.chicagobears.com/schedule"
       ],
       "date": "2026-12-17T04:32:03.579384+00:00"
+    },
+    {
+      "title": "Mistral Launches Third‑Generation Model Mistral 3 and Open‑Source Le Chonk to Expand Distributed AI",
+      "urls": [
+        "https://mistral.ai/news/mistral-3",
+        "https://www.cnet.com/tech/services-and-software/mistral-new-le-chonk-ai-model-open-source-available"
+      ],
+      "date": "2026-12-17T05:02:30.713452+00:00"
     }
   ],
-  "lastUpdated": "2026-12-17T04:32:03.579468+00:00"
+  "lastUpdated": "2026-12-17T05:02:30.713527+00:00"
 }
