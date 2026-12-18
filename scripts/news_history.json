@@ -1,27 +1,6 @@
 {
   "entries": [
     {
-      "title": "NVIDIA Issues Critical Linux Driver Update to Patch High‑Severity GPU Vulnerability",
-      "urls": [
-        "https://linuxfoundation.org/blog/linux-foundation-newsletter-november-2026",
-        "https://www.mojeek.com/search?q=Linux+open+source+software+community+news+new+developments+December+2026&fmt=news",
-        "https://gamingonlinux.com/2026/12/update-your-nvidia-gpu-driver-another-security-issue-revealed-for-december-2026",
-        "https://www.sonyalpharumors.com/one-source-claims-sony-will-announce-some-kind-of-new-software-related-news-on-december-2/&gsessionid=uPwLNDPXsu0WTaNBEDalKZoYbcf_uAdT-vDXlpp5n5KH1pKYgou2yA"
-      ],
-      "date": "2026-12-08T14:31:45.405168+00:00"
-    },
-    {
-      "title": "Scientists Identify Two Brain Regions That Change Years Before Memory Loss",
-      "urls": [
-        "https://www.sciencetimes.com/articles/61266/20260205/7-breakthrough-medical-technologies-revolutionizing-healthcare-2026.htm",
-        "https://yesilscience.com/the-brief-2026-12-07",
-        "https://www.crescendo.ai/news/ai-in-healthcare-news",
-        "https://www.sciencedaily.com/news/health_medicine/today's_healthcare",
-        "https://www.mojeek.com/search?q=AI+healthcare+diagnosis+treatment+breakthrough+news+this+week+December+2026&fmt=news"
-      ],
-      "date": "2026-12-08T15:02:11.688789+00:00"
-    },
-    {
       "title": "Automation Influences US Election Debate Over Robot Impact on Voter Decisions",
       "urls": [
         "https://www.mojeek.com/search?q=robotics+automation+humanoid+robot+news+news+today+December+2026&fmt=news",
@@ -5269,7 +5248,19 @@
         "https://benchlm.ai/model-updates/releases/december-2026"
       ],
       "date": "2026-12-18T14:31:44.883145+00:00"
+    },
+    {
+      "title": "Insilico Medicine Launches 2026 Pharma.AI Update Highlighting First Human Trials of AI‑Designed Drugs",
+      "urls": [
+        "https://proteiniq.io/guides/ai-drug-discovery-statistics",
+        "https://www.drugdiscoverytrends.com",
+        "https://www.mojeek.com/search?q=drug+discovery+AI+pharmaceutical+research+news+news+today+December+2026&fmt=news",
+        "https://sciencedaily.com/news/health_medicine/pharmaceuticals",
+        "https://insilico.com/news/pr9d892de7a7a127ee47c1-towards-pharmaceutical-superintelligence-insilico-medicine-pharma-ai-2026-year-end-update-preview",
+        "https://financialcontent.com/article/bizwire-2026-12-18-noetik-expands-patient-biology-ai-platform-beyond-oncology-through-collaboration-with-intermountain-health"
+      ],
+      "date": "2026-12-18T15:02:29.678780+00:00"
     }
   ],
-  "lastUpdated": "2026-12-18T14:31:44.883224+00:00"
+  "lastUpdated": "2026-12-18T15:02:29.678864+00:00"
 }
