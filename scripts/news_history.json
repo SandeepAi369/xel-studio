@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "Kali Linux Launches 2026.1 Release Featuring New Theme and BackTrack Mode",
-      "urls": [
-        "https://www.freep.com/press-release/story/280007/almalinux-os-foundation-chair-to-join-panel-at-open-source-summit-japan-2026",
-        "https://www.kali.org/blog/kali-linux-2026-1-release",
-        "https://www.mojeek.com/search?q=Linux+open+source+software+community+news+fresh+announcements+December+2026&fmt=news",
-        "https://en.wikipedia.org/wiki/Kodi_%28software%29"
-      ],
-      "date": "2026-12-08T23:02:10.161553+00:00"
-    },
-    {
       "title": "India Pharmaceutical Generic Drugs Export News Top Stories December 2026 — Latest Developments and Key Updates",
       "urls": [
         "https://www.mojeek.com/search?q=India+pharmaceutical+generic+drugs+export+news+top+stories+December+2026&fmt=news",
@@ -5266,7 +5256,15 @@
         "https://indiatoday.in/amp/science/story/india-weather-october-december-rainfall-forecast-2026-el-nino-3006733-2026-09-30"
       ],
       "date": "2026-12-18T22:31:46.802374+00:00"
+    },
+    {
+      "title": "Google Announces EmbeddingGemma Model to Enhance AI Embedding Capabilities Across Various Applications",
+      "urls": [
+        "https://aitoolly.com/ai-news/2026-12-18",
+        "https://solutionsreview.com/ai-news-for-the-week-of-december-18-updates-from-denodo-gartner-the-linux-foundation-more"
+      ],
+      "date": "2026-12-18T23:02:18.032902+00:00"
     }
   ],
-  "lastUpdated": "2026-12-18T22:31:46.802445+00:00"
+  "lastUpdated": "2026-12-18T23:02:18.032974+00:00"
 }
