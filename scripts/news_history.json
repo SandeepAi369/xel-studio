@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "title": "Mean CEO Blog Highlights AI Regulation Differences for Startups In 2026 and 2027",
-      "urls": [
-        "https://aipolicytracker.org/updates",
-        "https://blog.mean.ceo/ai-regulation-news-december-2026",
-        "https://cdt.org/insights/2026-state-and-federal-ai-legislation-updates",
-        "https://www.mojeek.com/search?q=AI+regulation+policy+government+updates+breaking+developments+December+2026&fmt=news",
-        "https://originbrief.app/en/reports/ai-regulation-policy/2026-12-01/monthly",
-        "https://techieray.substack.com/p/how-ai-is-becoming-a-licensed-industry",
-        "https://lexology.com/library/detail.aspx?g=a49a8dda-374d-44fa-9b6c-b28d847df663",
-        "https://humanannabelle.substack.com/p/ai-news-weekly-briefing-28th-nov",
-        "https://en.wikipedia.org/wiki/Regulation_of_artificial_intelligence"
-      ],
-      "date": "2026-12-08T19:31:33.484041+00:00"
-    },
-    {
       "title": "Reserve Bank of India Raises Benchmark Rate Sharply Surpassing Market Expectations",
       "urls": [
         "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
@@ -5268,7 +5253,20 @@
         "https://www.hindustantimes.com/india-news/indias-pharma-exports-grew-6-8-in-q1-fy27-pharmexcil-101786533694817.html"
       ],
       "date": "2026-12-18T19:02:16.925600+00:00"
+    },
+    {
+      "title": "Demis Hassabis Steps Down as DeepMind CEO Citing Gemini Model Focus",
+      "urls": [
+        "https://cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+        "https://pymnts.com/news/artificial-intelligence/2026/google-debuts-gemini-model-to-counter-ai-powered-cyberattacks",
+        "https://timesofindia.indiatimes.com/technology/tech-news/demis-hassabis-reveals-why-stepped-down-as-google-deepmind-ceo-says-working-on-gemini-models-took-me-away-from-/articleshow/136722091.cms",
+        "https://www.google.com.ai/webhp?gl=ai&hl=en-GB&gws_rd=cr&pws=0",
+        "https://gadgetsnow.indiatimes.com/tech-news/inside-sergey-brins-remaking-of-google-founder-mode-departures-and-a-205b-ai-bet/articleshow/136818320.cms",
+        "https://tech.yahoo.com/ai/gemini/articles/gemini-announcements-google-o-2026-222137824.html",
+        "https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pHOGFLVkVSR183RVZkRVBrbnRTZ0FQAQ?hl=en-IN&gl=IN&ceid=IN%3Aen"
+      ],
+      "date": "2026-12-18T19:32:21.504832+00:00"
     }
   ],
-  "lastUpdated": "2026-12-18T19:02:16.925674+00:00"
+  "lastUpdated": "2026-12-18T19:32:21.504889+00:00"
 }
