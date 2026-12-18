@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Times of India Offers December 6 Horoscope Highlighting New Opportunities",
-      "urls": [
-        "https://timesofindia.indiatimes.com/astrology/horoscope/horoscope-tomorrow-december-06-2026-your-zodiac-insights-await/articleshow/136462747.cms"
-      ],
-      "date": "2026-12-08T02:02:13.859052+00:00"
-    },
-    {
       "title": "AIIMS Launches National Suicide Research Database to Accelerate Prevention Efforts",
       "urls": [
         "https://www.aiimsexams.ac.in/info/Course.html",
@@ -5259,7 +5252,16 @@
         "https://apnews.com/article/china-earthquake-gansu-17c515ea2df9f7b137cbeb358d00471f"
       ],
       "date": "2026-12-18T01:32:26.233033+00:00"
+    },
+    {
+      "title": "Microsoft Unveils Cheaper AI Models to Challenge OpenAI and Anthropic",
+      "urls": [
+        "https://i10x.ai/news/ai-model-releases-december-2026-new-llms-down-voice-models-up",
+        "https://www.mojeek.com/search?q=open+source+AI+models+community+development+news+this+week+December+2026&fmt=news",
+        "https://indianexpress.com/article/technology/artificial-intelligence/microsoft-new-cheaper-ai-models-ignite-2026-10968004"
+      ],
+      "date": "2026-12-18T02:02:20.987724+00:00"
     }
   ],
-  "lastUpdated": "2026-12-18T01:32:26.233109+00:00"
+  "lastUpdated": "2026-12-18T02:02:20.987791+00:00"
 }
