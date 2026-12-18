@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "title": "Amazon Releases Open‑Weight Large Language Model Amid China AI Regulation Concerns",
-      "urls": [
-        "https://note.com/h_kitamura/n/n6b49e3100cba?hl=en",
-        "https://markets.businessinsider.com/news/currencies/philo-ai-announces-first-digital-life-model-with-invitation-only-beta-planned-for-december-2026-1036818905",
-        "https://en.wikipedia.org/wiki/Oasis_%28AI_model%29",
-        "https://en.wikipedia.org/wiki/Gemini_%28language_model%29",
-        "https://www.techrepublic.com/article/best-ai-video-generators",
-        "https://en.wikipedia.org/wiki/Large_language_model"
-      ],
-      "date": "2026-12-08T22:02:01.709513+00:00"
-    },
-    {
       "title": "Uniqus Releases Climate Pulse Report as Nations Seek Early Access Before COP33",
       "urls": [
         "https://energyconnects.com/news/renewables/2026/december/clean-tech-bets-backfire-as-investors-navigate-ai-recalibration",
@@ -5262,7 +5250,20 @@
         "https://theblindbridge.com/news"
       ],
       "date": "2026-12-18T21:31:58.224583+00:00"
+    },
+    {
+      "title": "OpenAI Releases GPT-6.2 Astra and Sol While Warning of Self‑Improvement Risks",
+      "urls": [
+        "https://help.openai.com/en/articles/9624314-model-release-notes",
+        "https://openai.com/research/index/release",
+        "https://gptzero.me/news/ai-detection-model-api-updates",
+        "https://openai.com/news/product-releases",
+        "https://www.thehindu.com/sci-tech/technology/openai-to-release-new-ai-model-orion-by-december-report/article68794910.ece",
+        "https://openai.com",
+        "https://www.heise.de/news/GPT-6-2-Astra-OpenAI-warnt-vor-neuen-Risiken-durch-KI-Selbstverbesserung-11528955.html"
+      ],
+      "date": "2026-12-18T22:02:28.291707+00:00"
     }
   ],
-  "lastUpdated": "2026-12-18T21:31:58.224653+00:00"
+  "lastUpdated": "2026-12-18T22:02:28.291779+00:00"
 }
