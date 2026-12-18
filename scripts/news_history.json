@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "Yelp compiled the ranking based on user reviews, visit frequency, and overall rating",
-      "urls": [
-        "https://www.mojeek.com/search?q=AI+assistive+technology+disability+inclusion+news+breaking+developments+December+2026&fmt=news",
-        "https://www.specialneeds.com/articles/research/assistive-tech/assistive-technology-research-in-2026-whats-real-and-whats-coming",
-        "https://www.yelp.com/search?find_desc=Pizza&find_loc=Coarsegold%2C+CA+93614&msockid=2f6c128b863466ed247b0aa2879c67bf",
-        "https://www.levelaccess.com/blog/ai-and-assistive-tech-key-advancements-in-accessibility"
-      ],
-      "date": "2026-12-08T04:02:10.284447+00:00"
-    },
-    {
       "title": "Tottenham Hotspur Draws 1-1 With Arsenal in Premier League Standoff",
       "urls": [
         "https://sports.yahoo.com/soccer/articles/fc-barcelona-news-7-december-100000245.html",
@@ -5277,7 +5267,16 @@
         "https://deepmind.google"
       ],
       "date": "2026-12-18T04:02:06.929800+00:00"
+    },
+    {
+      "title": "American Runners Break Record As Forty‑One Men Run Sub‑2:10 Marathons",
+      "urls": [
+        "https://www.letsrun.com/news/2026/12/americas-sub-210-marathon-explosion-podcast-josh-kerrs-historic-season-world-record-or-olympic-gold",
+        "https://en.wikipedia.org/wiki/Marathon",
+        "https://www.flotrack.org/articles/16239989-chicago-marathon-2026-live-updates-results-and-highlights"
+      ],
+      "date": "2026-12-18T04:31:49.977405+00:00"
     }
   ],
-  "lastUpdated": "2026-12-18T04:02:06.929857+00:00"
+  "lastUpdated": "2026-12-18T04:31:49.977473+00:00"
 }
