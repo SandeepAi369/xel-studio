@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "title": "Mojeek Search Returns Only Its Name Highlighting Lack Of Available Coverage",
-      "urls": [
-        "https://www.mojeek.com/search?q=India+disability+rights+accessibility+government+policy+news+news+today+December+2026&fmt=news",
-        "https://www.govinfo.gov/content/pkg/BILLS-117hr7776enr/pdf/BILLS-117hr7776enr.pdf"
-      ],
-      "date": "2026-12-08T21:31:42.823601+00:00"
-    },
-    {
       "title": "Amazon Releases Open‑Weight Large Language Model Amid China AI Regulation Concerns",
       "urls": [
         "https://note.com/h_kitamura/n/n6b49e3100cba?hl=en",
@@ -5258,7 +5250,19 @@
         "https://www.bcci.tv/news/article/indias-squads-for-muthoot-fincorp-white-ball-series-against-sl-announced"
       ],
       "date": "2026-12-18T21:02:24.047523+00:00"
+    },
+    {
+      "title": "BBC Report Shows AI Boosts Independence for Blind Students Across Classrooms",
+      "urls": [
+        "https://emergent.sh/news/how-ai-helps-blind-students-become-more",
+        "https://www.mojeek.com/search?q=visually+impaired+blind+students+assistive+technology+news+news+today+December+2026&fmt=news",
+        "https://www.ncoa.org/article/how-assistive-technology-and-adaptive-equipment-help-people-living-with-vision-loss",
+        "https://news.syr.edu/2026/12/18/burton-blatt-institute-shapes-disability-policy-impacts-student-lives-and-futures",
+        "https://www.tandfonline.com/doi/full/10.1080/10400435.2026.2636752",
+        "https://theblindbridge.com/news"
+      ],
+      "date": "2026-12-18T21:31:58.224583+00:00"
     }
   ],
-  "lastUpdated": "2026-12-18T21:02:24.047591+00:00"
+  "lastUpdated": "2026-12-18T21:31:58.224653+00:00"
 }
