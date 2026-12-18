@@ -1,26 +1,6 @@
 {
   "entries": [
     {
-      "title": "Tottenham Hotspur Draws 1-1 With Arsenal in Premier League Standoff",
-      "urls": [
-        "https://sports.yahoo.com/soccer/articles/fc-barcelona-news-7-december-100000245.html",
-        "https://mylifegb.com/news/sports-news-briefs-december-2026",
-        "https://crictoday.com/web-story/cricket-news-today-7-december-2026-12873800",
-        "https://www.nbcsports.com/soccer/live/tottenham-hotspur-vs-arsenal-live-updates-score-goals-highlights-stats-2026-december-6",
-        "https://sportstar.thehindu.com/other-sports/indian-sports-updates-wrap-december-7-monday-results-today-headlines-india-games/article71786370.ece",
-        "https://herwaysportsmedia.substack.com/p/whats-happened-6th-december-2026"
-      ],
-      "date": "2026-12-08T04:31:55.431884+00:00"
-    },
-    {
-      "title": "Mistral AI Launches Voxtral Open‑Source Audio Model to Accelerate Voice Innovation",
-      "urls": [
-        "https://mistral.ai/news/devstral",
-        "https://www.ibm.com/think/topics/mistral-ai"
-      ],
-      "date": "2026-12-08T05:02:22.284617+00:00"
-    },
-    {
       "title": "India Introduces New Accessibility Conformance Regime to Strengthen Digital Inclusion",
       "urls": [
         "https://economictimes.indiatimes.com/news/economy/policy/pm-modi-to-launch-accessible-india-campaign-for-persons-with-disabilities-on-december-3/articleshow/49985348.cms",
@@ -5276,7 +5256,17 @@
         "https://www.flotrack.org/articles/16239989-chicago-marathon-2026-live-updates-results-and-highlights"
       ],
       "date": "2026-12-18T04:31:49.977405+00:00"
+    },
+    {
+      "title": "Open-Source AI Model Ranking Reveals 1T MoE Cheaper Than Dense Counterparts, Shifting Power Dynamics",
+      "urls": [
+        "https://aienews.org/digest/2026-12",
+        "https://www.opencurious.com/open-source-ai-models",
+        "https://aiweekly.co/ai-news-today",
+        "https://linuxfoundation.org/blog/linux-foundation-newsletter-december-2026"
+      ],
+      "date": "2026-12-18T05:02:48.634654+00:00"
     }
   ],
-  "lastUpdated": "2026-12-18T04:31:49.977473+00:00"
+  "lastUpdated": "2026-12-18T05:02:48.634733+00:00"
 }
