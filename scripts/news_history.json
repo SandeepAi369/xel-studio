@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "Anthropic Faces Developer Scrutiny Over Claude Code Token Usage Policies",
-      "urls": [
-        "https://dev.to/gksu_demirci_56f752953e7/weekly-ai-digest-december-7-2026-45na",
-        "https://howmachinesthink.substack.com/p/ai-update-december-week-1",
-        "https://radicaldatascience.ai/2026/12/03/ai-news-briefs-bulletin-board-for-december-2026"
-      ],
-      "date": "2026-12-08T10:02:12.162569+00:00"
-    },
-    {
       "title": "WWF Highlights 2026 Conservation Wins Amid Deforestation Threats and Calls for Global Action",
       "urls": [
         "https://goodgoodgood.co/articles/good-news-this-week-december-5-2026",
@@ -5267,7 +5258,16 @@
         "https://social.desa.un.org/issues/disability/news"
       ],
       "date": "2026-12-18T09:32:03.067477+00:00"
+    },
+    {
+      "title": "CoRover AI Launches Kanha Ji Voice Companion for Children Powered by BharatGPT",
+      "urls": [
+        "https://m.economictimes.com/news/new-updates/school-assembly-headlines-for-december-18-check-latest-india-international-business-and-sports-news/articleshow/136820138.cms",
+        "https://economictimes.indiatimes.com/topic/bharatgpt",
+        "https://ropensci.org/blog/2026/12/17/news-december-2026"
+      ],
+      "date": "2026-12-18T10:03:27.241613+00:00"
     }
   ],
-  "lastUpdated": "2026-12-18T09:32:03.067550+00:00"
+  "lastUpdated": "2026-12-18T10:03:27.241679+00:00"
 }
