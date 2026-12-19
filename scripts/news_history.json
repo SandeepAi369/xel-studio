@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "PyTorch Conference China Advances Open Source AI Stack With Huawei Hosting",
-      "urls": [
-        "https://pytorch.org/blog/pytorch-conference-china-2026-advancing-the-open-source-ai-stack"
-      ],
-      "date": "2026-12-09T02:02:04.065694+00:00"
-    },
-    {
       "title": "Manchester United and RB Leipzig Draw 1-1 in Thrilling Sixth Matchday Showdown",
       "urls": [
         "https://indiamedicine.org?p=3562",
@@ -5262,7 +5255,17 @@
         "https://time.com/article/2026/12/18/climate-trends-to-watch-2027"
       ],
       "date": "2026-12-19T01:32:04.605357+00:00"
+    },
+    {
+      "title": "Open Source Drives Rapid Growth in India’s AI Market and Social Impact",
+      "urls": [
+        "https://devfound.ai/learn-ai/open-source",
+        "https://analyticsindiamag.com/ai-features/the-open-source-ai-tools-that-changed-how-developers-built-in-2026",
+        "https://about.fb.com/news/2026/02/new-research-shows-open-source-is-accelerating-indias-ai-market-growth-and-social-impact",
+        "https://carnegieendowment.org/india/research/2026/05/outlooks-on-open-source-innovation-at-the-india-ai-impact-summit-2026"
+      ],
+      "date": "2026-12-19T02:02:11.584144+00:00"
     }
   ],
-  "lastUpdated": "2026-12-19T01:32:04.605436+00:00"
+  "lastUpdated": "2026-12-19T02:02:11.584203+00:00"
 }
