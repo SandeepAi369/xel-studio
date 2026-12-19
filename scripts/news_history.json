@@ -1,19 +1,6 @@
 {
   "entries": [
     {
-      "title": "WebAIM Reports 1,780 Screen Reader Users Call for Multi‑Device Testing",
-      "urls": [
-        "https://thurrott.com/windows/344669/microsoft-releases-december-2026-patch-tuesday-updates",
-        "https://www.mojeek.com/search?q=screen+reader+accessibility+blind+people+technology+news+latest+updates+December+2026&fmt=news",
-        "https://www.schooljobs.uk/jobs/ripon",
-        "https://www.daynurseries.co.uk/jobs/index.cfm/searchtown/Ripon",
-        "https://accessibility.arizona.edu/news/what-1780-screen-reader-users-told-webaim-2026",
-        "https://windowsmode.com/windows-11-accessibility-2026-recap",
-        "https://aiagentstore.ai/ai-agent-news/topic/accessibility-inclusion/2026-12-08"
-      ],
-      "date": "2026-12-09T01:02:02.856619+00:00"
-    },
-    {
       "title": "Los Angeles Storm Breaks Record Rainfall as Super El Niño Triggers Widespread Flooding",
       "urls": [
         "https://science.data.nasa.gov/disasters/news-events-stories/florida-flooding-dec-2026",
@@ -5269,7 +5256,15 @@
         "https://www.adac.de/news/corona-herbst-test-impfung"
       ],
       "date": "2026-12-19T00:31:48.973308+00:00"
+    },
+    {
+      "title": "Mistral AI Launches Nano and Flash Models, Sets $1 Billion Enterprise Revenue Threshold",
+      "urls": [
+        "https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models",
+        "https://infoworld.com/article/4263203/mistral-5-open-weight-models-put-a-1b-revenue-gate-on-enterprise-use.html"
+      ],
+      "date": "2026-12-19T01:02:11.138659+00:00"
     }
   ],
-  "lastUpdated": "2026-12-19T00:31:48.973388+00:00"
+  "lastUpdated": "2026-12-19T01:02:11.138738+00:00"
 }
