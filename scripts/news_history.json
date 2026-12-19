@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "Rise II and Rise III Trials Pause Pending Nonclinical Data, Impacting Korean Biotech Plans",
-      "urls": [
-        "https://taylorgarvey.substack.com/p/the-weekly-health-debrief-november-672",
-        "https://khidiusa.org/post/december-7-2026-weekly-us-bio-health-brief",
-        "https://lifesciencedaily.news/weekly-news-roundup-7-december-2026"
-      ],
-      "date": "2026-12-09T23:31:37.006607+00:00"
-    },
-    {
       "title": "ChatGPT Expands GPT-6 Availability to All Users Worldwide",
       "urls": [
         "https://developers.openai.com/api/docs/models",
@@ -5249,7 +5240,18 @@
         "https://devfeed.tech/articles/ropensci-news-digest-december-2026-186858"
       ],
       "date": "2026-12-19T23:02:15.771480+00:00"
+    },
+    {
+      "title": "Telehealth.org Announces $55 State Registration Fee Impacting Virtual Care Costs",
+      "urls": [
+        "https://telehealth.org/news",
+        "https://healthcareittoday.com/2026/12/19/weekly-roundup-december-19-2026",
+        "https://distilinfo.com/2026/12/01/virtual-healthcare-innovation-2026",
+        "https://healthcarereaders.com/insights/telehealth-expansion-and-accessibility-trends",
+        "https://devabit.com/blog/7-telemedicine-trends-that-build-the-future-of-telemedicine"
+      ],
+      "date": "2026-12-19T23:31:59.135270+00:00"
     }
   ],
-  "lastUpdated": "2026-12-19T23:02:15.771549+00:00"
+  "lastUpdated": "2026-12-19T23:31:59.135351+00:00"
 }
