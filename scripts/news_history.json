@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "title": "Assistive Technology Advances Offer New Options for Blind Users in 2026",
-      "urls": [
-        "https://www.glidance.io/news/new-technology-for-blind-and-low-vision-people",
-        "https://dl.acm.org/doi/10.1145/3733155.3734895"
-      ],
-      "date": "2026-12-09T21:32:06.455083+00:00"
-    },
-    {
       "title": "Quantum Computing Breakthrough Research News Recent Highlights December 2026 — Latest Developments and Key Updates",
       "urls": [
         "https://quantum.columbia.edu/news/2026-research-columbia-quantum-initiative",
@@ -5258,7 +5250,16 @@
         "https://www.bostonglobe.com/2026/10/20/opinion/autism-backlash-neurodiversity"
       ],
       "date": "2026-12-19T21:31:45.336668+00:00"
+    },
+    {
+      "title": "India's UPI Gains New RBI Rules Boosting Security and Global Reach",
+      "urls": [
+        "https://www.legalserviceindia.com/Legal-Articles/fintech-digital-payments-laws-in-india-rbi-rules-upi-growth-data-protection-legal-challenges-explained",
+        "https://www.insightsonindia.com/2026/09/01/the-unified-payments-interface-upi-2",
+        "https://www.indiafintech.org"
+      ],
+      "date": "2026-12-19T22:02:18.613660+00:00"
     }
   ],
-  "lastUpdated": "2026-12-19T21:31:45.336707+00:00"
+  "lastUpdated": "2026-12-19T22:02:18.613728+00:00"
 }
