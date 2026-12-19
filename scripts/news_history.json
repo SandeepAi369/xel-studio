@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "title": "World Health Organization Releases Updated Disability Inclusion Recommendations to Guide Global Policy",
-      "urls": [
-        "https://www.cdc.gov/disability-and-health/about/index.html",
-        "https://www.who.int/news-room/fact-sheets/detail/disability-and-health"
-      ],
-      "date": "2026-12-09T09:31:55.408848+00:00"
-    },
-    {
       "title": "Hugging Face Expands Open‑Source AI Reach Through Model Growth and Robotics Acquisition",
       "urls": [
         "https://huggingface.co",
@@ -5255,7 +5247,17 @@
         "https://www.meity.gov.in/whats-new"
       ],
       "date": "2026-12-19T09:02:06.430905+00:00"
+    },
+    {
+      "title": "Apple Introduces New Accessibility Features Powered by Apple Intelligence for iPhone Users",
+      "urls": [
+        "https://apple.com/newsroom/2026/05/apple-unveils-new-accessibility-features-and-updates-with-apple-intelligence",
+        "https://www.mojeek.com/search?q=AI+assistive+technology+disability+inclusion+news+fresh+announcements+December+2026&fmt=news",
+        "https://www.health.gov.au/ministers/senator-the-hon-jenny-mcallister/media/2026-disability-royal-commission-annual-report-highlights-progress-towards-disability-inclusion",
+        "https://www.levelaccess.com/blog/ai-and-assistive-tech-key-advancements-in-accessibility"
+      ],
+      "date": "2026-12-19T09:33:28.544017+00:00"
     }
   ],
-  "lastUpdated": "2026-12-19T09:02:06.430982+00:00"
+  "lastUpdated": "2026-12-19T09:33:28.544081+00:00"
 }
