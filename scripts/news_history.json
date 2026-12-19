@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "Democracy Now! Launches Daily Headline Roundup to Boost Independent Frontline Reporting",
-      "urls": [
-        "https://democracyproject.org.nz/p/news-briefing-8-december-2026",
-        "https://democracynow.org/2026/12/8/headlines",
-        "https://justsecurity.org/167115/early-edition-december-7-2026",
-        "https://havanatimes.org/news/international-news-briefs-for-tuesday-december-8-2026",
-        "https://www.mojeek.com/search?q=election+democracy+political+news+today+breaking+developments+December+2026&fmt=news"
-      ],
-      "date": "2026-12-09T03:02:06.604530+00:00"
-    },
-    {
       "title": "Crypto News Today Links Market Decline To AI Cryptography Restrictions",
       "urls": [
         "https://thecryptobasic.com/2026/12/05/tcb-daily-edition-what-happened-in-crypto-on-december-5-2026",
@@ -5265,7 +5254,17 @@
         "https://www.pharmtech.com/view/pharma-ai-in-2026-discovery-solved-execution-still-manual"
       ],
       "date": "2026-12-19T02:32:17.740848+00:00"
+    },
+    {
+      "title": "India Channels Record Capital Expenditure Into Urban Infrastructure Projects For 2026‑27 Budget",
+      "urls": [
+        "https://thehindu.com/news/top-news-of-the-day-december-17-2026/article71826923.ece",
+        "https://thehindu.com/news/the-hindu-morning-digest-december-8-2026/article71789054.ece",
+        "https://indiaprojectsnews.com/2026/12",
+        "https://arched.ai/resources/urban-infrastructure-projects-in-india"
+      ],
+      "date": "2026-12-19T03:02:08.635096+00:00"
     }
   ],
-  "lastUpdated": "2026-12-19T02:32:17.740906+00:00"
+  "lastUpdated": "2026-12-19T03:02:08.635159+00:00"
 }
