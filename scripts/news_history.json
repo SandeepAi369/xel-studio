@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "OpenAI Details New Tools and Alignment Strategy After Hugging Face Credential Incident",
-      "urls": [
-        "https://openai.com/index/hugging-face-incident-and-the-road-ahead"
-      ],
-      "date": "2026-12-09T23:01:56.701690+00:00"
-    },
-    {
       "title": "Rise II and Rise III Trials Pause Pending Nonclinical Data, Impacting Korean Biotech Plans",
       "urls": [
         "https://taylorgarvey.substack.com/p/the-weekly-health-debrief-november-672",
@@ -5247,7 +5240,16 @@
         "https://m.thewire.in/article/science/the-years-top-science-stories-2026-in-environment-and-climate"
       ],
       "date": "2026-12-19T22:31:56.354948+00:00"
+    },
+    {
+      "title": "India Open Source Software Community Bharatgpt News Latest Updates December 2026 — Latest Developments and Key Updates",
+      "urls": [
+        "https://indianexpress.com/article/india/india-news-updates-18-december-2026-delhi-mumbai-lucknow-weather-fog-modi-asansol-mine-punjab-up-elections-breaking-news-11010817",
+        "https://indianexpress.com/article/india/india-news-live-updates-19-december-2026-delhi-mumbai-lucknow-weather-up-punjab-election-cm-kamal-yojana-up-aadhaar-11012419",
+        "https://devfeed.tech/articles/ropensci-news-digest-december-2026-186858"
+      ],
+      "date": "2026-12-19T23:02:15.771480+00:00"
     }
   ],
-  "lastUpdated": "2026-12-19T22:31:56.355028+00:00"
+  "lastUpdated": "2026-12-19T23:02:15.771549+00:00"
 }
