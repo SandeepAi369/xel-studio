@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "MiniMax M4 showcases a balanced trade‑off between model size and performance, enabling deployment on moderate‑capacity hardware while maintaining competitive accuracy",
-      "urls": [
-        "https://thecodew.com/2026/12/open-source-watch-december-10.html",
-        "https://indianexpress.com/article/education/today-news-headlines-for-school-assembly-december-10-2026-air-india-becomes-first-indian-airline-operate-airbus-a350-1000-10998106",
-        "https://timesofindia.indiatimes.com/india/latest-india-world-news-live-updates-today-breaking-news-december-8/liveblog/136540150.cms",
-        "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-9-2026",
-        "https://alextech.ai/en/news/github-digest-08-december-2026"
-      ],
-      "date": "2026-12-10T10:02:48.576135+00:00"
-    },
-    {
       "title": "Indian Green Energy Stocks Show Mixed Close as Battery Makers Lead Gains",
       "urls": [
         "https://solarquarter.com/2026/12/09/indian-green-energy-stocks-trade-mixed-as-battery-sector-outperforms-solar-stocks-09-december-2026",
@@ -5243,7 +5232,15 @@
         "https://lmmarketcap.com/llm-updates"
       ],
       "date": "2026-12-20T10:02:09.573637+00:00"
+    },
+    {
+      "title": "China’s Coastal Cities Sink Faster as Sea Levels Rise, Threatening Millions",
+      "urls": [
+        "https://carbon-pulse.com/581700",
+        "https://sciencedaily.com/news/earth_climate/sustainability"
+      ],
+      "date": "2026-12-20T10:31:48.602419+00:00"
     }
   ],
-  "lastUpdated": "2026-12-20T10:02:09.573718+00:00"
+  "lastUpdated": "2026-12-20T10:31:48.602493+00:00"
 }
