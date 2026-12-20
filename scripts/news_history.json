@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "Keralam Assembly Passes Unanimous Resolution Urging Centre to Sanction State Demand",
-      "urls": [
-        "https://www.thehindu.com/news/national/kerala/keralam-assembly-passes-unanimous-resolution-demanding-centre-to-sanction-aiims-for-state/article71790981.ece",
-        "https://timesofindia.indiatimes.com/health/aiims-creates-medical-history-with-indias-first-fetal-spine-surgery-repairing-an-unborn-babys-defect-at-25-weeks-of-pregnancy/articleshow/135859531.cms",
-        "https://www.collegedekho.com/articles/list-of-aiims-colleges-in-india"
-      ],
-      "date": "2026-12-10T05:02:08.031433+00:00"
-    },
-    {
       "title": "Windows 11 Receives KB5135566 Update Adding NFC Indicator for Security Key Sign‑In",
       "urls": [
         "https://mezha.net/eng/news/mezha-d44d8f3ca429ee1f9367d3ba_windows_11-s_december",
@@ -5245,7 +5236,18 @@
         "https://en.wikipedia.org/wiki/Seven_News"
       ],
       "date": "2026-12-20T04:32:00.285694+00:00"
+    },
+    {
+      "title": "India Becomes Fastest‑Growing Developer Hub With Millions of Open Source AI Contributions",
+      "urls": [
+        "https://opensourceforu.com/2026/04/india-hits-27m-on-github-leads-global-open-source-surge",
+        "https://www.ciol.com/news/github-27-million-developers-india-open-source-ai-growth-11720405",
+        "https://www.moneycontrol.com/artificial-intelligence/github-s-india-developer-base-surges-to-27-million-as-ai-agents-reshape-coding-article-13886172.html",
+        "https://datacenters.economictimes.indiatimes.com/news/ai-compute-infrastructure/github-india-developer-base-hits-27-million-amid-ai-driven-coding-surge/130222912",
+        "https://aitoolly.com/ai-news/2026-12-20"
+      ],
+      "date": "2026-12-20T05:02:18.752699+00:00"
     }
   ],
-  "lastUpdated": "2026-12-20T04:32:00.285770+00:00"
+  "lastUpdated": "2026-12-20T05:02:18.752762+00:00"
 }
