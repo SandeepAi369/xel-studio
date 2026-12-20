@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "Windows 11 Receives KB5135566 Update Adding NFC Indicator for Security Key Sign‑In",
-      "urls": [
-        "https://mezha.net/eng/news/mezha-d44d8f3ca429ee1f9367d3ba_windows_11-s_december",
-        "https://www.mojeek.com/search?q=screen+reader+accessibility+blind+people+technology+news+key+updates+December+2026&fmt=news",
-        "https://howto-connect.com/windows-11-kb5135566-update",
-        "https://webaim.org/projects/screenreadersurvey10",
-        "https://cybersecuritynews.com/microsoft-december-2026-patch-tuesday"
-      ],
-      "date": "2026-12-10T05:31:35.310225+00:00"
-    },
-    {
       "title": "Diraq Secures UK Contract to Deliver Two Quantum Computers Under £2 Billion Program",
       "urls": [
         "https://www.mojeek.com/search?q=quantum+computing+breakthrough+research+news+news+today+December+2026&fmt=news",
@@ -5247,7 +5236,15 @@
         "https://aitoolly.com/ai-news/2026-12-20"
       ],
       "date": "2026-12-20T05:02:18.752699+00:00"
+    },
+    {
+      "title": "Accessible Technology Innovations Disabled People News This Week December 2026 — Latest Developments and Key Updates",
+      "urls": [
+        "https://www.connectcre.com/stories/washington-dc-mid-atlantic-people-company-news-week-of-december-18-2026",
+        "https://www.tripadvisor.com/Restaurants-g662323-Nagpur_Nagpur_District_Maharashtra.html"
+      ],
+      "date": "2026-12-20T05:32:03.888140+00:00"
     }
   ],
-  "lastUpdated": "2026-12-20T05:02:18.752762+00:00"
+  "lastUpdated": "2026-12-20T05:32:03.888250+00:00"
 }
