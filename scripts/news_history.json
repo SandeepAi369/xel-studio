@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "title": "Global Temperatures Slip Below Zero Fahrenheit for First Time on Record",
-      "urls": [
-        "https://climateandeconomy.com/2026/12/08/8th-december-2026-todays-round-up-of-climate-news",
-        "https://kalamazoocrisis.org/post/climate-change-news-digest-for-december-9-2026"
-      ],
-      "date": "2026-12-10T14:02:15.453145+00:00"
-    },
-    {
       "title": "Steam Highlights Growing Library of Native Linux Games in Early December 2026",
       "urls": [
         "https://newsbreak.com/news/5057825971398-check-out-some-positively-rated-native-linux-games-from-early-december-2026",
@@ -5247,7 +5239,19 @@
         "https://theopenpress.in/article/delhi-weather-today-6-2-temperature-aqi-fog-alert-december-19-2026"
       ],
       "date": "2026-12-20T14:01:59.695449+00:00"
+    },
+    {
+      "title": "PyTorch Foundation Leads China Conference Showcasing Open Source AI Stack and Industry Partnerships",
+      "urls": [
+        "https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects",
+        "https://blog.jetbrains.com/pycharm/2026/05/pytorch-vs-tensorflow-choosing-framework-2026",
+        "https://pytorch.org/blog/pytorch-conference-china-2026-advancing-the-open-source-ai-stack",
+        "https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026",
+        "https://pytorch.org/blog/pytorch-conference-north-america-2026-accelerating-open-intelligence-together",
+        "https://www.techzine.eu/news/applications/146514/google-ends-tensorflow-development-after-losing-out-to-pytorch"
+      ],
+      "date": "2026-12-20T14:31:42.840836+00:00"
     }
   ],
-  "lastUpdated": "2026-12-20T14:01:59.695515+00:00"
+  "lastUpdated": "2026-12-20T14:31:42.840874+00:00"
 }
