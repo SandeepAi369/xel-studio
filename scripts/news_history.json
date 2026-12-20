@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "NASA Roman Telescope Launches to Hunt Exoplanets and Probe Dark Energy",
-      "urls": [
-        "https://www.space.com/news/archive/2026/12",
-        "https://phys.org/news/2026-08-nasa-roman-space-telescope-quest.html",
-        "https://www.nytimes.com/2026/11/13/science/spacex-launch-starship-rocket-catch.html",
-        "https://nasa.gov/blogs/spacestation/2026/11/28/nasa-rolls-toward-northrop-grumman-crs-25-launch-with-pad-arrival"
-      ],
-      "date": "2026-12-10T08:02:08.783473+00:00"
-    },
-    {
       "title": "Tata Electronics Partners With Powerchip to Launch India’s First Domestic Chip by 2026",
       "urls": [
         "https://indianexpress.com/article/business/tata-fab-to-roll-out-first-chip-by-2026-end-pm-calls-it-historic-9212483",
@@ -5253,7 +5243,14 @@
         "https://space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos"
       ],
       "date": "2026-12-20T08:02:02.063261+00:00"
+    },
+    {
+      "title": "Times of India Publishes Scorpio Weekly Horoscope Forecasting Positive News About Children",
+      "urls": [
+        "https://timesofindia.indiatimes.com/astrology/horoscope/scorpio-weekly-shani-horoscope-2127-december-2026-margashirsha-purnima-full-moon-could-bring-good-news-about-children/articleshow/136852229.cms"
+      ],
+      "date": "2026-12-20T08:31:40.160533+00:00"
     }
   ],
-  "lastUpdated": "2026-12-20T08:02:02.063325+00:00"
+  "lastUpdated": "2026-12-20T08:31:40.160610+00:00"
 }
