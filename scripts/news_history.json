@@ -5181,7 +5181,15 @@
         "https://en.wikipedia.org/wiki/Renewable_energy"
       ],
       "date": "2026-12-21T18:04:07.659864+00:00"
+    },
+    {
+      "title": "Flash focuses on rapid inference, using the same 6.7 billion‑parameter architecture to produce faster outputs while preserving the reasoning depth",
+      "urls": [
+        "https://en.wikipedia.org/wiki/Mistral_AI",
+        "https://casrai.org/news/mistral-5-nano-flash-open-weight-previews-nvidia-2026"
+      ],
+      "date": "2026-12-21T18:31:53.928130+00:00"
     }
   ],
-  "lastUpdated": "2026-12-21T18:04:07.659950+00:00"
+  "lastUpdated": "2026-12-21T18:31:53.928181+00:00"
 }
