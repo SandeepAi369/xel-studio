@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "Mojeek Appears Alone In Search Results Highlighting Lack Of Detailed Information",
-      "urls": [
-        "https://thecodew.com/2026/12/developer-tools-watch-december-10.html",
-        "https://aitoolsrecap.com/Blog/ai-news-december-10-2026",
-        "https://headlinesbriefing.substack.com/p/developer-and-ai-wednesday-december-ebe",
-        "https://www.mojeek.com/search?q=AI+coding+programming+developer+tools+news+top+stories+December+2026&fmt=news"
-      ],
-      "date": "2026-12-11T04:02:03.959100+00:00"
-    },
-    {
       "title": "Alcaraz, Sooryavanshi, and Yamal Drive 2026 Sporting Achievements Across Tennis, Football, and Motorsports",
       "urls": [
         "https://sports.yahoo.com/soccer/articles/fc-barcelona-news-10-december-100000877.html",
@@ -5220,7 +5210,19 @@
         "https://apple.com/newsroom/2026/10/apple-unveils-new-imac-with-m6"
       ],
       "date": "2026-12-21T03:32:29.788889+00:00"
+    },
+    {
+      "title": "Gemini 4 Argon now routes its processing to Carbon, improving energy efficiency and aligning the model with greener cloud infrastructure,",
+      "urls": [
+        "https://cnbc.com/2026/11/20/ai-coding-tools-software-engineers.html",
+        "https://everydev.ai/p/news-weekly-ai-dev-news-digest-november-28-december-4-2026",
+        "https://beevr.ai/blog/ai-coding-agent-news-december-2026",
+        "https://aiweekly.co/learning-ai/generative-ai/best-ai-coding-tools-compared",
+        "https://www.mojeek.com/search?q=AI+coding+programming+developer+tools+news+key+updates+December+2026&fmt=news",
+        "https://opentools.ai/news/ai-tool-updates-december-16-am-cursor-live-apps"
+      ],
+      "date": "2026-12-21T04:02:20.203924+00:00"
     }
   ],
-  "lastUpdated": "2026-12-21T03:32:29.788987+00:00"
+  "lastUpdated": "2026-12-21T04:02:20.204018+00:00"
 }
