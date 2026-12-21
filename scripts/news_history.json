@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "AIIMS Institutions Record 84 Percent Research Surge Amid Tribal Health Assessments",
-      "urls": [
-        "https://www.hindustantimes.com/india-news/new-aiims-institutions-record-84-pc-rise-in-research-publications-grants-more-than-double-101796981919109.html",
-        "https://www.aiimsmangalagiri.edu.in",
-        "https://www.aiimsexams.ac.in/otr",
-        "https://aninews.in/news/national/general-news/new-aiims-emerging-as-beacons-of-research-and-innovation-strengthening-india8217s-healthcare-research-ecosystem20261211141748"
-      ],
-      "date": "2026-12-11T23:02:20.791980+00:00"
-    },
-    {
       "title": "Generative AI Market Projects 27.2% Growth As Pharma Giants Accelerate Drug Design",
       "urls": [
         "https://ddw-online.com/this-week-in-drug-discovery-7-11-december-45017-202612",
@@ -5183,7 +5173,15 @@
         "https://llmmodels.org/models/new/2026-12"
       ],
       "date": "2026-12-21T23:02:14.196436+00:00"
+    },
+    {
+      "title": "World Health Organization Calls for Tailored Regulation of Digital Mental Health Tools",
+      "urls": [
+        "https://www.who.int/europe/news/item/25-11-2026-digital-mental-health-technology-needs-a-tailored-regulatory-approach--who-forum-reports",
+        "https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response"
+      ],
+      "date": "2026-12-21T23:31:47.967348+00:00"
     }
   ],
-  "lastUpdated": "2026-12-21T23:02:14.196514+00:00"
+  "lastUpdated": "2026-12-21T23:31:47.967445+00:00"
 }
