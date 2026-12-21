@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "Apple Announces December Software Updates Including Maxon 2D Tools and New Documentary",
-      "urls": [
-        "https://www.apple.com",
-        "https://www.apple.com/uk",
-        "https://appleworld.today/2026/12/software-announcements-for-december-7-11"
-      ],
-      "date": "2026-12-11T20:31:54.439219+00:00"
-    },
-    {
       "title": "IPL Boosts Ecosystem Value by 20 Percent to $11.5 Billion Amid Fan Loyalty Challenges",
       "urls": [
         "https://thehindubusinessline.com/books/reviews/sports/ipl-2026-ecosystem-value-rebounds-20-to-115-billion-but-franchises-struggle-to-cash-in-on-fan-loyalty/article71794149.ece",
@@ -5171,7 +5162,18 @@
         "https://economictimes.indiatimes.com/markets/rbi"
       ],
       "date": "2026-12-21T20:02:31.545107+00:00"
+    },
+    {
+      "title": "SpaceX Halts Starship Flight 16 After Fuel Leak Forces Launch Abort",
+      "urls": [
+        "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt",
+        "https://www.nasaspaceflight.com",
+        "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+        "https://www.jpl.nasa.gov/news",
+        "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station"
+      ],
+      "date": "2026-12-21T20:31:55.955313+00:00"
     }
   ],
-  "lastUpdated": "2026-12-21T20:02:31.545175+00:00"
+  "lastUpdated": "2026-12-21T20:31:55.955384+00:00"
 }
