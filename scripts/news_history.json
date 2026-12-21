@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "Nvidia Acquires Hugging Face for Nearly $13 Billion Amid Growing AI Competition",
-      "urls": [
-        "https://www.cnbc.com/2026/09/03/nvidia-agrees-to-buy-hugging-face-for-almost-13-billion-ai-expansion.html?msockid=26f0b36adb066d571bddab46da226cfb",
-        "https://www.cnbc.com/2026/08/03/hugging-face-china-ai-race-open-models.html?msockid=26f0b36adb066d571bddab46da226cfb",
-        "https://www.cnbc.com/2026/07/30/open-ai-hugging-face-hack-latest.html?msockid=26f0b36adb066d571bddab46da226cfb"
-      ],
-      "date": "2026-12-11T14:31:54.817858+00:00"
-    },
-    {
       "title": "J.P. Nadda Expands Ayushman Bharat Scheme at Arogya Manthan Event",
       "urls": [
         "https://www.india.com/news/india/india-story-indias-last-mile-healthcare-revolution-how-ayushman-bharat-health-and-wellness-centres-and-asha-workers-are-reaching-remote-communities-8550111",
@@ -5189,7 +5180,18 @@
         "https://www.mojeek.com/search?q=Indian+monsoon+climate+impact+weather+forecast+news+breaking+developments+December+2026&fmt=news"
       ],
       "date": "2026-12-21T14:02:17.719913+00:00"
+    },
+    {
+      "title": "Nvidia Acquires Hugging Face for $12.9 Billion to Accelerate Open‑Source AI Platform",
+      "urls": [
+        "https://huggingface.co/blog/state-of-open-models-summer-2026",
+        "https://www.firstpost.com/tech/nvidias-12-9-billion-hugging-face-deal-expands-its-open-source-ai-push-14043015.html",
+        "https://www.livemint.com/ai/what-would-jensen-huang-s-nvidia-exit-mean-for-open-source-ai-hugging-face-ceo-responds-11794555931102.html",
+        "https://huggingface.blog",
+        "https://www.heise.de/news/KI-Modelle-von-OpenAI-haben-Cyberangriff-auf-Hugging-Face-autonom-ausgefuehrt-11372797.html"
+      ],
+      "date": "2026-12-21T14:31:58.195282+00:00"
     }
   ],
-  "lastUpdated": "2026-12-21T14:02:17.719997+00:00"
+  "lastUpdated": "2026-12-21T14:31:58.195345+00:00"
 }
