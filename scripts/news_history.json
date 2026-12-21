@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "Thunder Compute Releases Updated Open Source LLM Ranking, Highlighting Diamond's 81.0 Terminal‑Bench Score",
-      "urls": [
-        "https://www.thundercompute.com/blog/best-open-source-llms",
-        "https://llmgateway.io/timeline",
-        "https://opensourcegen.com/blog/open-source-ai-model-releases-december-2026"
-      ],
-      "date": "2026-12-11T18:31:57.396299+00:00"
-    },
-    {
       "title": "Aiims Indian Medical Research Breakthrough News New Developments December 2026 — Latest Developments and Key Updates",
       "urls": [
         "https://indianexpress.com/article/education/research-publications-in-newer-aiims-jump-84-as-grants-double-iit-tie-ups-expand-11001456",
@@ -5189,7 +5180,18 @@
         "https://casrai.org/news/mistral-5-nano-flash-open-weight-previews-nvidia-2026"
       ],
       "date": "2026-12-21T18:31:53.928130+00:00"
+    },
+    {
+      "title": "CMS Issues New AI Guidelines Restricting Medicare Claims Automation to Protect Patients",
+      "urls": [
+        "https://zacks.com/stock/news/3048525/3-medical-info-systems-stocks-for-2027-as-ai-targets-provider-costs",
+        "https://distance.physiology.med.ufl.edu/about/articles/general/7-medical-sciences-trends-shaping-healthcare-in-2026",
+        "https://www.mojeek.com/search?q=healthcare+technology+innovation+AI+medical+news+key+updates+December+2026&fmt=news",
+        "https://beevr.ai/blog/healthcare-ai-regulation-news-december-2026",
+        "https://www.who.int/news/item/07-12-2026-advancing-ai-for-health--from-innovation-to-impact-through-global-collaboration"
+      ],
+      "date": "2026-12-21T19:02:03.292751+00:00"
     }
   ],
-  "lastUpdated": "2026-12-21T18:31:53.928181+00:00"
+  "lastUpdated": "2026-12-21T19:02:03.292830+00:00"
 }
