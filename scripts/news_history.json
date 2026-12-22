@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "PyTorch Surpasses TensorFlow in Developer Preference and Powers New Transformer Model",
-      "urls": [
-        "https://pytorch.org/blog/driving-the-future-of-open-source-ai-an-update-from-pytorch-foundation-projects",
-        "https://pasqualepillitteri.it/en/news/41793/google-stops-developing-tensorflow-as-pytorch-stays-the-standard",
-        "https://www.secondtalent.com/resources/pytorch-vs-tensorflow-usage-popularity-and-performance"
-      ],
-      "date": "2026-12-12T18:31:38.783010+00:00"
-    },
-    {
       "title": "DEA Finalizes Special Registration Process for Telemedicine Providers Nationwide Under New Guidelines",
       "urls": [
         "https://telehealth.org/news/telehealth-ai-and-digital-health-news-briefs-june-2026",
@@ -5175,7 +5166,19 @@
         "https://en.wikipedia.org/wiki/History_of_climate_change_science"
       ],
       "date": "2026-12-22T18:02:27.431576+00:00"
+    },
+    {
+      "title": "India Surpasses United States as ChatGPT’s Largest Market as Weekly Users Double",
+      "urls": [
+        "https://explainx.ai/blog/india-chatgpt-largest-market-weekly-users-openai-impact-report-agents-83-percent-december-2026",
+        "https://timesofindia.indiatimes.com/technology/tech-news/uidai-is-allowing-citizens-to-make-these-changes-on-aadhaar-free-till-december-31-shares-how-to-and-numbers/articleshow/136912089.cms",
+        "https://www.mojeek.com/search?q=India+open+source+software+community+BharatGPT+news+top+stories+December+2026&fmt=news",
+        "https://en.wikipedia.org/wiki/Artificial_intelligence_industry_in_India",
+        "https://en.wikipedia.org/wiki/Google",
+        "https://indiatoday.in/technology/news/story/india-beats-the-us-to-become-chatgpts-biggest-market-in-the-world-as-weekly-users-double-3065820-2026-12-21"
+      ],
+      "date": "2026-12-22T18:32:27.346864+00:00"
     }
   ],
-  "lastUpdated": "2026-12-22T18:02:27.431650+00:00"
+  "lastUpdated": "2026-12-22T18:32:27.346946+00:00"
 }
