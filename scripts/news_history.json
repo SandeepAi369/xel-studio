@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "BCCI Announces India ODI Squad For England Tour Ahead Of Series",
-      "urls": [
-        "https://www.bcci.tv/news/article/india-s-odi-squad-for-the-england-tour-announced",
-        "https://www.bcci.tv/news/article/indias-squad-for-home-series-against-west-indies-and-roi-squad-for-irani-cup-announced",
-        "https://www.bcci.tv/news/article/indias-odi-and-test-squads-for-new-zealand-tour-announced",
-        "https://www.newsnow.co.uk/h/Sport/Cricket/India",
-        "https://www.bcci.tv/news/article/india-and-india-a-squads-for-new-zealand-tour-announced"
-      ],
-      "date": "2026-12-12T08:32:04.888828+00:00"
-    },
-    {
       "title": "OpenAI Halts GPT‑6 Astra Rollout Citing Strict Safety Standards After Internal Review",
       "urls": [
         "https://openai.com/news/company-announcements",
@@ -5167,7 +5156,14 @@
         "https://sproutsocial.com/insights/social-media-trends"
       ],
       "date": "2026-12-22T08:02:02.274910+00:00"
+    },
+    {
+      "title": "Australia Investigates Major Cyberattack After Extortion Group Claims Data Theft",
+      "urls": [
+        "https://en.wikipedia.org/wiki/2026_Australian_cyberattacks"
+      ],
+      "date": "2026-12-22T08:32:06.402883+00:00"
     }
   ],
-  "lastUpdated": "2026-12-22T08:02:02.275030+00:00"
+  "lastUpdated": "2026-12-22T08:32:06.402947+00:00"
 }
