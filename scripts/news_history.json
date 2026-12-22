@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "title": "Google Highlights PyTorch Bugs While PyTorch Foundation Expands Cloud Support",
-      "urls": [
-        "https://pytorch.org",
-        "https://news.sulat.com/2026/12/12/tensorflow-release-post"
-      ],
-      "date": "2026-12-12T05:02:04.037103+00:00"
-    },
-    {
       "title": "Delhi High Court Revives Disabled Man’s Abuse Claim Against Ex‑Wife, Citing Unjustifiable Allegations",
       "urls": [
         "https://insightsonindia.com/2026/12/11/upsc-current-affairs-11-december-2026",
@@ -5164,7 +5156,18 @@
         "https://khelnow.com/wwe/wwe-raw-live-results-december-21-202612"
       ],
       "date": "2026-12-22T04:32:11.871640+00:00"
+    },
+    {
+      "title": "Five AI Labs Release Seven Models In Eleven Days After Two‑Week Pause",
+      "urls": [
+        "https://new.iaidl.org/blog/ai-news-december-2026-models-agents-and-safety-shifts-2026-12-01",
+        "https://modelpick.dev/news/archive/2026-12",
+        "https://contextstudios.ai/blog/open-ai-models-december-2026",
+        "https://aitoolly.com/ai-news/2026-12-22",
+        "https://fourweekmba.com/ai-model-releases-december-2026-seven-in-11-days"
+      ],
+      "date": "2026-12-22T05:02:19.083512+00:00"
     }
   ],
-  "lastUpdated": "2026-12-22T04:32:11.871717+00:00"
+  "lastUpdated": "2026-12-22T05:02:19.083593+00:00"
 }
