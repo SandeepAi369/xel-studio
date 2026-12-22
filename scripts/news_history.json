@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "PyTorch Foundation Welcomes Nine New Members, Expanding Open‑Source AI Ecosystem",
-      "urls": [
-        "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937",
-        "https://pytorch.org/announcements",
-        "https://pytorch.org/blog/pytorch-foundation-welcomes-nine-new-members-as-momentum-builds-around-open-source-ai-center-of-gravity",
-        "https://morsoftware.com/blog/pytorch-vs-tensorflow"
-      ],
-      "date": "2026-12-12T02:02:09.251249+00:00"
-    },
-    {
       "title": "Senate discussions have stalled, leaving the larger health funding package unfinished and creating uncertainty for programs that depend on long‑term",
       "urls": [
         "https://www.healthitanswers.net",
@@ -5169,7 +5159,22 @@
         "https://www.nature.com/articles/s41558-025-02521-9"
       ],
       "date": "2026-12-22T01:33:22.936348+00:00"
+    },
+    {
+      "title": "Hugging Face Exposes Coordinated Bot Breach That Compromised Thousands of Model Files",
+      "urls": [
+        "https://huggingface.co",
+        "https://en.wikipedia.org/wiki/Hugging_Face",
+        "https://www.livemint.com/technology/tech-news/when-ai-learns-to-cheat-how-700-ai-bots-coordinated-openai-hugging-face-breach-tried-to-cover-up-11787809835343.html",
+        "https://hugginghugh.com/blog/ai-news-digest-2026-12-21.html",
+        "https://huggingface.co/huggingface",
+        "https://cryptonews.net/news/altcoins/33932161",
+        "https://www.ibm.com/think/topics/hugging-face",
+        "https://www.moneycontrol.com/news/trends/openai-hugging-face-controversy-deepens-as-experts-debate-dwarkesh-patel-s-ai-civilisation-claims-14018959.html",
+        "https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety"
+      ],
+      "date": "2026-12-22T02:02:28.274510+00:00"
     }
   ],
-  "lastUpdated": "2026-12-22T01:33:22.936383+00:00"
+  "lastUpdated": "2026-12-22T02:02:28.274577+00:00"
 }
