@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "Senate discussions have stalled, leaving the larger health funding package unfinished and creating uncertainty for programs that depend on long‑term",
-      "urls": [
-        "https://www.healthitanswers.net",
-        "https://ajmc.com/view/health-equity-access-weekly-roundup-december-11-2026",
-        "https://tigahealth.com/digitalization-of-healthcare-december-2026-newsletter",
-        "https://lexology.com/library/detail.aspx?g=648c6885-a33a-49c3-ad1c-775751f98fff"
-      ],
-      "date": "2026-12-12T02:31:42.827574+00:00"
-    },
-    {
       "title": "Federal Reserve Raises Interest Rate Outlook Amid Twelve-Month Lag Concerns",
       "urls": [
         "https://economician.com/outlooks/global-economic-outlook-december-2026",
@@ -5174,7 +5164,17 @@
         "https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety"
       ],
       "date": "2026-12-22T02:02:28.274510+00:00"
+    },
+    {
+      "title": "AIIMS Reports 84 Percent Surge in Research Publications Across New Institutions",
+      "urls": [
+        "https://www.hindustantimes.com/india-news/new-aiims-institutions-record-84-pc-rise-in-research-publications-grants-more-than-double-101796981919109.html",
+        "https://indianexpress.com/article/education/research-publications-in-newer-aiims-jump-84-as-grants-double-iit-tie-ups-expand-11001456",
+        "https://timesofindia.indiatimes.com/city/delhi/from-cancer-screening-to-eye-care-aiims-pushes-ai-in-healthcare/articleshow/136766928.cms",
+        "https://www.theweek.in/wire-updates/national/2026/12/11/new-aiims-institutions-record-84-pc-rise-in-research-publications-grants-more-than-double.html"
+      ],
+      "date": "2026-12-22T02:32:19.333703+00:00"
     }
   ],
-  "lastUpdated": "2026-12-22T02:02:28.274577+00:00"
+  "lastUpdated": "2026-12-22T02:32:19.333782+00:00"
 }
