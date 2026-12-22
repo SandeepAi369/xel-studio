@@ -1,25 +1,6 @@
 {
   "entries": [
     {
-      "title": "DEA Finalizes Special Registration Process for Telemedicine Providers Nationwide Under New Guidelines",
-      "urls": [
-        "https://telehealth.org/news/telehealth-ai-and-digital-health-news-briefs-june-2026",
-        "https://www.mojeek.com/search?q=telemedicine+digital+health+innovation+news+latest+updates+December+2026&fmt=news",
-        "https://www.dea.gov/press-releases/2026/12/02/dea-finalizes-special-registration-for-telemedicine-establishing"
-      ],
-      "date": "2026-12-12T19:03:36.841656+00:00"
-    },
-    {
-      "title": "MeitY Highlights Rapid Advances in Advanced AI Models Shaping India’s Tech Landscape",
-      "urls": [
-        "https://www.hindustantimes.com/india-news/meity-cites-developments-in-advanced-ai-models-as-consultation-paper-delayed-101796550934485.html",
-        "https://prsindia.org/files/budget/budget_parliament/2026/DFG_Analysis_2026-27_MeITY.pdf",
-        "https://icrier.org/pdf/State_of_India_Digital_Economy_Report_2026.pdf",
-        "https://ecms.meity.gov.in"
-      ],
-      "date": "2026-12-12T19:31:47.330912+00:00"
-    },
-    {
       "title": "Telangana Health Officials Report Zero New Nipah Cases After Extensive Testing",
       "urls": [
         "https://www.ey.com/en_gl/insights/geostrategy/geostrategic-analysis",
@@ -5188,7 +5169,21 @@
         "https://www.newkerala.com/news/a/new-aiims-emerging-as-beacons-research-innovation-strengthening-506.htm"
       ],
       "date": "2026-12-22T19:02:14.542818+00:00"
+    },
+    {
+      "title": "Anthropic Blocks Claude Pretraining Use, Tightens Model Constitution Amid Industry Criticism",
+      "urls": [
+        "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26",
+        "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+        "https://www.anthropic.com",
+        "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "https://claude.ai",
+        "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-updates-claudes-constitution-ai-agents-must-report-misconduct-seek-human-approval-and-stop-when-a-task-isnt-safe/articleshow/136939530.cms",
+        "https://claude.com",
+        "https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai"
+      ],
+      "date": "2026-12-22T19:31:55.554289+00:00"
     }
   ],
-  "lastUpdated": "2026-12-22T19:02:14.542905+00:00"
+  "lastUpdated": "2026-12-22T19:31:55.554356+00:00"
 }
