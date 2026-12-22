@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "India Expands Ultra-Mega Solar Parks to Boost Renewable Share and Meet Net‑Zero Goal",
-      "urls": [
-        "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc2025122714101.pdf",
-        "https://www.iea.org/news/indias-rapid-renewables-growth-is-strengthening-its-role-in-global-energy-markets-iea-report-finds",
-        "https://www.theweek.in/news/sci-tech/2026/12/10/bioenergy-indias-missing-piece-in-the-net-zero-puzzle.html"
-      ],
-      "date": "2026-12-12T18:01:55.089113+00:00"
-    },
-    {
       "title": "PyTorch Surpasses TensorFlow in Developer Preference and Powers New Transformer Model",
       "urls": [
         "https://pytorch.org/blog/driving-the-future-of-open-source-ai-an-update-from-pytorch-foundation-projects",
@@ -5171,7 +5162,20 @@
         "https://www.thehindu.com/education/news-from-the-world-of-education-december-16-2026/article71824450.ece"
       ],
       "date": "2026-12-22T17:31:58.133774+00:00"
+    },
+    {
+      "title": "Human‑Caused Climate Change Amplifies 2026 El Niño Sixfold, Raising Global Weather Risks",
+      "urls": [
+        "https://www.unimelb.edu.au/newsroom/news/2026/december/climate-change-made-record-breaking-el-nino-six-times-more-likely,-study-finds",
+        "https://news.climate.columbia.edu/2026/12/21/year-in-review-top-stories-of-2026",
+        "https://skepticalscience.com/2026-SkS-Weekly-News-Roundup_51.html",
+        "https://insideclimatenews.org/news/21122026/inside-climate-podcast-2026-recap",
+        "https://www.sciencedaily.com/news/earth_climate",
+        "https://www.mojeek.com/search?q=climate+change+global+warming+research+news+today+top+stories+December+2026&fmt=news",
+        "https://en.wikipedia.org/wiki/History_of_climate_change_science"
+      ],
+      "date": "2026-12-22T18:02:27.431576+00:00"
     }
   ],
-  "lastUpdated": "2026-12-22T17:31:58.133832+00:00"
+  "lastUpdated": "2026-12-22T18:02:27.431650+00:00"
 }
