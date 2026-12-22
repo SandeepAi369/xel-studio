@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "Hugging Face Launches Forge V2.0 Cluster‑Scale RL System Behind MiniMax M4",
-      "urls": [
-        "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-        "https://huggingface.co/blog",
-        "https://www.cnbc.com/2026/08/03/hugging-face-china-ai-race-open-models.html"
-      ],
-      "date": "2026-12-12T14:31:51.702069+00:00"
-    },
-    {
       "title": "CDC Updates Mental Health Resource Page with Latest Guidance and Data",
       "urls": [
         "https://www.eurekalert.org/news-releases/1154917",
@@ -5172,7 +5163,18 @@
         "https://www.worldwildlife.org/news/stories/conservation-highlights-of-2026"
       ],
       "date": "2026-12-22T14:02:26.016094+00:00"
+    },
+    {
+      "title": "Mistral AI Releases Mistral 5 Nano and Flash Models to Expand Open-Weight Ecosystem",
+      "urls": [
+        "https://www.digitimes.com/news/a20261221PD200/mistral-ai-startup-nvidia-cost-cybersecurity.html",
+        "https://www.tagesschau.de/wirtschaft/digitales/mistral-arthur-mensch-100.html",
+        "https://mistral.ai/news/mistral-5",
+        "https://www.forbes.com/sites/iainmartin/2026/04/16/how-frances-mistral-built-a-14-billion-ai-empire-by-not-being-american",
+        "https://techtimes.com/articles/332811/20261221/mistral-5-flash-preview-tops-non-chinese-open-models-firms-above-1b-revenue-must-buy-license.htm"
+      ],
+      "date": "2026-12-22T14:32:33.640777+00:00"
     }
   ],
-  "lastUpdated": "2026-12-22T14:02:26.016168+00:00"
+  "lastUpdated": "2026-12-22T14:32:33.640851+00:00"
 }
