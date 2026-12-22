@@ -1,21 +1,6 @@
 {
   "entries": [
     {
-      "title": "Hyderabad officials plan to upgrade existing stadiums and training facilities, allocating ₹1.2 billion for infrastructure improvements to meet Commonwealth Games",
-      "urls": [
-        "https://olympic.ind.in",
-        "https://sports.yahoo.com/articles/dakar-2026-youth-olympics-games-112959412.html",
-        "https://www.newindianexpress.com/opinion/2026/Dec/10/india-playing-the-long-game-for-2036-olympic-dream",
-        "https://olympic.ind.in/news/glasgow-2026-the-minds-behind-indias-champions",
-        "https://www.olympics.com/en/news/asian-games-2026-live-scores-updates-results-india-october-3",
-        "https://www.outlookindia.com/sports/others/india-at-dakar-2026-youth-olympic-games-full-list-athletes-indian-contingent-all-you-need-to-know",
-        "https://indianexpress.com/article/sports/neeraj-chopra-returns-to-training-ahead-of-2027-season-11001375",
-        "https://indianexpress.com/about/india-olympics",
-        "https://khelnow.com/indian-sports-calendar-schedule/indian-sports-calendar-december-202611"
-      ],
-      "date": "2026-12-12T04:31:38.528539+00:00"
-    },
-    {
       "title": "Google Highlights PyTorch Bugs While PyTorch Foundation Expands Cloud Support",
       "urls": [
         "https://pytorch.org",
@@ -5168,7 +5153,18 @@
         "https://applescoop.org/story/every-ai-model-in-order-gpt-claude-gemini-llama-release-dates"
       ],
       "date": "2026-12-22T04:02:14.251243+00:00"
+    },
+    {
+      "title": "Sportstar Reports Andhra Edge Himachal, Tamil Nadu Crushes Telangana in State Championships",
+      "urls": [
+        "https://thehindu.com/news/the-hindu-morning-digest-december-22-2026/article71842983.ece",
+        "https://newsbreak.com/12-news-524537/5082352845338-12sports-locker-room-december-20-2026",
+        "https://www.mojeek.com/search?q=football+soccer+basketball+cricket+incredible+play+news+top+stories+December+2026&fmt=news",
+        "https://sportstar.thehindu.com/other-sports/indian-sports-updates-wrap-december-19-saturday-results-today-headlines-india-games/article71834558.ece",
+        "https://khelnow.com/wwe/wwe-raw-live-results-december-21-202612"
+      ],
+      "date": "2026-12-22T04:32:11.871640+00:00"
     }
   ],
-  "lastUpdated": "2026-12-22T04:02:14.251338+00:00"
+  "lastUpdated": "2026-12-22T04:32:11.871717+00:00"
 }
