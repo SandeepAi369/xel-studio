@@ -1,26 +1,6 @@
 {
   "entries": [
     {
-      "title": "OpenAI Halts GPT‑6 Astra Rollout Citing Strict Safety Standards After Internal Review",
-      "urls": [
-        "https://openai.com/news/company-announcements",
-        "https://www.bbc.com/news/articles/cm5y5nynl75ko",
-        "https://openai.com/api"
-      ],
-      "date": "2026-12-12T09:02:04.778655+00:00"
-    },
-    {
-      "title": "Linux Powers New Open‑Weight AI Models Qwen4 and MiniMax M4 for Wider Adoption",
-      "urls": [
-        "https://www.thecodew.com/2026/12/open-source-watch-december-10.html",
-        "https://lwn.net/Articles/1051808",
-        "https://www.linuxfoundation.org/blog/linux-foundation-newsletter-december-2025",
-        "https://linux.slashdot.org",
-        "https://linuxtoday.com/blog/the-december-2026-issue-of-the-pclinuxos-magazine"
-      ],
-      "date": "2026-12-12T09:31:41.136682+00:00"
-    },
-    {
       "title": "Linux Open Source Software Community News New Developments December 2026 — Latest Developments and Key Updates",
       "urls": [
         "https://gamingonlinux.com/2026/12/check-out-some-positively-rated-native-linux-games-from-early-december-2026"
@@ -5173,7 +5153,17 @@
         "https://www.livemint.com/ai/these-ai-glasses-can-make-online-payments-via-upi-what-jio-has-for-you-from-india-mobile-congress-2026-11791556238829.html"
       ],
       "date": "2026-12-22T09:02:01.696329+00:00"
+    },
+    {
+      "title": "American Printing House Hosts Four-Hour Virtual National Coding Symposium for DeafBlind Community",
+      "urls": [
+        "https://www.tavip.org.uk/tavip-december-2026-news-and-updates",
+        "https://www.mojeek.com/search?q=visually+impaired+blind+students+assistive+technology+news+key+updates+December+2026&fmt=news",
+        "https://www.aph.org",
+        "https://www.tandfonline.com/doi/pdf/10.1080/10400435.2026.2636752"
+      ],
+      "date": "2026-12-22T09:32:07.737316+00:00"
     }
   ],
-  "lastUpdated": "2026-12-22T09:02:01.696388+00:00"
+  "lastUpdated": "2026-12-22T09:32:07.737380+00:00"
 }
