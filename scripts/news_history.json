@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "TRACE Act Introduces New Rules to Track Open‑Weight AI Model Downloads",
-      "urls": [
-        "https://www.explainx.ai/news",
-        "https://kombitz.com/2026/12/12/ai-image-video-model-news-roundup-december-12-2026",
-        "https://aitoolly.com/ai-news/2026-12-13",
-        "https://releasebot.io/updates/openai",
-        "https://aitoolsrecap.com/Blog/ai-news-december-13-2026"
-      ],
-      "date": "2026-12-13T18:31:43.799128+00:00"
-    },
-    {
       "title": "LLMs Flag 97 Percent of Urgent Patient Portal Messages, Boosting Hospital Workflow",
       "urls": [
         "https://healthcareittoday.com/2026/12/13/bonus-features-december-13-2026-llms-can-flag-97-of-portal-messages-physicians-consider-urgent-onc-says-76-of-hospitals-engage-in-interoperable-exchange-plus-30-more-stories",
@@ -5196,7 +5185,18 @@
         "https://www.mobec.io/blog/india-ev-policy-2026-mobec"
       ],
       "date": "2026-12-23T18:02:21.876024+00:00"
+    },
+    {
+      "title": "European Commission Reviews Nvidia's Hugging Face Deal Amid AI Competition Concerns",
+      "urls": [
+        "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+        "https://en.wikipedia.org/wiki/2026_cyberattacks_by_rogue_OpenAI_agents",
+        "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22",
+        "https://fortune.com/2026/12/22/a-fast-rising-openai-executive-is-under-fire-after-safety-related-lawsuit-questions-her-leadership",
+        "https://casrai.org/news/european-commission-review-nvidia-hugging-face-acquisition-2026"
+      ],
+      "date": "2026-12-23T18:32:17.859055+00:00"
     }
   ],
-  "lastUpdated": "2026-12-23T18:02:21.876103+00:00"
+  "lastUpdated": "2026-12-23T18:32:17.859130+00:00"
 }
