@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "Hugging Face Expands Ecosystem With Datasets, Spaces and Community BitTorrent Model Archive",
-      "urls": [
-        "https://huggingface.co/docs",
-        "https://labelyourdata.com/articles/machine-learning/hugging-face",
-        "https://explainx.ai/blog/openface-permanent-archive-open-source-ai-models-bittorrent-december-2026",
-        "https://www.kdnuggets.com/10-hugging-face-models-worth-knowing-in-2026"
-      ],
-      "date": "2026-12-13T10:02:00.066590+00:00"
-    },
-    {
       "title": "European Commission Proposes New Measures to Accelerate Renewable Energy and Battery Storage Across EU",
       "urls": [
         "https://thecodew.com/2026/12/green-technology-watch-december-11.html",
@@ -5204,7 +5194,16 @@
         "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1833853/full"
       ],
       "date": "2026-12-23T09:32:03.061840+00:00"
+    },
+    {
+      "title": "Healthcare Organizations Lag on AI Policy as Physicians Demand Technology",
+      "urls": [
+        "https://prweb.com/releases/the-healthcare-technology-report-announces-the-top-healthcare-software-and-ai-companies-of-2026-302969336.html",
+        "https://www.mojeek.com/search?q=healthcare+technology+innovation+AI+medical+news+fresh+announcements+December+2026&fmt=news",
+        "https://healthcareittoday.com/2026/12/06/bonus-features-december-6-2026-75-of-pcps-say-ai-is-necessary-for-financial-and-operational-stability-two-thirds-of-healthcare-orgs-lack-a-completed-board-level-ai-policy-plus-2"
+      ],
+      "date": "2026-12-23T10:02:08.433206+00:00"
     }
   ],
-  "lastUpdated": "2026-12-23T09:32:03.061904+00:00"
+  "lastUpdated": "2026-12-23T10:02:08.433266+00:00"
 }
