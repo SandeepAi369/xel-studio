@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "SpaceX Moves Starship Flight 16 Launch Window Earlier This Year",
-      "urls": [
-        "https://newspaceeconomy.ca/2026/12/11/starship-flight-16-december-20-provisional-launch-date",
-        "https://www.nasaspaceflight.com/news/spacex",
-        "https://www.nasa.gov/mission/nasas-spacex-crew-13"
-      ],
-      "date": "2026-12-13T08:01:52.695048+00:00"
-    },
-    {
       "title": "BBC Sport Publishes Comprehensive December 2026 Football Scores and Fixtures Schedule",
       "urls": [
         "https://newsbreak.com/news/5063042732308-sports-business-daily-executive-transactions-december-11-2026",
@@ -5211,7 +5202,17 @@
         "https://tigahealth.com/digitalization-of-healthcare-december-2026-newsletter"
       ],
       "date": "2026-12-23T07:31:57.103736+00:00"
+    },
+    {
+      "title": "NASA Awards Six Moon Base Transport Contracts to Advance Lunar Surface Operations",
+      "urls": [
+        "https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html",
+        "https://nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars",
+        "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad",
+        "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-technology-science-projects"
+      ],
+      "date": "2026-12-23T08:02:08.875210+00:00"
     }
   ],
-  "lastUpdated": "2026-12-23T07:31:57.103774+00:00"
+  "lastUpdated": "2026-12-23T08:02:08.875281+00:00"
 }
