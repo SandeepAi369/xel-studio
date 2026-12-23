@@ -1,33 +1,6 @@
 {
   "entries": [
     {
-      "title": "Trump Administration Approves Nearly 900,000 AI Chip Shipments to China Over Six Months",
-      "urls": [
-        "https://www.distillintelligence.com/briefings/semiconductors-ai-chips-2026-12-11",
-        "https://www.hindustantimes.com/world-news/us-news/trump-administration-approved-nearly-900-000-nvidia-and-amd-ai-chip-shipments-to-china-in-six-months-house-committee-101795121418297.html",
-        "https://www.thecodew.com/2026/12/semiconductor-watch-december-7.html",
-        "https://www.techpowerup.com/review/future-hardware-releases",
-        "https://emergent.sh/news/nvidia-announces-major-ai-hardware-update",
-        "https://hakia.com/tech-insights/ai-chip-wars",
-        "https://finance.yahoo.com/technology/ai/articles/anthropic-claude-mythos-brought-amd-160544510.html",
-        "https://www.fool.com/investing/2026/12/08/not-nvidia-not-amd-this-is-the-artificial-intelligence-ai-semiconductor-stock-id-buy-and-hold-for-a-decade",
-        "https://www.hindustantimes.com/world-news/us-news/chip-stocks-decline-why-nvidia-amd-micron-and-sk-hynix-shares-are-falling-101783952497001.html"
-      ],
-      "date": "2026-12-13T09:02:15.136810+00:00"
-    },
-    {
-      "title": "Ayushman Bharat Digital Mission Crosses 93 Crore Records, Expanding Nationwide Health Access",
-      "urls": [
-        "https://health.economictimes.indiatimes.com/news/policy/ayushman-bharat-accounts-exceed-93-cr-105-cr-health-records-linked-health-ministry/132323186",
-        "https://www.medindia.net/news/healthwatch/ayushman-bharat-digital-mission-transforming-healthcare-in-india-218914-1.htm",
-        "https://ddnews.gov.in/en/tag/ayushman-bharat-pradhan-mantri-jan-arogya-yojana",
-        "https://newsonair.gov.in/ayushman-bharat-digital-mission-crosses-landmark-milestone-of-90-crore-abhas",
-        "https://www.digitalhealthnews.com/category/nha-news",
-        "https://www.indianmedicalpanel.com/kh-post/ayushman-bharat-enters-next-phase-as-centre-reviews-progress-and-strengthens-focus-on-digital-health-ai-and-sustainable-healthcare"
-      ],
-      "date": "2026-12-13T09:31:52.652471+00:00"
-    },
-    {
       "title": "Hugging Face Expands Ecosystem With Datasets, Spaces and Community BitTorrent Model Archive",
       "urls": [
         "https://huggingface.co/docs",
@@ -5221,7 +5194,17 @@
         "https://www.anthropic.com/research"
       ],
       "date": "2026-12-23T09:02:05.571486+00:00"
+    },
+    {
+      "title": "Frontiers Publishes Review of Artificial Intelligence Supported Therapeutic Interventions Study",
+      "urls": [
+        "https://www.newham.gov.uk/downloads/file/11702/december-autism-newsletter-2026",
+        "https://www.mojeek.com/search?q=autism+neurodiversity+technology+support+news+key+updates+December+2026&fmt=news",
+        "https://www.thecut.com/article/neurodivergence-is-a-main-character-in-2026s-big-tech-media.html",
+        "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1833853/full"
+      ],
+      "date": "2026-12-23T09:32:03.061840+00:00"
     }
   ],
-  "lastUpdated": "2026-12-23T09:02:05.571558+00:00"
+  "lastUpdated": "2026-12-23T09:32:03.061904+00:00"
 }
