@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "All India Institute of Medical Sciences Launches Updated Online Examination Portal for Candidates",
-      "urls": [
-        "https://www.aiimsexams.ac.in/info/Recruitments_new.html",
-        "https://aera.aiimsexams.ac.in/auth/login",
-        "https://indianexpress.com/about/aiims"
-      ],
-      "date": "2026-12-13T07:31:45.267100+00:00"
-    },
-    {
       "title": "SpaceX Moves Starship Flight 16 Launch Window Earlier This Year",
       "urls": [
         "https://newspaceeconomy.ca/2026/12/11/starship-flight-16-december-20-provisional-launch-date",
@@ -5211,7 +5202,16 @@
         "https://swktech.com/swk-december-2026-cybersecurity-news-recap"
       ],
       "date": "2026-12-23T07:02:16.210991+00:00"
+    },
+    {
+      "title": "Telemedicine Digital Health Innovation News Top Stories December 2026 — Latest Developments and Key Updates",
+      "urls": [
+        "https://www.dynamitenews.com/health/10-medical-innovations-that-defined-healthcare-2026",
+        "https://www.sermo.com/resources/future-of-telemedicine",
+        "https://tigahealth.com/digitalization-of-healthcare-december-2026-newsletter"
+      ],
+      "date": "2026-12-23T07:31:57.103736+00:00"
     }
   ],
-  "lastUpdated": "2026-12-23T07:02:16.211047+00:00"
+  "lastUpdated": "2026-12-23T07:31:57.103774+00:00"
 }
