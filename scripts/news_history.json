@@ -1,31 +1,6 @@
 {
   "entries": [
     {
-      "title": "Gemini 4 Argon Launches Frontier AI Model to Streamline Complex Software Workflows",
-      "urls": [
-        "https://www.heise.de/news/Gemini-4-Neon-macht-Googles-Spitzenmodell-Konkurrenz-11530483.html",
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon",
-        "https://www.theinformation.com/articles/googles-new-ai-models-powering-return-rival-anthropic-openai",
-        "https://deepmind.google/models/gemini"
-      ],
-      "date": "2026-12-13T19:31:59.804889+00:00"
-    },
-    {
-      "title": "UK Foreign Secretary Miliband Congratulates Yair Lapid on New Israeli Government",
-      "urls": [
-        "https://yahoo.com/news/politics/articles/sound-off-december-13-2026-090000912.html",
-        "https://apnews.com/projects/elections-2026",
-        "https://foxnews.com/elections/2026/midterm-results",
-        "https://democracynow.org/2026/12/11/headlines",
-        "https://timesofisrael.com/liveblog-december-12-2026",
-        "https://realtimedemtrends.substack.com/p/democracy-trends-weekly-analysis-85f",
-        "https://www.mojeek.com/search?q=election+democracy+political+news+today+key+updates+December+2026&fmt=news",
-        "https://democracynow.org/shows/2026/12/10",
-        "https://en.wikipedia.org/wiki/2026_Ladakh_local_elections"
-      ],
-      "date": "2026-12-13T20:01:53.268423+00:00"
-    },
-    {
       "title": "Forbes Digital Assets Expands Web3 Coverage With Daily Updates and Expert Commentary",
       "urls": [
         "https://www.forbes.com/digital-assets/news/web3",
@@ -5210,7 +5185,18 @@
         "https://www.theweek.in/news/india/2026/12/21/india-deep-tech-ecosystem-technology-innovation.html"
       ],
       "date": "2026-12-23T19:31:53.884212+00:00"
+    },
+    {
+      "title": "UN Aid Reaches 95 Million People As Yemen Displacement Threatens To Double",
+      "urls": [
+        "https://www.nps.gov/deva/learn/nature/december-2026-flooding.htm",
+        "https://news.un.org/en/story/2026/12/1169058",
+        "https://reliefweb.int/report/romania/unhcr-romania-ukraine-refugee-situation-weekly-update-227-21-december-2026",
+        "https://allafrica.com/stories/202612210176.html",
+        "https://www.mojeek.com/search?q=refugee+migration+humanitarian+crisis+news+key+updates+December+2026&fmt=news"
+      ],
+      "date": "2026-12-23T20:02:02.243696+00:00"
     }
   ],
-  "lastUpdated": "2026-12-23T19:31:53.884282+00:00"
+  "lastUpdated": "2026-12-23T20:02:02.243762+00:00"
 }
