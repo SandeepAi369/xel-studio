@@ -1,27 +1,6 @@
 {
   "entries": [
     {
-      "title": "BharatGPT Creator Says Maths PhD Shortage Is Real Issue Yet Not Barrier to AI Development",
-      "urls": [
-        "https://indianexpress.com/article/explained/explained-sci-tech/bharatgpt-creator-explains-india-ai-prospects-10536549",
-        "https://dailytips.in/tech/ai/india-launches-bharatgpt-2-sovereign-ai-model-as-government-and-startups-race-to-build-homegrown-language-intelligence",
-        "https://analyticsindiamag.com/ai-trends/18-most-downloaded-open-source-indian-ai-models"
-      ],
-      "date": "2026-12-13T23:02:27.827848+00:00"
-    },
-    {
-      "title": "CDC Releases Drug Misuse Guide Highlighting Risks of Adderall Vicodin and Xanax",
-      "urls": [
-        "https://moleculeai.substack.com/p/moleculeai-newsletter-december-2026",
-        "https://mindandmachineweekly.substack.com/p/mind-and-machine-weekly-13-december",
-        "https://intuitionlabs.ai/articles/ai-discovered-drugs-clinical-trials-2026",
-        "https://www.cdc.gov/free-mind/about-substances/index.html",
-        "https://en.wikipedia.org/wiki/Drug_discovery",
-        "https://pharmaphorum.com/news/ai-drug-discovery-development-news-watch-october-2026"
-      ],
-      "date": "2026-12-13T23:31:46.827679+00:00"
-    },
-    {
       "title": "OpenAI Unveils GPT‑6.3 Astra With Built‑In Audio and Video Capabilities",
       "urls": [
         "https://killtheai.com/news/top-10-ai-news-today-december-12-2026",
@@ -5214,7 +5193,17 @@
         "https://morsoftware.com/blog/pytorch-vs-tensorflow"
       ],
       "date": "2026-12-23T23:02:09.943764+00:00"
+    },
+    {
+      "title": "India‑US Trade Pact Secures Tariff‑Free Access as Export Growth Hits $38.5 Billion",
+      "urls": [
+        "https://etedge-insights.com/featured-insights/geopolitics-and-strategy/india-us-trade-pact-to-retain-tariff-free-access-for-indian-generic-medicines",
+        "https://www.business-standard.com/economy/news/india-s-exports-rise-1-8-to-38-51-bn-in-dec-trade-deficit-widens-126011500549_1.html",
+        "https://travellemming.com/seattle-itinerary",
+        "https://www.theworldwasherefirst.com/seattle-itinerary"
+      ],
+      "date": "2026-12-23T23:32:18.021121+00:00"
     }
   ],
-  "lastUpdated": "2026-12-23T23:02:09.943812+00:00"
+  "lastUpdated": "2026-12-23T23:32:18.021198+00:00"
 }
