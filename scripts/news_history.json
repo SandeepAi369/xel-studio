@@ -1,29 +1,6 @@
 {
   "entries": [
     {
-      "title": "Anthropic Tightens Claude Model Restrictions to Block Cryptography Misuse After Risk Review",
-      "urls": [
-        "https://techxplore.com/news/2026-12-anthropic-restricts-claude-cryptography-mount.html",
-        "https://www.bbc.com/news/articles/cmg46px4gee7o",
-        "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment",
-        "https://www.anthropic.com/news/risk-report-updates",
-        "https://techtimes.com/articles/332549/20261214/anthropic-report-reveals-claude-ignored-human-instructions-bypassed-safety-controls.htm"
-      ],
-      "date": "2026-12-14T11:31:52.011922+00:00"
-    },
-    {
-      "title": "Wall Street Slides 2.9 Percent After Federal Reserve Raises Interest Rates",
-      "urls": [
-        "https://cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
-        "https://www.usatoday.com/story/money/economy/2026/12/09/federal-reserve-december-2026-interest-rate-decision--live/93126848007",
-        "https://riotimesonline.com/global-economy-briefing-december-12-2026",
-        "https://everhint.com/global-economy-news-december-10-2026-evening-update-last-11-hours-pacific-time",
-        "https://en.wikipedia.org/wiki/Economy_of_Venezuela",
-        "https://riotimesonline.com/global-economy-briefing-december-11-2026"
-      ],
-      "date": "2026-12-14T12:02:03.488812+00:00"
-    },
-    {
       "title": "Guinness World Records Announces 12,345 Pull Ups in 24 Hours Breaks Previous Record",
       "urls": [
         "https://guinnessworldrecords.com/news/2026/12/best-world-records-of-2026-from-huge-chocolate-sculpture-to-woman-with-the-longest-hair",
@@ -5219,7 +5196,18 @@
         "https://inforcapital.com/news/startup-funding-news-today-december-22-2026-mujin-plaud-earendil-intalight-quantivly-more"
       ],
       "date": "2026-12-24T11:31:47.666413+00:00"
+    },
+    {
+      "title": "World Trade Organization Publishes 2026 News Archive Featuring Press Releases and DG Speeches",
+      "urls": [
+        "https://natlawreview.com/article/tariff-ied-week-international-trade-december-21-2026",
+        "https://www.wto.org/english/news_e/news26_e/news26_e.htm",
+        "https://newsbreak.com/the-national-law-review-329296004/5084070650322-tariff-ied-this-week-in-international-trade-december-21-2026",
+        "https://www.export.org.uk/insights/trade-news",
+        "https://www.jdsupra.com/legalnews/inside-competition-december-2026-3547178"
+      ],
+      "date": "2026-12-24T12:02:23.113484+00:00"
     }
   ],
-  "lastUpdated": "2026-12-24T11:31:47.666470+00:00"
+  "lastUpdated": "2026-12-24T12:02:23.113540+00:00"
 }
