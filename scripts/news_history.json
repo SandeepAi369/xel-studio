@@ -1,28 +1,6 @@
 {
   "entries": [
     {
-      "title": "Pudu Robotics Unveils Upgraded D9 Humanoid at GITEX Global Showcasing Expanded Portfolio",
-      "urls": [
-        "https://blog.mean.ceo/robotics-trends-december-2026",
-        "https://www.mojeek.com/search?q=robotics+automation+humanoid+robot+news+key+updates+December+2026&fmt=news",
-        "https://en.wikipedia.org/wiki/Robot_Operating_System",
-        "https://wisevoter.com/world/us/2026/12/12/tesla-optimus-robot-production-ramp-december",
-        "https://humanoidroboticstechnology.com/articles/top-12-humanoid-robots-of-2026",
-        "https://www.robotics247.com/article/pudu-robotics-unveils-upgraded-d9-humanoid-and-showcases-robot-portfolio-at-gitex-global-2026"
-      ],
-      "date": "2026-12-14T09:02:10.609768+00:00"
-    },
-    {
-      "title": "Air Canada Purchases Thirty‑Five Powered Seat Lifts to Boost Wheelchair Accessibility",
-      "urls": [
-        "https://accessibe.com/blog/10-life-changing-technologies-for-people-with-disabilities",
-        "https://www.mojeek.com/search?q=accessible+technology+innovations+disabled+people+news+this+week+December+2026&fmt=news",
-        "https://theworldisaccessible.com/accessible-travel-news-roundup-december-6-2026",
-        "https://en.wikipedia.org/wiki/Accessibility"
-      ],
-      "date": "2026-12-14T09:31:45.290198+00:00"
-    },
-    {
       "title": "Mozilla Partners With Mistral to Integrate Open‑Weight AI Models Into Firefox Smart Window",
       "urls": [
         "https://infoq.com/news/2026/11/mozilla-mistral-ai-smart-window"
@@ -5215,7 +5193,20 @@
         "https://cnbc.com/amp/2026/12/21/briefing-room-chip-exports-nvidia.html"
       ],
       "date": "2026-12-24T09:02:03.958177+00:00"
+    },
+    {
+      "title": "Assistive Tool Reduces Training Barriers and Cost for Blind Users",
+      "urls": [
+        "https://www.apple.com/newsroom/2026/05/apple-unveils-new-accessibility-features-and-updates-with-apple-intelligence",
+        "https://toptechtidbits.com/newsletter-12-24-2026",
+        "https://www.mojeek.com/search?q=screen+reader+accessibility+blind+people+technology+news+latest+updates+December+2026&fmt=news",
+        "https://www.disabilityworld.org/articles/assistive-tech-for-blind-people-2026",
+        "https://pureinfotech.com/kb5132265-windows-11-26h1-december-2026-update",
+        "https://www.youtube.com/watch?v=uR6eKocSfIE",
+        "https://finance.yahoo.com/technology/ai/articles/ai-solution-blind-people-hiding-140000257.html?fr=sycsrp_catchall"
+      ],
+      "date": "2026-12-24T09:32:02.584102+00:00"
     }
   ],
-  "lastUpdated": "2026-12-24T09:02:03.958248+00:00"
+  "lastUpdated": "2026-12-24T09:32:02.584177+00:00"
 }
