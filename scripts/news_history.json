@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "title": "Mistral AI SAS Launches Mistral Large 4, the Most Capable Open‑Source AI Model",
-      "urls": [
-        "https://mistral.ai/news/la-plateforme",
-        "https://siliconangle.com/2026/10/06/mistral-launches-open-source-mistral-large-4-details-ai-roadmap"
-      ],
-      "date": "2026-12-14T05:02:11.335010+00:00"
-    },
-    {
       "title": "RIT Unveils Camera‑Based Sign Language Translator to Convert Gestures Into Text",
       "urls": [
         "https://www.rit.edu/topics/deaf%20community",
@@ -5209,7 +5201,14 @@
         "https://indianexpress.com/article/education/today-news-headlines-for-school-assembly-december-24-2026-lok-sabha-parliament-winter-session-donald-trump-shreyas-iyer-iaf-htt-40-ankur-pakistan-afghanistan-attack-stock-market-sensex-nifty-cat-2026-11017859"
       ],
       "date": "2026-12-24T04:32:26.595764+00:00"
+    },
+    {
+      "title": "PyTorch Surpasses TensorFlow in GPU Performance While TensorFlow Leads CPU Speed in 2026 Study",
+      "urls": [
+        "https://www.secondtalent.com/resources/pytorch-vs-tensorflow-usage-popularity-and-performance"
+      ],
+      "date": "2026-12-24T05:02:17.377084+00:00"
     }
   ],
-  "lastUpdated": "2026-12-24T04:32:26.595842+00:00"
+  "lastUpdated": "2026-12-24T05:02:17.377153+00:00"
 }
