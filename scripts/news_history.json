@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "title": "Mistral AI Launches Clipstral Multimodal Embed Model to Expand Open‑Source AI Capabilities",
-      "urls": [
-        "https://builtin.com/articles/mistral-ai",
-        "https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral",
-        "https://mistral.ai/fr",
-        "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-7-2026-mistral-rebuilds-le-chat-as-vibe-tesla-points-optimus-at-2027-i5c"
-      ],
-      "date": "2026-12-14T02:02:11.584519+00:00"
-    },
-    {
-      "title": "Drug Discovery Report Highlights Growing FDA Approvals and Licensing Deals",
-      "urls": [
-        "https://intuitionlabs.ai/articles/ai-drug-discovery-fda-approvals",
-        "https://www.nature.com/articles/s41573-026-01496-2"
-      ],
-      "date": "2026-12-14T02:31:48.219708+00:00"
-    },
-    {
       "title": "DRDO Launches Hyderabad Missile Startup Hub to Accelerate Indigenous Defense Innovation",
       "urls": [
         "https://www.drdo.gov.in/drdo/en/what-is-news",
@@ -5215,7 +5197,16 @@
         "https://llm-stats.com/llm-updates"
       ],
       "date": "2026-12-24T02:02:06.617437+00:00"
+    },
+    {
+      "title": "Canada Weighs Sector‑Specific AI Rules to Balance Innovation and Safety",
+      "urls": [
+        "https://www.mojeek.com/search?q=AI+healthcare+diagnosis+treatment+breakthrough+news+latest+updates+December+2026&fmt=news",
+        "https://buttondown.com/vote/archive/medai-update-monday-december-21-2026",
+        "https://aiuniversejournal.org/issues/2026-12-23"
+      ],
+      "date": "2026-12-24T02:32:05.006019+00:00"
     }
   ],
-  "lastUpdated": "2026-12-24T02:02:06.617496+00:00"
+  "lastUpdated": "2026-12-24T02:32:05.006116+00:00"
 }
