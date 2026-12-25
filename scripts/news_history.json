@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "title": "DOE Launches Voucher Program To Accelerate Sustainable Energy Projects Across Nation",
-      "urls": [
-        "https://www.jpmorgan.com/insights/sustainability/climate/climate-tech-industry-trends",
-        "https://legal500.com/intelligence/united-states/government-public-sector/washington-update-sustainable-energy-and-infrastructure-december-2026"
-      ],
-      "date": "2026-12-15T01:31:45.379828+00:00"
-    },
-    {
       "title": "Anthropic Upgrades Catastrophic Risk Assessment Framework to Strengthen AI Safety Measures",
       "urls": [
         "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-4-december-2026-indian-seafarer-un-security-council-congress-india-bloc-rbi-mpc-spicejet-rahul-gandhi-uppcs-narendra-modi-delimitation-10990897",
@@ -5180,7 +5172,15 @@
         "https://www.disabilityworld.org/articles/screen-reader-roadmap-2026"
       ],
       "date": "2026-12-25T01:02:09.444341+00:00"
+    },
+    {
+      "title": "India Records Near 70 Percent Below‑Average December Rainfall Impacting Monsoon Outlook",
+      "urls": [
+        "https://economictimes.indiatimes.com/news/india/india-records-68-9-below-average-rainfall-in-december-imd-says/articleshow/126286787.cms",
+        "https://thehindu.com/news/the-hindu-morning-digest-december-25-2026/article71854628.ece"
+      ],
+      "date": "2026-12-25T01:31:48.981999+00:00"
     }
   ],
-  "lastUpdated": "2026-12-25T01:02:09.444382+00:00"
+  "lastUpdated": "2026-12-25T01:31:48.982066+00:00"
 }
