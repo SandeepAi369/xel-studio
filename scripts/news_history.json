@@ -1,20 +1,6 @@
 {
   "entries": [
     {
-      "title": "IBM Showcases New Artificial Intelligence Initiatives at TechXchange 2026 Conference in Atlanta",
-      "urls": [
-        "https://blog.mean.ceo/latest-ai-announcements-news-december-2026",
-        "https://www.stocktitan.net/articles/ceo-departures-2026-big-companies-list",
-        "https://newsroom.ibm.com",
-        "https://kalkinemedia.com/us/news/announcements/evogene-names-amit-birk-as-ceo-and-president-effective-december-20-2026",
-        "https://www.weforum.org/stories/artificial-intelligence/pwc-ceo-survey-highlights-2026",
-        "https://news.adobe.com/news/2026/09/adobe-announces-anil-chakravarthy-to-become-president-and-ceo",
-        "https://www.dell.com/en-us/newsroom",
-        "https://npr.org/2026/12/11/nx-s1-6075896/the-news-roundup-for-december-11-2026"
-      ],
-      "date": "2026-12-15T08:02:02.052032+00:00"
-    },
-    {
       "title": "Education Times Publishes School Assembly Headlines to Boost Student Engagement",
       "urls": [
         "https://www.educationtimes.com/news/school-assembly-news-headlines-for-december-1-2026-top-national-international-sports-and-business-news/articleshow/136294460.cms"
@@ -5172,7 +5158,16 @@
         "https://m.timesofindia.com/business/india-business/india-secures-tariff-free-access-for-generic-drugs-in-us/articleshow/136765921.cms"
       ],
       "date": "2026-12-25T07:32:16.794856+00:00"
+    },
+    {
+      "title": "OpenAI, Anthropic, and Microsoft Urge Immediate Action on Post‑Quantum Encryption Threats",
+      "urls": [
+        "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+        "https://appleinsider.com/articles/26/12/03/apple-google-microsoft-anthropic-all-urge-adoption-of-post-quantum-encryption",
+        "https://9to5google.com/2026/12/20/2026-was-the-year-google-caught-up"
+      ],
+      "date": "2026-12-25T08:02:18.033723+00:00"
     }
   ],
-  "lastUpdated": "2026-12-25T07:32:16.794923+00:00"
+  "lastUpdated": "2026-12-25T08:02:18.033813+00:00"
 }
