@@ -1,24 +1,6 @@
 {
   "entries": [
     {
-      "title": "Infosys Leads Indian IT Stocks Rally Amid Global AI Market Turmoil",
-      "urls": [
-        "https://economictimes.indiatimes.com/markets/stocks/news/infosys-wipro-tcs-other-it-stocks-in-focus-as-ai-meltdown-sparks-worst-rout-in-us-stocks-since-2020-is-ai-bubble-bursting/articleshow/135592632.cms",
-        "https://www.livemint.com/market/stock-market-news/indias-200-billion-it-industry-will-be-gone-vinod-khosla-warns-ai-agents-can-replace-tcs-infosys-and-wipros-work-11781543877556.html",
-        "https://www.livemint.com/market/stock-market-news/q3-results-2026-tcs-infosys-reliance-industries-hdfc-bank-among-companies-to-declare-earnings-next-week-11768112580351.html"
-      ],
-      "date": "2026-12-15T09:02:13.022401+00:00"
-    },
-    {
-      "title": "Raul Krauthausen Highlights Accessible Tech Restoring Music for Disabled and Dementia Patients",
-      "urls": [
-        "https://disabilitynewsdigest.substack.com/p/the-things-pain-quietly-takes-away",
-        "https://accessibility.org.au/digital-accessibility-trends-of-2026-a-year-in-review",
-        "https://www.mojeek.com/search?q=accessible+technology+innovations+disabled+people+news+recent+highlights+December+2026&fmt=news"
-      ],
-      "date": "2026-12-15T09:31:47.694010+00:00"
-    },
-    {
       "title": "TensorFlow 2.22 Releases Compatibility Changes, Prompting Developers to Update Dependencies",
       "urls": [
         "https://casrai.org/news/google-tensorflow-2-22-compatibility-maintenance-update-2026",
@@ -5184,7 +5166,17 @@
         "https://indiatoday.in/technology/news/story/using-upi-banks-are-changing-something-big-on-jan-1-heres-what-you-need-to-know-3068010-2026-12-24"
       ],
       "date": "2026-12-25T09:02:11.340178+00:00"
+    },
+    {
+      "title": "Mojeek Search Returns Single Entry Highlighting Need For Broader Research",
+      "urls": [
+        "https://accessinformationnews.com/newsletter-12-21-2026",
+        "https://www.mojeek.com/search?q=wheelchair+disability+mobility+technology+innovation+news+this+week+December+2026&fmt=news",
+        "https://allseniors.org/articles/top-durable-medical-equipment-innovations-for-senior-mobility-in-2026",
+        "https://allseniors.org/articles/top-innovations-in-durable-medical-equipment-for-seniors-in-2026"
+      ],
+      "date": "2026-12-25T09:31:58.211366+00:00"
     }
   ],
-  "lastUpdated": "2026-12-25T09:02:11.340244+00:00"
+  "lastUpdated": "2026-12-25T09:31:58.211444+00:00"
 }
