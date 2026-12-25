@@ -5172,7 +5172,18 @@
         "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2059537"
       ],
       "date": "2026-12-25T11:02:11.445029+00:00"
+    },
+    {
+      "title": "Anthropic Bans Claude AI Use for Attack Research, Faces Backlash from Nvidia and Musk",
+      "urls": [
+        "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+        "https://www.yahoo.com/news/videos/anthropic-releases-claude-models-controversial-202902942.html",
+        "https://www.businessinsider.com/anthropic-claude-ai-safety-backlash-distillation-china-model-training-2026-12",
+        "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-s-claude-limits-draws-critics-from-nvidia-musk-open-source",
+        "https://www.anthropic.com/claude/opus"
+      ],
+      "date": "2026-12-25T11:31:47.692719+00:00"
     }
   ],
-  "lastUpdated": "2026-12-25T11:02:11.445110+00:00"
+  "lastUpdated": "2026-12-25T11:31:47.692781+00:00"
 }
