@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "China Highlights Science and Technology Progress in New Report Citing AI Index 2022",
-      "urls": [
-        "https://www.nih.gov/news-events/nih-research-matters",
-        "https://en.wikipedia.org/wiki/Science_and_technology_in_China",
-        "https://www.nature.com/articles/s41591-026-04790-z",
-        "https://en.wikipedia.org/wiki/2026_in_science",
-        "https://www.manilatimes.net/2026/12/10/tmt-newswire/globenewswire/healthlynked-announces-development-of-ai-powered-research-portal-to-advance-medical-research-and-patient-participation/2487663"
-      ],
-      "date": "2026-12-14T23:32:05.757255+00:00"
-    },
-    {
       "title": "Anthropic Careers page stresses a safety‑first philosophy, stating that building technology that meets expectations for people affected by AI is",
       "urls": [
         "https://investor.anthropic.com/overview/default.aspx",
@@ -5197,7 +5186,14 @@
         "https://newsminimalist.com/articles/ais-2026-scientific-breakthroughs-from-cancer-to-cosmic-discoveries-2cf5840e"
       ],
       "date": "2026-12-24T23:32:01.917303+00:00"
+    },
+    {
+      "title": "Malpass Highlights AI Model Surge and New Research in Weekly Roundup",
+      "urls": [
+        "https://malpass.co/top-ai-stories-2026-12-23"
+      ],
+      "date": "2026-12-25T00:02:26.814918+00:00"
     }
   ],
-  "lastUpdated": "2026-12-24T23:32:01.917349+00:00"
+  "lastUpdated": "2026-12-25T00:02:26.814995+00:00"
 }
