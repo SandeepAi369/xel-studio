@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "United States Maintains Lead Over China in AI Development, December 2026 Report Shows",
-      "urls": [
-        "https://aiweekly.co/ai-news-today/open-source-ai-news",
-        "https://aitoolsrecap.com/Month/December",
-        "https://llm-stats.com/ai-trends"
-      ],
-      "date": "2026-12-15T05:02:05.734370+00:00"
-    },
-    {
       "title": "Trump Signs Bill Restricting Disability Funding Amid National Congressional Controversy",
       "urls": [
         "https://www.disabilityscoop.com/latest-news",
@@ -5181,7 +5172,15 @@
         "https://markets.businessinsider.com/news-release/2026/12/15/3421927/28124/en/global-sports-technology-market-report-2026-2034-size-share-growth-trends-and-competitive-analysis-featuring-nokia-at-t-t-mobile-usa-commscope-verizon-vodafone-group-and-other-key-lx7n1h"
       ],
       "date": "2026-12-25T04:32:07.901724+00:00"
+    },
+    {
+      "title": "DistroWatch Launches Weekly Office Suite Opinion Poll Among Linux and BSD Users",
+      "urls": [
+        "https://distrowatch.com/weekly.php?issue=current",
+        "https://bitdoze.com/news/2026-12-22"
+      ],
+      "date": "2026-12-25T05:02:50.339204+00:00"
     }
   ],
-  "lastUpdated": "2026-12-25T04:32:07.901804+00:00"
+  "lastUpdated": "2026-12-25T05:02:50.339274+00:00"
 }
