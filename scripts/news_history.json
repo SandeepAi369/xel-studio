@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "CogitoDaily Reports AI Crosses Definitive Threshold at End of 2025",
-      "urls": [
-        "https://cogitodaily.com/articles/ultimate-ai-news-december-2025-breakthroughs-announcements",
-        "https://spidits.com/weekly",
-        "https://aidiscoverydigest.com/ai-tools/latest-ai-news-updates-december-2025",
-        "https://aireleasetracker.com/latest",
-        "https://www.secondtalent.com/news/ai"
-      ],
-      "date": "2026-12-15T19:31:58.407275+00:00"
-    },
-    {
       "title": "Modi Advances Trade and Strategic Ties During Four‑Nation G20 Tour",
       "urls": [
         "https://thehindu.com/news/national/pm-narendra-modi-four-nation-tour-canada-mark-carney-usa-g20-meet-trump-bilateral-talks-live-updates-december-13-2026/article71809879.ece",
@@ -5172,7 +5161,19 @@
         "https://www.thehindubusinessline.com/news/aiims-debars-two-firms-for-two-years-over-equipment-failures-defective-medical-supplies/article71788005.ece"
       ],
       "date": "2026-12-25T19:02:13.539617+00:00"
+    },
+    {
+      "title": "Nvidia Highlights Custom Silicon Strategy as Google Cloud Unveils New AI Services",
+      "urls": [
+        "https://thecodew.com/2026/12/cloud-computing-watch-december-21-2026.html",
+        "https://builder.aws.com/content/3Mu54D2sHow0uhRxh5NaTre5TOC",
+        "https://thecodew.com/2026/12/ai-infrastructure-watch-december-23-2026.html",
+        "https://builder.aws.com/content/3MwtZvFbbkAg5GWVOEu1vCOVIpu/aws-reinvent-2026-december-2-launch-highlights",
+        "https://www.aboutamazon.com/aws-reinvent-news-updates",
+        "https://cloud.google.com/blog/products/ai-machine-learning/what-google-cloud-announced-in-ai-this-month"
+      ],
+      "date": "2026-12-25T19:32:02.082414+00:00"
     }
   ],
-  "lastUpdated": "2026-12-25T19:02:13.539688+00:00"
+  "lastUpdated": "2026-12-25T19:32:02.082494+00:00"
 }
