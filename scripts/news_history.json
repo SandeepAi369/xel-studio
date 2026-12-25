@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "title": "Microsoft Calls for Immediate Bold Action on AI Safety to Protect Global Public",
-      "urls": [
-        "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait",
-        "https://ihacloud.co/blog/ai-model-news-15-december-2026"
-      ],
-      "date": "2026-12-15T14:32:22.963240+00:00"
-    },
-    {
       "title": "Forbes Highlights Six Groundbreaking Medical Advances Transforming Patient Care in 2026",
       "urls": [
         "https://nature.com/articles/s41591-026-04790-z",
@@ -5172,7 +5164,16 @@
         "https://tollbit.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937"
       ],
       "date": "2026-12-25T14:31:53.814917+00:00"
+    },
+    {
+      "title": "British Heart Foundation Invests $55M to Advance Global Patient Monitoring and Treatment Decisions",
+      "urls": [
+        "https://bhf.org.uk/what-we-do/news-from-the-bhf/news-archive/2026/december/our-research-highlights-of-2026",
+        "https://www.theweek.in/news/health/2026/12/15/ai-in-health-care-how-augmented-intelligence-can-help-doctors-make-safer-clinical-decisions.html",
+        "https://www.medscape.com/p11/10-medical-breakthroughs-transforming-clinical-care-2026a1000gr9"
+      ],
+      "date": "2026-12-25T15:02:13.357213+00:00"
     }
   ],
-  "lastUpdated": "2026-12-25T14:31:53.814971+00:00"
+  "lastUpdated": "2026-12-25T15:02:13.357274+00:00"
 }
