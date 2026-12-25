@@ -1,26 +1,6 @@
 {
   "entries": [
     {
-      "title": "Google Halts New TensorFlow Features as PyTorch Becomes Dominant AI Framework",
-      "urls": [
-        "https://finance.biggo.com/news/b33269b3-b8da-468c-b070-1f256d44f9f2",
-        "https://www.tensorflow.org"
-      ],
-      "date": "2026-12-15T18:32:27.928778+00:00"
-    },
-    {
-      "title": "Detects Early Pancreatic Cancer Signs Years Before Traditional Diagnosis",
-      "urls": [
-        "https://etcjournal.com/2026/12/15/a-field-guide-to-the-ai-progression-december-2026-update",
-        "https://aiuniversejournal.org/issues/2026-12-13",
-        "https://www.sciencedaily.com/releases/2026/10/261024222031.htm",
-        "https://www.sciencedaily.com/releases/2026/11/261120075604.htm",
-        "https://theweek.in/news/health/2026/12/15/ai-in-health-care-how-augmented-intelligence-can-help-doctors-make-safer-clinical-decisions.html",
-        "https://aiagentstore.ai/ai-agent-news/topic/healthcare/2026-12-15"
-      ],
-      "date": "2026-12-15T19:02:09.737238+00:00"
-    },
-    {
       "title": "CogitoDaily Reports AI Crosses Definitive Threshold at End of 2025",
       "urls": [
         "https://cogitodaily.com/articles/ultimate-ai-news-december-2025-breakthroughs-announcements",
@@ -5184,7 +5164,15 @@
         "https://www.ndtv.com/india-news/india-ai-impact-summit-2026-live-updates-bharat-mandapam-new-delhi-global-tech-leaders-pm-modi-to-inaugurate-ai-impact-summit-day-4-emmanuel-macron-11056518"
       ],
       "date": "2026-12-25T18:32:13.234567+00:00"
+    },
+    {
+      "title": "AIIMS Bars Two Suppliers For Two Years Over Defective Equipment Failures",
+      "urls": [
+        "https://newsable.asianetnews.com/india/new-aiims-institutions-emerge-as-leading-beacons-of-health-research-articleshow-w206otq",
+        "https://www.thehindubusinessline.com/news/aiims-debars-two-firms-for-two-years-over-equipment-failures-defective-medical-supplies/article71788005.ece"
+      ],
+      "date": "2026-12-25T19:02:13.539617+00:00"
     }
   ],
-  "lastUpdated": "2026-12-25T18:32:13.234650+00:00"
+  "lastUpdated": "2026-12-25T19:02:13.539688+00:00"
 }
