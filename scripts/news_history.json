@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "title": "Researchers Propose Inclusive AI Framework to Empower Visually Impaired Students",
-      "urls": [
-        "https://techxplore.com/news/2026-12-accessible-ai.html",
-        "https://www.mojeek.com/search?q=visually+impaired+blind+students+assistive+technology+news+breaking+developments+December+2026&fmt=news",
-        "https://sighttechglobal.com",
-        "https://journals.sagepub.com/doi/10.1177/00224669261424860",
-        "https://www.perkins.org/paths-to-technology",
-        "https://www.sciencedirect.com/science/article/pii/S2590291126003451"
-      ],
-      "date": "2026-12-16T09:32:01.028697+00:00"
-    },
-    {
       "title": "BharatGPT Receives Local Funding to Accelerate India’s Homegrown AI Model Deployment",
       "urls": [
         "https://opensource.googleblog.com/2026/12/this-week-in-open-source-for-december-4.html",
@@ -5147,7 +5135,16 @@
         "https://cdt.org/insights/2026-state-and-federal-ai-legislation-updates"
       ],
       "date": "2026-12-26T09:02:15.855570+00:00"
+    },
+    {
+      "title": "Web Accessibility Guide Improves Online Experience for Hearing‑Impaired Users Through Clear Captions And Visual Alerts",
+      "urls": [
+        "https://verbit.ai/blog/accessibility-hub/web-accessibility-for-people-with-hearing-loss-a-comprehensive-guide",
+        "https://www.access-board.gov/webinars/2026/12/03/amplifying-access-from-established-solutions-to-emerging-technologies-in-assistive-listening",
+        "https://www.rit.edu/topics/deaf%20community"
+      ],
+      "date": "2026-12-26T09:32:13.098546+00:00"
     }
   ],
-  "lastUpdated": "2026-12-26T09:02:15.855657+00:00"
+  "lastUpdated": "2026-12-26T09:32:13.098615+00:00"
 }
