@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "title": "CoRover.ai unveils BharatGPT as a GenAI‑as‑a‑Service platform that caters to specific organizational needs, offering customizable language models and claiming the",
-      "urls": [
-        "https://inc42.com/buzz/corover-launches-offline-ai-device-bharatgpt-deskai-appliance",
-        "https://timesofindia.indiatimes.com/india/coroverai-unveils-bharatgpt-indias-first-indigenous-generative-ai-llm/articleshow/106888408.cms"
-      ],
-      "date": "2026-12-16T14:32:19.824430+00:00"
-    },
-    {
       "title": "WHO Calls for Tailored Regulations on Digital Mental Health Technologies",
       "urls": [
         "https://who.int/europe/news/item/25-11-2026-digital-mental-health-technology-needs-a-tailored-regulatory-approach--who-forum-reports",
@@ -5149,7 +5141,16 @@
         "https://opensourceforu.com/2026/11/india-gets-sovereign-ai-powered-coding-infrastructure"
       ],
       "date": "2026-12-26T14:31:56.901891+00:00"
+    },
+    {
+      "title": "India-US Trade Deal Removes Tariffs Boosting Pharmaceutical Exports to United States",
+      "urls": [
+        "https://www.indiatoday.in/health/story/us-trade-deal-to-boost-indian-pharma-exports-strengthen-affordable-medicine-supply-3061726-2026-12-15",
+        "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-offers-tariff-certainty-for-generic-drug-exporters/articleshow/136769008.cms",
+        "https://ehealth.eletsonline.com/2026/12/india-us-trade-deal-generics"
+      ],
+      "date": "2026-12-26T15:02:15.932810+00:00"
     }
   ],
-  "lastUpdated": "2026-12-26T14:31:56.901959+00:00"
+  "lastUpdated": "2026-12-26T15:02:15.932873+00:00"
 }
