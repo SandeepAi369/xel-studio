@@ -1,29 +1,6 @@
 {
   "entries": [
     {
-      "title": "Mayo Clinic Explores Early Disease Detection Methods That Could Identify Illness Decades Ahead",
-      "urls": [
-        "https://www.nih.gov/news-events",
-        "https://newsnetwork.mayoclinic.org/research",
-        "https://mmm-online.com/news/five-things-for-pharma-marketers-december-14-2026"
-      ],
-      "date": "2026-12-16T11:02:11.787486+00:00"
-    },
-    {
-      "title": "White House Issues National AI Policy Framework Guiding Future Legislative Action",
-      "urls": [
-        "https://www.gunder.com/en/news-insights/insights/2026-ai-laws-update-key-regulations-and-practical-guidance",
-        "https://actaicompliance.com/guides/ai-regulation-updates-december-2026",
-        "https://astraea.law/insights/federal-ai-regulation-landscape",
-        "https://www.regulation-ai.eu/en/blog/ai-act-2-december-2026-obligations-by-role",
-        "https://cubbbix.com/blog/ai-regulation-december-2026-global-update",
-        "https://www.ropesgray.com/en/insights/alerts/2026/03/the-white-house-legislative-recommendations-national-policy-framework-for-artificial-intelligence-an",
-        "https://www.walkermorris.co.uk/comment-opinion/capital-markets-update-december-2026",
-        "https://www.mojeek.com/search?q=AI+regulation+policy+government+updates+new+developments+December+2026&fmt=news"
-      ],
-      "date": "2026-12-16T11:32:01.803684+00:00"
-    },
-    {
       "title": "United Nations Calls for Clear‑Eyed Approach to Growing AI Risks",
       "urls": [
         "https://www.globalissues.org/news/2026/12",
@@ -5149,7 +5126,18 @@
         "https://uk.finance.yahoo.com/news/global-digital-health-market-size-152700700.html"
       ],
       "date": "2026-12-26T11:02:10.187143+00:00"
+    },
+    {
+      "title": "Google Launches Gemini Helium Model Promising Significant Cost Savings for AI Workloads",
+      "urls": [
+        "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-september-2026",
+        "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents",
+        "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+      ],
+      "date": "2026-12-26T11:32:13.550644+00:00"
     }
   ],
-  "lastUpdated": "2026-12-26T11:02:10.187212+00:00"
+  "lastUpdated": "2026-12-26T11:32:13.550722+00:00"
 }
