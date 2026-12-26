@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "AmeriDisability Publishes AI and Disability Guide Highlighting Independence and Scalable Care Support",
-      "urls": [
-        "https://thehindu.com/education/news-from-the-world-of-education-december-16-2026/article71824450.ece",
-        "https://www.ameridisability.com/ai-and-disability-in-2026-a-comprehensive-guide-for-people-with-disabilities-caregivers-seniors-and-families",
-        "https://www.who.int/health-topics/disability"
-      ],
-      "date": "2026-12-16T21:31:42.936707+00:00"
-    },
-    {
       "title": "NewAIToolsToday Unveils Daily Catalogue of Fresh AI Tools, Models, and Agents",
       "urls": [
         "https://newaitoolstoday.com/today",
@@ -5122,7 +5113,19 @@
         "https://www.espn.com/mma/ufc"
       ],
       "date": "2026-12-26T21:02:22.675750+00:00"
+    },
+    {
+      "title": "Google Introduces Gemini Helium AI Model Tailored For Cybersecurity Applications",
+      "urls": [
+        "https://kombitz.com/2026/12/12/ai-image-video-model-news-roundup-december-12-2026",
+        "https://launchidea.in/blog/artificial-intelligence/new-ai-models-launched-in-december-2026-features-and-updates",
+        "https://finance.yahoo.com/technology/ai/articles/pixverse-unveils-v7-frontier-ai-033100967.html?fr=sycsrp_catchall",
+        "https://magichour.ai/blog/ai-video-model-release-tracker-2026",
+        "https://aireleasetracker.com/latest",
+        "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop"
+      ],
+      "date": "2026-12-26T21:32:06.418370+00:00"
     }
   ],
-  "lastUpdated": "2026-12-26T21:02:22.675851+00:00"
+  "lastUpdated": "2026-12-26T21:32:06.418436+00:00"
 }
