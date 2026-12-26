@@ -1,26 +1,6 @@
 {
   "entries": [
     {
-      "title": "Amazon Revives LLM Competition With Open‑Weight Model Ergo Challenging Proprietary AI",
-      "urls": [
-        "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855",
-        "https://thehindu.com/news/the-hindu-morning-digest-december-16-2026/article71820030.ece",
-        "https://aitoolsrecap.com/ai-news-today"
-      ],
-      "date": "2026-12-16T02:02:27.846609+00:00"
-    },
-    {
-      "title": "DxO AI Beats Generalist Doctors With 83.2 Percent Accuracy in Complex Case Diagnosis",
-      "urls": [
-        "https://www.mojeek.com/search?q=AI+healthcare+diagnosis+treatment+breakthrough+news+top+stories+December+2026&fmt=news",
-        "https://www.snhu.edu/about-us/newsroom/stem/what-is-ai",
-        "https://aiuniversejournal.org/issues/2026-12-15",
-        "https://m.thewire.in/article/science/the-years-top-science-stories-2026-in-biomedicine",
-        "https://medicalxpress.com/news/2026-10-ai-generalist-doctors-medical.html"
-      ],
-      "date": "2026-12-16T02:31:41.520194+00:00"
-    },
-    {
       "title": "EY Publishes Trade Talking Points Report Highlighting Global Market Shifts and Policy Risks",
       "urls": [
         "https://taxnews.ey.com/news/2026-2651-trade-talking-points-latest-insights-from-eys-trade-strategy-team-10-december-2026",
@@ -5163,7 +5143,20 @@
         "https://medium.com/@oliviatechsphere/ai-ai-updates-in-december-2026-the-biggest-developments-shaping-the-future-of-artificial-b6a2471b33f4"
       ],
       "date": "2026-12-26T02:02:07.932511+00:00"
+    },
+    {
+      "title": "Rochester Business Journal Highlights Digital Wellness Definition Amid Growing AI Mental Health Focus",
+      "urls": [
+        "https://www.apna.org/news/psychiatric-mental-health-news-digest-december-2026",
+        "https://rbj.net/2026/12/23/digital-wellness-at-work-building-healthier-relationships-with-technology-viewpoint",
+        "https://www.forbes.com/sites/lanceeliot/2026/12/21/taking-stock-of-where-ai-in-mental-health-has-been-and-where-it-is-next-heading",
+        "https://www.mojeek.com/search?q=mental+health+digital+wellness+technology+news+news+today+December+2026&fmt=news",
+        "https://healthcarenowradio.com/health-it-product-news-report-december-2026",
+        "https://wwd.com/wwd-publications/digital-daily/2026-12-23-1239510701",
+        "https://www.cdc.gov/mental-health/about/index.html"
+      ],
+      "date": "2026-12-26T02:31:54.640389+00:00"
     }
   ],
-  "lastUpdated": "2026-12-26T02:02:07.932569+00:00"
+  "lastUpdated": "2026-12-26T02:31:54.640458+00:00"
 }
