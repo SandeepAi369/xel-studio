@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "Divyang SARTHI Launches Mobile App to Boost Communication for Intellectual Disabilities at Mysuru Meet",
-      "urls": [
-        "https://www.indiatimes.com/news/up-to-provide-assistive-devices-to-over-24600-divyang-students-under-9-85-crore-plan/articleshow/132551709.html",
-        "https://thehindu.com/news/the-hindu-morning-digest-december-15-2026/article71815697.ece",
-        "https://civilsnotes.in/current-affairs/topics/story/adip-scheme-year-end-review-2026-divyangjan",
-        "https://thehindu.com/news/national/karnataka/divyang-sarthi-mobile-app-to-be-launched-at-national-parents-meet-in-mysuru/article71750563.ece",
-        "https://iaspoint.com/national-divyangjan-empowerment-awards-2026"
-      ],
-      "date": "2026-12-16T05:32:04.744775+00:00"
-    },
-    {
       "title": "Meta Unveils Llama 4 Open‑Weight Models Amid Growing Competition From Alibaba’s Qwen",
       "urls": [
         "https://www.heise.de/news/Llama-4-Meta-veroeffentlicht-neue-KI-Modelle-10342223.html",
@@ -5152,7 +5141,16 @@
         "https://tech-insider.org/pytorch-vs-tensorflow-2026"
       ],
       "date": "2026-12-26T05:04:38.800955+00:00"
+    },
+    {
+      "title": "India Government Launches Divyangjan Kaushal Yojana to Boost Disability Employment and Sports Inclusion",
+      "urls": [
+        "https://www.livemint.com/budget/news/india-budget-2026-27-divyangjan-welfare-sports-mission-initiatives-11769953310090.html",
+        "https://bhaskar.com/up-khaas/news/uttar-pradesh-divyangjan-sashaktikaran-aid-distribution-scheme-139707606.html",
+        "https://thehindu.com/education/news-from-the-world-of-education-december-25-2026/article71857419.ece"
+      ],
+      "date": "2026-12-26T05:32:15.517008+00:00"
     }
   ],
-  "lastUpdated": "2026-12-26T05:04:38.801029+00:00"
+  "lastUpdated": "2026-12-26T05:32:15.517082+00:00"
 }
