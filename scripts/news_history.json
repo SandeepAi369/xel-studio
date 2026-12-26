@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "Hugging Face Highlights Open‑Source AI Growth as Nvidia CUDA Shapes Future Infrastructure",
-      "urls": [
-        "https://builtin.com/articles/what-is-hugging-face",
-        "https://blog.adafruit.com/2026/12/01/state-of-open-source-on-hugging-face-fall-2026",
-        "https://huggingface.co/models",
-        "https://www.semafor.com/article/12/04/2026/hugging-faces-ceo-on-jensen-huang-china-and-the-future-of-open-source-ai"
-      ],
-      "date": "2026-12-16T05:02:15.586847+00:00"
-    },
-    {
       "title": "Divyang SARTHI Launches Mobile App to Boost Communication for Intellectual Disabilities at Mysuru Meet",
       "urls": [
         "https://www.indiatimes.com/news/up-to-provide-assistive-devices-to-over-24600-divyang-students-under-9-85-crore-plan/articleshow/132551709.html",
@@ -5153,7 +5143,16 @@
         "https://sportstar.thehindu.com/wrestling/aman-sehrawat-sujeet-kalkal-indian-wrestling-packed-calendar-2027-olympic-qualification/article71847839.ece"
       ],
       "date": "2026-12-26T04:31:55.711582+00:00"
+    },
+    {
+      "title": "PyTorch Gains Edge Over TensorFlow in New Project Adoption and Research Papers",
+      "urls": [
+        "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937",
+        "https://finance.biggo.com/news/b33269b3-b8da-468c-b070-1f256d44f9f2",
+        "https://tech-insider.org/pytorch-vs-tensorflow-2026"
+      ],
+      "date": "2026-12-26T05:04:38.800955+00:00"
     }
   ],
-  "lastUpdated": "2026-12-26T04:31:55.711682+00:00"
+  "lastUpdated": "2026-12-26T05:04:38.801029+00:00"
 }
