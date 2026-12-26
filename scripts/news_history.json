@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "title": "BharatGPT Receives Local Funding to Accelerate India’s Homegrown AI Model Deployment",
-      "urls": [
-        "https://opensource.googleblog.com/2026/12/this-week-in-open-source-for-december-4.html",
-        "https://indianexpress.com/article/india/india-news-live-updates-16-december-2026-delhi-mumbai-lucknow-rain-up-weather-breaking-news-punjab-elections-11007710",
-        "https://indianexpress.com/article/india/india-news-live-updates-15-december-2026-breaking-news-delhi-mumbai-weather-congress-india-us-trade-deal-g20-modi-11006053",
-        "https://economictimes.indiatimes.com/topic/bharatgpt/news",
-        "https://timesofindia.indiatimes.com/city/bengaluru/bluru-firm-funding-bharatgpt-indias-ai-platform-for-11-indian-languages/articleshow/106363531.cms",
-        "https://bharatgpt.ai"
-      ],
-      "date": "2026-12-16T10:02:13.336024+00:00"
-    },
-    {
       "title": "Khelo India Youth Games 2026 Showcases Record Medal Tally in Grassroots Sports",
       "urls": [
         "https://sportstar.thehindu.com/other-sports/indian-sports-wrap-latest-updates-today-december-15-news/article71817885.ece",
@@ -5144,7 +5132,15 @@
         "https://www.rit.edu/topics/deaf%20community"
       ],
       "date": "2026-12-26T09:32:13.098546+00:00"
+    },
+    {
+      "title": "AIIMS Validates Indigenous Stroke Device Matching International Standards in Nationwide Trial",
+      "urls": [
+        "https://timesofindia.indiatimes.com/city/delhi/aiims-6th-in-world-hospital-rankings/articleshow/128127469.cms",
+        "https://economictimes.indiatimes.com/news/new-updates/aiims-led-trial-proves-indigenous-stroke-device-matches-global-standards/articleshow/125960235.cms"
+      ],
+      "date": "2026-12-26T10:02:24.948776+00:00"
     }
   ],
-  "lastUpdated": "2026-12-26T09:32:13.098615+00:00"
+  "lastUpdated": "2026-12-26T10:02:24.948866+00:00"
 }
