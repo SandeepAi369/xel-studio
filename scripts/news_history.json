@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "title": "India Monsoon Forecast Predicts 92 Percent Rainfall, Raises Flood Concerns",
-      "urls": [
-        "https://indianexpress.com/article/india/el-nino-peak-december-wmo-heat-drought-flood-warning-10912504",
-        "https://www.indiawaterportal.org/climate-change/climate/indias-monsoon-forecast-2026-highlights-need-for-smarter-agriculture-and-water-planning",
-        "https://en.wikipedia.org/wiki/Weather_of_2023",
-        "https://internal.imd.gov.in/press_release/20261130_pr_5536.pdf",
-        "https://indianexpress.com/article/explained/explained-climate/india-extreme-rainfall-risk-monsoon-2026-forecast-10656567",
-        "https://en.wikipedia.org/wiki/Weather_of_2026"
-      ],
-      "date": "2026-12-16T01:31:43.335171+00:00"
-    },
-    {
       "title": "Amazon Revives LLM Competition With Open‑Weight Model Ergo Challenging Proprietary AI",
       "urls": [
         "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855",
@@ -5155,7 +5143,20 @@
         "https://www.fussballdaten.de/england/spielplan"
       ],
       "date": "2026-12-26T01:02:09.569401+00:00"
+    },
+    {
+      "title": "Delhi Deploys 99 Water Sprinklers and 29 Anti‑Smog Guns to Combat Rising Air Pollution",
+      "urls": [
+        "https://www.livemint.com/news/india/delhi-aqi-today-capital-wakes-up-to-hazardous-air-as-pollution-index-hits-489-most-polluted-indian-city-hits-824-11796262118961.html",
+        "https://www.nytimes.com/2026/10/21/world/asia/delhi-air-quality.html",
+        "https://www.business-standard.com/india-news/delhi-aqi-worsens-after-diwali-pollution-sparks-political-blame-game-126110901195_1.html",
+        "https://timesofindia.indiatimes.com/city/delhi/dda-deploys-99-water-sprinklers-29-anti-smog-guns-as-delhi-steps-up-measures-to-curb-pollution/articleshow/136621278.cms",
+        "https://www.indiatoday.in/science/story/delhi-aqi-ashok-vihar-severe-air-pollution-december-2026-smog-3067218-2026-12-23",
+        "https://apnews.com/article/new-delhi-india-air-pollution-smog-880735b651034f125c4dad6644526f32",
+        "https://www.livemint.com/news/trends/delhi-smog"
+      ],
+      "date": "2026-12-26T01:33:29.664761+00:00"
     }
   ],
-  "lastUpdated": "2026-12-26T01:02:09.569453+00:00"
+  "lastUpdated": "2026-12-26T01:33:29.664831+00:00"
 }
