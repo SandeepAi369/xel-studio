@@ -1,25 +1,6 @@
 {
   "entries": [
     {
-      "title": "Mistral Launches Third‑Generation Model Mistral 3 and Open‑Source Le Chonk to Expand Distributed AI",
-      "urls": [
-        "https://mistral.ai/news/mistral-3",
-        "https://www.cnet.com/tech/services-and-software/mistral-new-le-chonk-ai-model-open-source-available"
-      ],
-      "date": "2026-12-17T05:02:30.713452+00:00"
-    },
-    {
-      "title": "India Introduces Draft Rules to Enforce Accessibility Conformance Reports for All ICT Products",
-      "urls": [
-        "https://www.impriindia.com/insights/policy-update/persons-with-disabilities-2026-crpd",
-        "https://thehindu.com/news/the-hindu-morning-digest-december-17-2026/article71825322.ece",
-        "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-editorials/08-12-2026",
-        "https://law.asia/india-digital-accessibility-rules",
-        "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2079945"
-      ],
-      "date": "2026-12-17T05:31:49.026526+00:00"
-    },
-    {
       "title": "Image and Video Models Reach New Fidelity in 2026",
       "urls": [
         "https://buildez.ai/blog/ai-new-model-december-2026-latest-developments",
@@ -5117,7 +5098,15 @@
         "https://indianexpress.com/article/explained/explained-sci-tech/bharatgpt-creator-explains-india-ai-prospects-10536549"
       ],
       "date": "2026-12-27T05:02:18.023342+00:00"
+    },
+    {
+      "title": "Lighthouse Guild Launches AI Tool Enabling Blind Users to Manage Email and Documents",
+      "urls": [
+        "https://www.prnewswire.com/news-releases/ai-solution-for-blind-people-hiding-in-plain-sight-302972237.html",
+        "https://techlawnews.com/smart-glasses-accessibility-everyday-life-december-2026"
+      ],
+      "date": "2026-12-27T05:32:12.546994+00:00"
     }
   ],
-  "lastUpdated": "2026-12-27T05:02:18.023411+00:00"
+  "lastUpdated": "2026-12-27T05:32:12.547061+00:00"
 }
