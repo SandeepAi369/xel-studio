@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "Indian Startup Ecosystem Secures $410 Million in Funding Across 27 Deals This Week",
-      "urls": [
-        "https://www.localsamosa.com/news/startup-roundup-second-week-of-december-2026-12898128",
-        "https://www.startupwire.in/post/indian-startups-raise-410-million-weekly-funding-december-2026",
-        "https://theunicornmagazine.com/report/funding-in-indian-startups-this-week-indian-startups-raised-410-mn-this-week-dec-5-to-dec-11",
-        "https://www.localsamosa.com/news/startup-roundup-first-week-of-december-2026-12865126",
-        "https://parsers.substack.com/p/funding-rounds-report-weekly-of-december-038"
-      ],
-      "date": "2026-12-17T19:31:53.325542+00:00"
-    },
-    {
       "title": "Supreme Court Issues Five Landmark Rulings Expanding Rights to Internet Access and Menstrual Hygiene",
       "urls": [
         "https://indianexpress.com/article/legal-news/internet-access-sir-menstrual-hygiene-supreme-court-decisions-2026-11006822",
@@ -5101,7 +5090,17 @@
         "https://opengovasia.com/india-digitalisation-and-ai-innovation-accelerate-healthcare-reforms"
       ],
       "date": "2026-12-27T19:03:19.521688+00:00"
+    },
+    {
+      "title": "OpenAI Launches GPT-6.3 Astra Model Expanding End‑to‑End Coding Capabilities for Software Development",
+      "urls": [
+        "https://developers.openai.com/api/docs/models",
+        "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement",
+        "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes",
+        "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
+      ],
+      "date": "2026-12-27T19:31:53.358341+00:00"
     }
   ],
-  "lastUpdated": "2026-12-27T19:03:19.521756+00:00"
+  "lastUpdated": "2026-12-27T19:31:53.358408+00:00"
 }
