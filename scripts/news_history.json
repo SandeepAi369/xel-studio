@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "SpaceX Completes Starship Flight 16 Demonstrating Advanced Rocket Capabilities in Latest Test",
-      "urls": [
-        "https://newspaceeconomy.ca/2026/12/14/space-company-news-2026-12-14",
-        "https://www.space.com/news/archive",
-        "https://www.spacex.com/news"
-      ],
-      "date": "2026-12-17T03:31:46.847056+00:00"
-    },
-    {
       "title": "Meta Announces Llama Impact Grants as Avocado Delay Shifts Model Toward Closed Source",
       "urls": [
         "https://ai.meta.com/blog",
@@ -5114,7 +5105,15 @@
         "https://www.morningstar.com/etfs/arcx/ijh/quote"
       ],
       "date": "2026-12-27T03:02:28.112673+00:00"
+    },
+    {
+      "title": "Instagram Requires Creators to Label AI-Generated Content, Removing Monthly Post Limits",
+      "urls": [
+        "https://stackinfluence.com/blog/december-2026-social-media-news-and-updates-for-creators",
+        "https://eksis.io/blog/social-media-updates-december-2026"
+      ],
+      "date": "2026-12-27T03:31:58.890587+00:00"
     }
   ],
-  "lastUpdated": "2026-12-27T03:02:28.112747+00:00"
+  "lastUpdated": "2026-12-27T03:31:58.890665+00:00"
 }
