@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "title": "MIT Technology Review Highlights Climate Tech Companies Targeting Fossil Fuel Emissions Reductions",
-      "urls": [
-        "https://goodclimatenews.substack.com/p/edition-62-december-16-2026",
-        "https://carbon-pulse.com/581169",
-        "https://blog.ucs.org/john-rogers/clean-energy-progress-in-2026",
-        "https://kalamazoocrisis.org/post/climate-change-news-digest-for-december-16-2026",
-        "https://www.technologyreview.com/2026/10/08/1145920/climate-tech-companies-list",
-        "https://blog.mean.ceo/cleantech-news-december-2026"
-      ],
-      "date": "2026-12-17T22:32:17.959531+00:00"
-    },
-    {
       "title": "Mistral Unveils Two New AI Models to Challenge China’s Open AI Market",
       "urls": [
         "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models"
@@ -5109,7 +5097,20 @@
         "https://www.sciencedaily.com/news/earth_climate/climate"
       ],
       "date": "2026-12-27T22:31:52.297193+00:00"
+    },
+    {
+      "title": "Salix Linux Releases First Version in Over Four Years, Reviving Slackware-Based Distribution",
+      "urls": [
+        "https://en.wikipedia.org/wiki/Linux_kernel_version_history",
+        "https://linuxiac.com/linuxiac-weekly-wrap-up-week-52-2026-december-21-27",
+        "https://www.mojeek.com/search?q=Linux+open+source+software+community+news+latest+updates+December+2026&fmt=news",
+        "https://en.wikipedia.org/wiki/Linux",
+        "https://en.wikipedia.org/wiki/Open-source_artificial_intelligence",
+        "https://newsminimalist.com/articles/linux-and-open-source-in-2026-10-defining-stories-bb80d08b",
+        "https://newsbreak.com/news/5090901846020-3-cool-and-useful-linux-apps-to-try-this-weekend-december-25-27"
+      ],
+      "date": "2026-12-27T23:02:15.628163+00:00"
     }
   ],
-  "lastUpdated": "2026-12-27T22:31:52.297249+00:00"
+  "lastUpdated": "2026-12-27T23:02:15.628242+00:00"
 }
