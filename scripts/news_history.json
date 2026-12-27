@@ -1,13 +1,6 @@
 {
   "entries": [
     {
-      "title": "Hugging Face Releases Open vs Closed Model Security Memo to Guide AI Deployment",
-      "urls": [
-        "https://explainx.ai/blog/hugging-face-memo-series-open-vs-closed-models-security-three-policy-recommendations-december-2026"
-      ],
-      "date": "2026-12-17T02:02:06.252738+00:00"
-    },
-    {
       "title": "India‑US Trade Pact Boosts Pharma Exports and R&D Collaboration Under New Interim Agreement",
       "urls": [
         "https://thewitfire.in/pharma-news-today-4-december-2026",
@@ -5112,7 +5105,16 @@
         "https://apnews.com/article/fema-trump-disaster-aid-mullin-dhs-shutdown-f69f9fefcc75214011c142e57273d19f"
       ],
       "date": "2026-12-27T01:32:08.779934+00:00"
+    },
+    {
+      "title": "CoRover.ai Launches BharatGPT DeskAI Appliance to Bring Offline Generative AI to Indian Startups",
+      "urls": [
+        "https://timesofindia.indiatimes.com/city/bengaluru/bluru-firm-funding-bharatgpt-indias-ai-platform-for-11-indian-languages/articleshow/106363531.cms",
+        "https://inc42.com/buzz/corover-launches-offline-ai-device-bharatgpt-deskai-appliance",
+        "https://timesofindia.indiatimes.com/india/coroverai-unveils-bharatgpt-indias-first-indigenous-generative-ai-llm/articleshow/106888408.cms"
+      ],
+      "date": "2026-12-27T02:02:14.414985+00:00"
     }
   ],
-  "lastUpdated": "2026-12-27T01:32:08.780018+00:00"
+  "lastUpdated": "2026-12-27T02:02:14.415068+00:00"
 }
