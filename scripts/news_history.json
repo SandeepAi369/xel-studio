@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "NVIDIA Board Reinstates Jensen Huang After Brief Resignation Amid Leadership Turmoil",
-      "urls": [
-        "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/default.aspx",
-        "https://www.cnbc.com/2026/11/12/nvidia-jensen-huang-ceo-live-updates.html",
-        "https://newsroom.arm.com/news/arm-ceo-rene-haas-long-term-commitment-to-lead-companys-next-phase-of-growth",
-        "https://newsbreak.com/news/5074978248798-2026-ceo-of-the-year",
-        "https://www.analyticsinsight.net/cxo-insights/leading-indian-tech-ceos-to-watch-in-2026-leaders-shaping-future-of-technology"
-      ],
-      "date": "2026-12-17T13:02:36.441489+00:00"
-    },
-    {
       "title": "Mojeek Listed As Sole Entry In Provided Search Results For Current News Compilation",
       "urls": [
         "https://theuploadinsider.com/assistive-technology-news",
@@ -5116,7 +5105,16 @@
         "https://nasaspacenews.com/2026/12/starship-flight-16"
       ],
       "date": "2026-12-27T13:02:13.509245+00:00"
+    },
+    {
+      "title": "Disability Technology Assistive Tech Accessibility News Breaking Developments December 2026 — Latest Developments and Key Updates",
+      "urls": [
+        "https://documenta11y.com/resources/newsletter/december-2026",
+        "https://documenta11y.com/blog/digital-accessibility-highlights-2026",
+        "https://www.mojeek.com/search?q=disability+technology+assistive+tech+accessibility+news+breaking+developments+December+2026&fmt=news"
+      ],
+      "date": "2026-12-27T13:32:13.826807+00:00"
     }
   ],
-  "lastUpdated": "2026-12-27T13:02:13.509295+00:00"
+  "lastUpdated": "2026-12-27T13:32:13.826881+00:00"
 }
