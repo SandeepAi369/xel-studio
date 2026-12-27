@@ -1,22 +1,6 @@
 {
   "entries": [
     {
-      "title": "UFC 335 Adds Two Fights, Fans Decry Low Title Bout Count",
-      "urls": [
-        "https://www.ufc.com/news/monthly-report-december-2026",
-        "https://www.mmanews.com/article/ufc-335-receives-major-boost-two-new-fights-added",
-        "https://www.ufc.com/trending/all",
-        "https://uk.sports.yahoo.com/news/ufc-fans-call-champions-ruining-185708969.html",
-        "https://www.mmafighting.com/archives/ufc-news/2026/12/1",
-        "https://sports.yahoo.com/mma?fr=sycsrp_catchall",
-        "https://sports.yahoo.com/mma/articles/numbered-ufc-events-start-time-015525761.html",
-        "https://sports.yahoo.com/mma/articles/9-most-dominant-ufc-fighters-134158707.html",
-        "https://sports.yahoo.com/mma/articles/matches-ufc-335-230000612.html?fr=sycsrp_catchall",
-        "https://sports.yahoo.com/mma/articles/greatest-ufc-knockouts-2026-video-063921229.html"
-      ],
-      "date": "2026-12-17T00:32:12.320801+00:00"
-    },
-    {
       "title": "India Disability Rights Accessibility Government Policy News Top Stories December 2026 — Latest Developments and Key Updates",
       "urls": [
         "https://indianexpress.com/article/india/india-news-updates-16-december-2026-delhi-mumbai-lucknow-rain-up-weather-breaking-news-punjab-elections-11007710",
@@ -5132,7 +5116,15 @@
         "https://sports.yahoo.com/mma/articles/icymi-everything-went-down-one-024831689.html"
       ],
       "date": "2026-12-27T00:31:45.973512+00:00"
+    },
+    {
+      "title": "AccessiBe Unveils Ten New Technologies Transforming Daily Life for People With Disabilities",
+      "urls": [
+        "https://accessibe.com/blog/10-life-changing-technologies-for-people-with-disabilities",
+        "https://en.wikipedia.org/wiki/Accessibility"
+      ],
+      "date": "2026-12-27T01:02:13.526188+00:00"
     }
   ],
-  "lastUpdated": "2026-12-27T00:31:45.973567+00:00"
+  "lastUpdated": "2026-12-27T01:02:13.526252+00:00"
 }
