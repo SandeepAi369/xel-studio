@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "title": "Insilico Medicine Launches 2026 Pharma.AI Update Highlighting First Human Trials of AI‑Designed Drugs",
-      "urls": [
-        "https://proteiniq.io/guides/ai-drug-discovery-statistics",
-        "https://www.drugdiscoverytrends.com",
-        "https://www.mojeek.com/search?q=drug+discovery+AI+pharmaceutical+research+news+news+today+December+2026&fmt=news",
-        "https://sciencedaily.com/news/health_medicine/pharmaceuticals",
-        "https://insilico.com/news/pr9d892de7a7a127ee47c1-towards-pharmaceutical-superintelligence-insilico-medicine-pharma-ai-2026-year-end-update-preview",
-        "https://financialcontent.com/article/bizwire-2026-12-18-noetik-expands-patient-biology-ai-platform-beyond-oncology-through-collaboration-with-intermountain-health"
-      ],
-      "date": "2026-12-18T15:02:29.678780+00:00"
-    },
-    {
       "title": "California Passes SB 27 to Enforce Human Oversight of Artificial Intelligence Systems",
       "urls": [
         "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026",
@@ -5109,7 +5097,17 @@
         "https://www.infoq.com/news/2026/10/google-meta-torchtpu"
       ],
       "date": "2026-12-28T14:33:37.443259+00:00"
+    },
+    {
+      "title": "Euronews Highlights Health Tech Devices Measuring Hydration Ketones and Vitamin C",
+      "urls": [
+        "https://euronews.com/2026/12/28/from-longevity-mirrors-to-robotic-surgeons-the-new-tech-changing-healthcare-in-2026",
+        "https://www.mojeek.com/search?q=medical+technology+health+research+discovery+news+recent+highlights+December+2026&fmt=news",
+        "https://newsbreak.com/news/5060949114967-medical-research-highlights-december-2026",
+        "https://www.nih.gov/our-science/nih-research-matters/2026-nih-research-highlights-promising-medical-findings"
+      ],
+      "date": "2026-12-28T15:02:31.697298+00:00"
     }
   ],
-  "lastUpdated": "2026-12-28T14:33:37.443325+00:00"
+  "lastUpdated": "2026-12-28T15:02:31.697380+00:00"
 }
