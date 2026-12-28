@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "title": "BBC Report Shows AI Boosts Independence for Blind Students Across Classrooms",
-      "urls": [
-        "https://emergent.sh/news/how-ai-helps-blind-students-become-more",
-        "https://www.mojeek.com/search?q=visually+impaired+blind+students+assistive+technology+news+news+today+December+2026&fmt=news",
-        "https://www.ncoa.org/article/how-assistive-technology-and-adaptive-equipment-help-people-living-with-vision-loss",
-        "https://news.syr.edu/2026/12/18/burton-blatt-institute-shapes-disability-policy-impacts-student-lives-and-futures",
-        "https://www.tandfonline.com/doi/full/10.1080/10400435.2026.2636752",
-        "https://theblindbridge.com/news"
-      ],
-      "date": "2026-12-18T21:31:58.224583+00:00"
-    },
-    {
       "title": "OpenAI Releases GPT-6.2 Astra and Sol While Warning of Self‑Improvement Risks",
       "urls": [
         "https://help.openai.com/en/articles/9624314-model-release-notes",
@@ -5110,7 +5098,14 @@
         "https://travel.usnews.com/Las_Vegas_NV/Things_To_Do"
       ],
       "date": "2026-12-28T21:03:47.129322+00:00"
+    },
+    {
+      "title": "MIT Unveils AI‑Assisted Learning Platform to Enhance Accessibility for Students with Disabilities",
+      "urls": [
+        "https://news.mit.edu/topic/assistive-technology"
+      ],
+      "date": "2026-12-28T21:32:23.620604+00:00"
     }
   ],
-  "lastUpdated": "2026-12-28T21:03:47.129398+00:00"
+  "lastUpdated": "2026-12-28T21:32:23.620680+00:00"
 }
