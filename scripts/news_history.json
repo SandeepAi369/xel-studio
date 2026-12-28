@@ -1,30 +1,6 @@
 {
   "entries": [
     {
-      "title": "OpenAI Releases GPT-6.2 Astra and Sol While Warning of Self‑Improvement Risks",
-      "urls": [
-        "https://help.openai.com/en/articles/9624314-model-release-notes",
-        "https://openai.com/research/index/release",
-        "https://gptzero.me/news/ai-detection-model-api-updates",
-        "https://openai.com/news/product-releases",
-        "https://www.thehindu.com/sci-tech/technology/openai-to-release-new-ai-model-orion-by-december-report/article68794910.ece",
-        "https://openai.com",
-        "https://www.heise.de/news/GPT-6-2-Astra-OpenAI-warnt-vor-neuen-Risiken-durch-KI-Selbstverbesserung-11528955.html"
-      ],
-      "date": "2026-12-18T22:02:28.291707+00:00"
-    },
-    {
-      "title": "India Meteorological Department Forecasts Stronger El Niño, Warns of Dry Post‑Monsoon Season",
-      "urls": [
-        "https://internal.imd.gov.in/section/nhac/dynamic/extended.pdf",
-        "https://businesstoday.in/india/story/el-nino-to-get-stronger-in-december-january-says-imd-what-it-means-for-indias-weather-in-2027-573874-2026-12-17",
-        "https://newindianexpress.com/india/2026/Dec/18/hottest-december-in-125-years",
-        "https://sundayguardianlive.com/trending/india-weather-today-december-19-2026-imd-predicts-dense-fog-cold-wave-conditions-across-delhi-up-bihar-punjab-several-other-states-check-forecast-and-latest-updates-338086",
-        "https://indiatoday.in/amp/science/story/india-weather-october-december-rainfall-forecast-2026-el-nino-3006733-2026-09-30"
-      ],
-      "date": "2026-12-18T22:31:46.802374+00:00"
-    },
-    {
       "title": "Google Announces EmbeddingGemma Model to Enhance AI Embedding Capabilities Across Various Applications",
       "urls": [
         "https://aitoolly.com/ai-news/2026-12-18",
@@ -5117,7 +5093,19 @@
         "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026"
       ],
       "date": "2026-12-28T22:02:12.195806+00:00"
+    },
+    {
+      "title": "North American Storm Complex Triggers Flood Rescues and Highlights Coastal Flood Risks",
+      "urls": [
+        "https://wmo.int/sites/default/files/2026-03/State_of_the_Global_Climate_2025_Extreme_Supplement.pdf",
+        "https://abovethenormnews.com/2026/12/27/us-storms-december-2026",
+        "https://news4jax.com/weather/2026/12/28/december-tropical-surprise-hurricane-center-monitoring-disturbance-in-the-atlantic",
+        "https://en.wikipedia.org/wiki/December_2026_North_American_storm_complex",
+        "https://www.mojeek.com/search?q=extreme+weather+flooding+hurricane+disaster+news+new+developments+December+2026&fmt=news",
+        "https://en.wikipedia.org/wiki/List_of_disasters_by_cost"
+      ],
+      "date": "2026-12-28T22:31:56.774890+00:00"
     }
   ],
-  "lastUpdated": "2026-12-28T22:02:12.195868+00:00"
+  "lastUpdated": "2026-12-28T22:31:56.774987+00:00"
 }
