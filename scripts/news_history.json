@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "title": "Google Introduces Gemini Titanium Model Amid Surge of New Large Language Releases",
-      "urls": [
-        "https://help.apiyi.com/en/december-2026-new-model-roundup-en.html",
-        "https://benchlm.ai/model-updates/releases/december-2026"
-      ],
-      "date": "2026-12-18T14:31:44.883145+00:00"
-    },
-    {
       "title": "Insilico Medicine Launches 2026 Pharma.AI Update Highlighting First Human Trials of AI‑Designed Drugs",
       "urls": [
         "https://proteiniq.io/guides/ai-drug-discovery-statistics",
@@ -5109,7 +5101,15 @@
         "https://www.mojeek.com/search?q=climate+policy+carbon+emissions+sustainability+news+fresh+announcements+December+2026&fmt=news"
       ],
       "date": "2026-12-28T14:02:14.202762+00:00"
+    },
+    {
+      "title": "Meta and Google Release TorchTPU Library to Bring PyTorch to TPU Hardware",
+      "urls": [
+        "https://www.tensorflow.org",
+        "https://www.infoq.com/news/2026/10/google-meta-torchtpu"
+      ],
+      "date": "2026-12-28T14:33:37.443259+00:00"
     }
   ],
-  "lastUpdated": "2026-12-28T14:02:14.202843+00:00"
+  "lastUpdated": "2026-12-28T14:33:37.443325+00:00"
 }
