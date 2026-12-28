@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "title": "India's Ministry of Electronics and Information Technology Releases Draft Amendments to 2021 IT Rules",
-      "urls": [
-        "https://www.business-standard.com/technology/tech-news/india-s-sovereign-ai-ambitions-in-2026-what-changed-and-what-comes-next-126120800823_1.html",
-        "https://www.meity.gov.in/documents/act-and-policies?page=1",
-        "https://www.impriindia.com/insights/policy-update/it-ites-india",
-        "https://www.meity.gov.in",
-        "https://www.digitalindia.gov.in/press-release",
-        "https://government.economictimes.indiatimes.com/news/policy"
-      ],
-      "date": "2026-12-18T11:31:56.522329+00:00"
-    },
-    {
       "title": "European Union Sets AI Deadline as United States Considers Midterm Policy Shift",
       "urls": [
         "https://natlawreview.com/article/2026-year-review-and-previewing-2027-technology-data-privacy-cybersecurity-ai",
@@ -5101,7 +5089,18 @@
         "https://europesays.com/europe/210816"
       ],
       "date": "2026-12-28T11:02:20.870075+00:00"
+    },
+    {
+      "title": "The Quantum Insider Publishes Top Ten Quantum Tech Stories of 2026 Highlighting Reader Favorites",
+      "urls": [
+        "https://defenseworld.net/2026/12/28/top-quantum-computing-stocks-to-consider-december-27th.html",
+        "https://thequantuminsider.com/2026/12/24/tqis-top-quantum-research-stories-of-2026",
+        "https://thequantuminsider.com/2026/12/21/2026s-10-most-popular-quantum-tech-stories-on-tqi",
+        "https://www.mojeek.com/search?q=quantum+computing+breakthrough+research+news+top+stories+December+2026&fmt=news",
+        "https://en.wikipedia.org/wiki/History_of_computing_hardware"
+      ],
+      "date": "2026-12-28T11:31:57.022533+00:00"
     }
   ],
-  "lastUpdated": "2026-12-28T11:02:20.870149+00:00"
+  "lastUpdated": "2026-12-28T11:31:57.022608+00:00"
 }
