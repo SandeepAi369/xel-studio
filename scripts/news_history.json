@@ -1,29 +1,6 @@
 {
   "entries": [
     {
-      "title": "Open-Source AI Model Ranking Reveals 1T MoE Cheaper Than Dense Counterparts, Shifting Power Dynamics",
-      "urls": [
-        "https://aienews.org/digest/2026-12",
-        "https://www.opencurious.com/open-source-ai-models",
-        "https://aiweekly.co/ai-news-today",
-        "https://linuxfoundation.org/blog/linux-foundation-newsletter-december-2026"
-      ],
-      "date": "2026-12-18T05:02:48.634654+00:00"
-    },
-    {
-      "title": "Autistic Women & Nonbinary Network Highlights Growing Partner Support in December Newsletter",
-      "urls": [
-        "https://awnnetwork.org/december-newsletter-2026",
-        "https://lexology.com/library/detail.aspx?g=46cb6fe7-c0a4-43e8-896e-4081dad56a8d",
-        "https://www.mojeek.com/search?q=autism+neurodiversity+technology+support+news+fresh+announcements+December+2026&fmt=news",
-        "https://www.cdc.gov/autism/signs-symptoms/index.html",
-        "https://www.cdc.gov/autism/about/index.html",
-        "https://www.irishtimes.com/health/your-family/2026/11/02/moving-beyond-diagnosis-and-embracing-neurodiversity",
-        "https://neurotech-frontiers.com"
-      ],
-      "date": "2026-12-18T05:31:38.179079+00:00"
-    },
-    {
       "title": "Artificial Intelligence Latest Breakthroughs Announcements Fresh Announcements December 2026 — Latest Developments and Key Updates",
       "urls": [
         "https://www.reuters.com/technology/artificial-intelligence/ai-2026-five-surprises-that-defined-year-2026-12-17",
@@ -5131,7 +5108,15 @@
         "https://pytorch.org/blog/pytorch-2-16-release-blog"
       ],
       "date": "2026-12-28T05:02:14.358037+00:00"
+    },
+    {
+      "title": "Mojeek Listed As Sole Search Result With No Additional Information Provided",
+      "urls": [
+        "https://www.mojeek.com/search?q=accessible+technology+innovations+disabled+people+news+recent+highlights+December+2026&fmt=news",
+        "https://en.wikipedia.org/wiki/Center_for_Democracy_and_Technology"
+      ],
+      "date": "2026-12-28T05:31:56.257696+00:00"
     }
   ],
-  "lastUpdated": "2026-12-28T05:02:14.358099+00:00"
+  "lastUpdated": "2026-12-28T05:31:56.257762+00:00"
 }
