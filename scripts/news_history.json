@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "Astronauts Identify Two Previously Unknown Craters in Landmark 2026 Discovery",
-      "urls": [
-        "https://newsbreak.com/news/5076477871397-ropensci-news-digest-december-2026",
-        "https://intellicurious.com/2026/12/17/science-magazine-december-17-2026",
-        "https://www.sciencing.com/2171796/greatest-scientific-discoveries-2026"
-      ],
-      "date": "2026-12-18T20:31:46.303502+00:00"
-    },
-    {
       "title": "India Cricket Team Announces Senior and A Squads for Sri Lanka Tour",
       "urls": [
         "https://www.news18.com/cricket/india-sri-lanka-squads-reveal-live-updates-odi-t20i-december-2026-series-kohli-rohit-bumrah-pandya-sooryavanshi-abhishek-gambhir-siraj-gill-iyer-liveblog-10450493.html",
@@ -5108,7 +5099,17 @@
         "https://everhint.com/global-economy-news-december-28-2026-morning-update-last-24-hours-pacific-time"
       ],
       "date": "2026-12-28T20:02:20.685166+00:00"
+    },
+    {
+      "title": "Mojeek Search Returns Single Entry Highlighting Data Gaps In Recent Query",
+      "urls": [
+        "https://today.ucsd.edu/story/the-year-in-discovery-big-breakthroughs-that-define-2026",
+        "https://www.sciencenews.org/sn-magazine/december-2026",
+        "https://scitechdaily.com",
+        "https://www.mojeek.com/search?q=science+discovery+research+breakthrough+news+new+developments+December+2026&fmt=news"
+      ],
+      "date": "2026-12-28T20:31:50.737225+00:00"
     }
   ],
-  "lastUpdated": "2026-12-28T20:02:20.685244+00:00"
+  "lastUpdated": "2026-12-28T20:31:50.737279+00:00"
 }
