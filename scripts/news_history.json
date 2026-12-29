@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "US Stocks Rally 1.46 Percent As Fear Gauge Falls, Boosting Global Market Sentiment",
-      "urls": [
-        "https://thehindu.com/news/top-news-of-the-day-december-19-2026/article71835112.ece",
-        "https://riotimesonline.com/global-economy-briefing-december-19-2026",
-        "https://climateandeconomy.com/2026/12/18/18th-december-2026-todays-round-up-of-economic-news",
-        "https://www.cnbc.com"
-      ],
-      "date": "2026-12-19T20:02:22.685067+00:00"
-    },
-    {
       "title": "Apple Unveils MacBook Neo and iPhone Duo, Redefining Portable Computing and Dual‑Screen Phones",
       "urls": [
         "https://techrepublic.com/article/news-2026-major-tech-launches",
@@ -5114,7 +5104,17 @@
         "https://www.codesubmit.com/blog/ai-code-tools"
       ],
       "date": "2026-12-29T19:32:20.820758+00:00"
+    },
+    {
+      "title": "US Stocks Slip As Bond Demand Softens And Dollar Holds Firm",
+      "urls": [
+        "https://riotimesonline.com/global-economy-briefing-december-29-2026",
+        "https://zacks.com/stock/news/3051417/the-final-global-week-ahead-of-2026",
+        "https://www.imf.org/en/publications/weo/issues/2026/10/13/world-economic-outlook-october-2026",
+        "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+      ],
+      "date": "2026-12-29T20:03:37.857052+00:00"
     }
   ],
-  "lastUpdated": "2026-12-29T19:32:20.820836+00:00"
+  "lastUpdated": "2026-12-29T20:03:37.857109+00:00"
 }
