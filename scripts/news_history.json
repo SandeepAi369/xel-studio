@@ -1,25 +1,6 @@
 {
   "entries": [
     {
-      "title": "Governor Newsom Declares State Emergency Amid Record Heat and Flood Threats",
-      "urls": [
-        "https://science.data.nasa.gov/disasters/news-events-stories/florida-flooding-dec-2026",
-        "https://www.gov.ca.gov/2026/12/02/governor-newsom-proclaims-state-of-emergency-to-support-recovery-in-los-angeles-and-ventura-counties-as-more-storms-approach",
-        "https://newsbreak.com/news/5077554010897-weather-briefing-for-december-17-2026",
-        "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
-        "https://www.mojeek.com/search?q=extreme+weather+flooding+hurricane+disaster+news+recent+highlights+December+2026&fmt=news"
-      ],
-      "date": "2026-12-19T18:02:26.128295+00:00"
-    },
-    {
-      "title": "Mojeek Launches Privacy‑Focused Independent Search Engine Targeting Privacy‑Conscious Users Worldwide",
-      "urls": [
-        "https://www.mojeek.com/search?q=Indian+developers+open+source+AI+contributions+news+fresh+announcements+December+2026&fmt=news",
-        "https://samonai.substack.com/p/ai-brief-december-18-2026"
-      ],
-      "date": "2026-12-19T18:31:52.517919+00:00"
-    },
-    {
       "title": "India and United States Secure Interim Trade Deal Preserving Duty‑Free Generic Drug Access",
       "urls": [
         "https://livemint.com/industry/india-us-trade-deal-indian-generic-drugs-retain-zero-duty-access-11797318275226.html",
@@ -5128,7 +5109,14 @@
         "https://energyintel.com/000001a2-bd23-d05d-a3eb-bdb3a7830000"
       ],
       "date": "2026-12-29T18:02:25.570476+00:00"
+    },
+    {
+      "title": "PyTorch and TensorFlow Compete for Dominance as Generative AI Shapes 2026 Choices",
+      "urls": [
+        "https://www.toptal.com/developers/deep-learning/pytorch-vs-tensorflow"
+      ],
+      "date": "2026-12-29T18:31:56.699440+00:00"
     }
   ],
-  "lastUpdated": "2026-12-29T18:02:25.570534+00:00"
+  "lastUpdated": "2026-12-29T18:31:56.699499+00:00"
 }
