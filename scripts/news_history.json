@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "Navi Limited Files DRHP Targeting Rs 3,000 Crore IPO In India",
-      "urls": [
-        "https://www.pwc.in/content/dam/pwc/in/en/assets/pdfs/the-indian-payments-handbook.pdf",
-        "https://economictimes.indiatimes.com/topic/upi-payments-india",
-        "https://www.cnbctv18.com/personal-finance/gff-2026-upi-payment-passkey-authentication-ai-banking-cards-key-launches-19989447.htm",
-        "https://globenewswire.com/news-release/2026/11/24/3409056/0/en/fintech-market-in-india-usd-127-6-billion-by-2032-with-digital-payments-leading-at-a-42-69-market-share-in-2026-says-mordor-intelligence.html",
-        "https://economictimes.indiatimes.com/topic/fintech-upi"
-      ],
-      "date": "2026-12-19T11:31:47.157544+00:00"
-    },
-    {
       "title": "RBI Raises Repo Rate by 50 Basis Points to 6 Percent Amid Inflation Concerns",
       "urls": [
         "https://www.cnbctv18.com/economy/rbi-monetary-policy-december-2026-live-updates-repo-rate-hike-decision-inflation-gdp-sanjay-malhotra-mpc-speech-interest-rates-liveblog-20047883.htm",
@@ -5108,7 +5097,18 @@
         "https://time.com/article/2026/12/28/grading-2026-ai-predictions"
       ],
       "date": "2026-12-29T11:02:47.416790+00:00"
+    },
+    {
+      "title": "Google Expands Gemini Chat Service With Project Astra to Create Universal AI Assistant",
+      "urls": [
+        "https://digitimes.com/news/a20261228PD220/google-gemini-deepmind-cybersecurity-anthropic.html",
+        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+        "https://hindustantimes.com/world-news/us-news/google-adds-safeguards-to-gemini-ai-models-over-encryption-risks-101798425824631.html",
+        "https://ai.google",
+        "https://research.google"
+      ],
+      "date": "2026-12-29T11:32:03.175806+00:00"
     }
   ],
-  "lastUpdated": "2026-12-29T11:02:47.416872+00:00"
+  "lastUpdated": "2026-12-29T11:32:03.175884+00:00"
 }
