@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "title": "PharmTech Weekly: In the December 18, 2026 roundup, editor Susan Haigney notes heightened AI accountability demands, new tariff‑driven onshoring of",
-      "urls": [
-        "https://intuitionlabs.ai/articles/ai-adoption-pharma-biotech-benchmarks",
-        "https://pharmtech.com/view/pharmtech-weekly-roundup-december-18-2026-ai-accountability-tariff-driven-onshoring-and-new-peptide-approvals",
-        "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside",
-        "https://www.crescendo.ai/news/ai-in-healthcare-news",
-        "https://www.biopharmatrend.com/artificial-intelligence/recent-ipos-among-ai-driven-platforms-for-drug-discovery-and-biotech-601",
-        "https://www.mojeek.com/search?q=drug+discovery+AI+pharmaceutical+research+news+latest+updates+December+2026&fmt=news"
-      ],
-      "date": "2026-12-18T23:32:10.668636+00:00"
-    },
-    {
       "title": "India's UPI Platform Doubles Digital Gold Sales, Surpassing Rs 31,000 Crore",
       "urls": [
         "https://thehansindia.com/business/upi-digital-gold-sales-increase-two-fold-in-2026-crosses-rs-31000-cr-1152515",
@@ -5120,7 +5108,16 @@
         "https://ehealth.eletsonline.com/2026/12/abdm-year-end-review-2026"
       ],
       "date": "2026-12-28T23:31:58.083817+00:00"
+    },
+    {
+      "title": "Meta Unveils Muse Glimmer 30B Model to Advance Open‑Weight AI Strategy",
+      "urls": [
+        "https://llama.online/what-is-llama",
+        "https://cbc.ca/news/business/meta-open-weight-ai-9.7301484",
+        "https://www.secondtalent.com/resources/every-llama-ai-model-explained-compared"
+      ],
+      "date": "2026-12-29T00:02:23.679622+00:00"
     }
   ],
-  "lastUpdated": "2026-12-28T23:31:58.083879+00:00"
+  "lastUpdated": "2026-12-29T00:02:23.679699+00:00"
 }
