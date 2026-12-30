@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "title": "PyTorch Foundation Leads China Conference Showcasing Open Source AI Stack and Industry Partnerships",
-      "urls": [
-        "https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects",
-        "https://blog.jetbrains.com/pycharm/2026/05/pytorch-vs-tensorflow-choosing-framework-2026",
-        "https://pytorch.org/blog/pytorch-conference-china-2026-advancing-the-open-source-ai-stack",
-        "https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026",
-        "https://pytorch.org/blog/pytorch-conference-north-america-2026-accelerating-open-intelligence-together",
-        "https://www.techzine.eu/news/applications/146514/google-ends-tensorflow-development-after-losing-out-to-pytorch"
-      ],
-      "date": "2026-12-20T14:31:42.840836+00:00"
-    },
-    {
       "title": "World Health Organization Accelerates COVID‑19 Tool Access Through ACT Accelerator Initiative",
       "urls": [
         "https://www.mojeek.com/search?q=mental+health+digital+wellness+technology+news+new+developments+December+2026&fmt=news",
@@ -5125,7 +5113,14 @@
         "https://w3.windfair.net/wind-energy/news/50021-wind-energy-gwec-cop31-wind-auctions-offshore-wind"
       ],
       "date": "2026-12-30T14:02:17.175296+00:00"
+    },
+    {
+      "title": "Open Source Watch Highlights Open‑Weight AI Models Qwen4 and MiniMax M4",
+      "urls": [
+        "https://www.thecodew.com/2026/12/open-source-watch-december-10.html"
+      ],
+      "date": "2026-12-30T14:31:56.187202+00:00"
     }
   ],
-  "lastUpdated": "2026-12-30T14:02:17.175364+00:00"
+  "lastUpdated": "2026-12-30T14:31:56.187274+00:00"
 }
