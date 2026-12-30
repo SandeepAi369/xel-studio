@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "title": "CoRover.ai Partners With Tech Mahindra to Deploy BharatGPT for Indian Language AI",
-      "urls": [
-        "https://www.callmissed.com/blog/india-s-public-ai-stack-bharatgpt-sarvam-krutrim-unveiling-the-nation-s-ai-ambit",
-        "https://economictimes.indiatimes.com/tech/information-tech/corover-ai-tech-mahindra-partner-on-india-origin-ai/articleshow/134414036.cms"
-      ],
-      "date": "2026-12-20T18:31:53.074455+00:00"
-    },
-    {
       "title": "Medical Technology Introduces Seven Breakthrough Tools Transforming Global Health Accessibility",
       "urls": [
         "https://healthcarediscovery.ai/ai-healthcare-breakthroughs",
@@ -5125,7 +5117,14 @@
         "https://www.reuters.com/sustainability/cop/lowest-global-fire-emissions-record-2026-despite-intense-fires-eu-climate-2026-12-16"
       ],
       "date": "2026-12-30T18:02:10.782598+00:00"
+    },
+    {
+      "title": "World Labs Publishes Atlas Technical Report and Announces Open-Weight Model Release",
+      "urls": [
+        "https://headsupai.io/ai-news-and-updates/this-month"
+      ],
+      "date": "2026-12-30T18:31:55.102019+00:00"
     }
   ],
-  "lastUpdated": "2026-12-30T18:02:10.782641+00:00"
+  "lastUpdated": "2026-12-30T18:31:55.102093+00:00"
 }
