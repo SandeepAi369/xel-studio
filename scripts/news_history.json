@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "AWS Highlights Cloud AI Supercycle at re:Invent as Azure Unveils Agentic Platform",
-      "urls": [
-        "https://www.thecodew.com/2026/12/cloud-computing-watch-december1.html",
-        "https://aiweekly.co/ai-news-today/ai-infrastructure-ai-news",
-        "https://www.enterprisetimes.co.uk/2026/12/16/security-and-ai-news-from-the-week-beginning-6th-december-2026",
-        "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai",
-        "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
-      ],
-      "date": "2026-12-20T19:31:47.492863+00:00"
-    },
-    {
       "title": "Venn Trade Weekly Publishes In‑Depth December 2026 Trade Analysis for Global Markets",
       "urls": [
         "https://www.techuk.org/insights/news/global-tech-and-trade-policy-update-or-17-december-2026",
@@ -5125,7 +5114,19 @@
         "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00042/2026-12-14"
       ],
       "date": "2026-12-30T19:02:16.164945+00:00"
+    },
+    {
+      "title": "MeitY Unveils Online Safety Plan to Boost Platform Accountability While Preserving User Privacy",
+      "urls": [
+        "https://www.meity.gov.in/documents/act-and-policies",
+        "https://economictimes.indiatimes.com/news/india/indias-10-biggest-news-stories-of-2026-bjps-bengal-victory-neet-paper-leak-t20-world-cup-glory-7-other-major-events-in-space-technology-trade-more/articleshow/137161479.cms",
+        "https://indianmasterminds.com/news/meity-online-safety-framework-privacy-user-protection-2026-262359",
+        "https://www.meity.gov.in/documents/publications",
+        "https://www.digitalindia.gov.in/press-release",
+        "https://www.meity.gov.in/documents/act-and-policies?page=1"
+      ],
+      "date": "2026-12-30T19:31:49.892275+00:00"
     }
   ],
-  "lastUpdated": "2026-12-30T19:02:16.165024+00:00"
+  "lastUpdated": "2026-12-30T19:31:49.892338+00:00"
 }
