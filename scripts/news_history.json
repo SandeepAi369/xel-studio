@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "Medical Technology Introduces Seven Breakthrough Tools Transforming Global Health Accessibility",
-      "urls": [
-        "https://healthcarediscovery.ai/ai-healthcare-breakthroughs",
-        "https://www.mojeek.com/search?q=AI+healthcare+diagnosis+treatment+breakthrough+news+fresh+announcements+December+2026&fmt=news",
-        "https://hai.stanford.edu/ai-index/2026-ai-index-report/medicine",
-        "https://aiuniversejournal.org/issues/2026-12-18",
-        "https://www.sciencetimes.com/articles/61266/20260205/7-breakthrough-medical-technologies-revolutionizing-healthcare-2026.htm"
-      ],
-      "date": "2026-12-20T19:02:01.689156+00:00"
-    },
-    {
       "title": "AWS Highlights Cloud AI Supercycle at re:Invent as Azure Unveils Agentic Platform",
       "urls": [
         "https://www.thecodew.com/2026/12/cloud-computing-watch-december1.html",
@@ -5124,7 +5113,19 @@
         "https://headsupai.io/ai-news-and-updates/this-month"
       ],
       "date": "2026-12-30T18:31:55.102019+00:00"
+    },
+    {
+      "title": "India Reports New Nipah Virus Cases Prompting Regional Health Alerts",
+      "urls": [
+        "https://reliefweb.int/report/india/disease-outbreak-news-nipah-virus-infection-india-19-december-2026",
+        "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
+        "https://thehindu.com/news/top-news-of-the-day-december-30-2026/article71872757.ece",
+        "https://www.who.int/news-room/headlines",
+        "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00042/2026-12-10",
+        "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00042/2026-12-14"
+      ],
+      "date": "2026-12-30T19:02:16.164945+00:00"
     }
   ],
-  "lastUpdated": "2026-12-30T18:31:55.102093+00:00"
+  "lastUpdated": "2026-12-30T19:02:16.165024+00:00"
 }
