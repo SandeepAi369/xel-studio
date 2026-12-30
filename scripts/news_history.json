@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "Maine Enacts Telemedicine Law Allowing Interstate Providers to Serve Residents",
-      "urls": [
-        "https://www.mojeek.com/search?q=telemedicine+digital+health+innovation+news+top+stories+December+2026&fmt=news",
-        "https://legislature.maine.gov/doc/7282",
-        "https://www.medicalnewstoday.com/articles/telemedicine",
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11298029"
-      ],
-      "date": "2026-12-20T23:31:54.651961+00:00"
-    },
-    {
       "title": "India Delays UPI Fee Implementation After Retailer Opposition Sparks Payment Uncertainty",
       "urls": [
         "https://techcrunch.com/2026/10/13/india-delays-digital-payments-fee-rollout-amid-retailer-pushback",
@@ -5127,7 +5117,17 @@
         "https://depwd.gov.in/en/accessible-india-campaign"
       ],
       "date": "2026-12-30T23:02:48.789668+00:00"
+    },
+    {
+      "title": "Licensed Psychologists Recommend Digital Tools While AI Adoption Remains Low",
+      "urls": [
+        "https://www.amacad.org/bulletin/winter-2026/ai-and-mental-health-care",
+        "https://psychiatrictimes.com/view/december-2026-in-review-updates-on-the-psychiatric-treatment-pipeline-fda-news",
+        "https://medicalxpress.com/news/2026-12-psychologists-embrace-technology-mental-health.html",
+        "https://healthitanswers.net/virtual-healthcare-december-2026"
+      ],
+      "date": "2026-12-30T23:33:38.381047+00:00"
     }
   ],
-  "lastUpdated": "2026-12-30T23:02:48.789725+00:00"
+  "lastUpdated": "2026-12-30T23:33:38.381124+00:00"
 }
