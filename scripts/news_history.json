@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "Microsoft Build 2026 Unveils Foundry IQ, Outperforming Agentic RAG with Advanced Data Pipeline Updates",
-      "urls": [
-        "https://www.techrepublic.com/article/news-2026-major-tech-launches",
-        "https://news.microsoft.com/build-2026",
-        "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-2026-tracking-the-job-losses-across-oracle-uber-apple-tiktok-meta-microsoft-and-others-144545528.html",
-        "https://www.techrepublic.com/article/news-biggest-tech-stories-2026",
-        "https://apple.com/newsroom/2026/10/apple-unveils-new-imac-with-m6"
-      ],
-      "date": "2026-12-21T03:32:29.788889+00:00"
-    },
-    {
       "title": "Gemini 4 Argon now routes its processing to Carbon, improving energy efficiency and aligning the model with greener cloud infrastructure,",
       "urls": [
         "https://cnbc.com/2026/11/20/ai-coding-tools-software-engineers.html",
@@ -5141,7 +5130,16 @@
         "https://247wallst.com/investing/cryptocurrency/2026/11/25/bitcoin-price-prediction-for-december-2026-what-the-forecasts-say"
       ],
       "date": "2026-12-31T03:31:56.560187+00:00"
+    },
+    {
+      "title": "India Semiconductor Mission Secures Anchor Partner Slots for 2027 Chip Packaging Capacity",
+      "urls": [
+        "https://ism.gov.in",
+        "https://www.mojeek.com/search?q=India+semiconductor+chip+manufacturing+plant+news+key+updates+December+2026&fmt=news",
+        "https://techtimes.com/articles/333177/20261230/india-chip-packaging-plants-may-reserve-2027-slots-anchor-partners-report-says.htm"
+      ],
+      "date": "2026-12-31T04:02:08.668793+00:00"
     }
   ],
-  "lastUpdated": "2026-12-31T03:31:56.560280+00:00"
+  "lastUpdated": "2026-12-31T04:02:08.668859+00:00"
 }
