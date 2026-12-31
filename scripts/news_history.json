@@ -1,14 +1,6 @@
 {
   "entries": [
     {
-      "title": "Mistral AI Launches Mixtral Models That Top Open‑Weight Benchmarks Outside China",
-      "urls": [
-        "https://digitimes.com/news/a20261221PD200/mistral-ai-startup-nvidia-cost-cybersecurity.html",
-        "https://mistral.ai/news/mixtral-of-experts"
-      ],
-      "date": "2026-12-21T02:02:20.577235+00:00"
-    },
-    {
       "title": "Mojeek Appears As Sole Entry In Search Results Highlighting Data Gap",
       "urls": [
         "https://www.mojeek.com/search?q=mental+health+digital+wellness+technology+news+recent+highlights+December+2026&fmt=news",
@@ -5142,7 +5134,15 @@
         "https://economictimes.indiatimes.com/topic/bharatgpt"
       ],
       "date": "2026-12-31T02:02:16.564926+00:00"
+    },
+    {
+      "title": "Stanford HAI Shows AI Overviews Appear on Majority of Health‑Related Google Searches",
+      "urls": [
+        "https://statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026",
+        "https://hai.stanford.edu/ai-index/2026-ai-index-report/medicine"
+      ],
+      "date": "2026-12-31T02:31:54.952715+00:00"
     }
   ],
-  "lastUpdated": "2026-12-31T02:02:16.564979+00:00"
+  "lastUpdated": "2026-12-31T02:31:54.952788+00:00"
 }
