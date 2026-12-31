@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "India Meteorological Department Issues Heavy Rain Alerts for Eight States Amid Severe Cold Wave",
-      "urls": [
-        "https://news24online.com/photos/india/weather-today-december-21-2026-heavy-rain-alert-in-8-states-severe-cold-wave-in-delhi-ncr-up-snow-in-kashmir-himachal-check-full-imd-forecast-964669",
-        "https://nationpathindia.com/news/environment/western-disturbance-north-india-snowfall-fog-alert-december-2026",
-        "https://internal.imd.gov.in/pages/press_release_mausam.php",
-        "https://indiatoday.in/science/story/el-nino-retreat-neutral-conditions-la-nina-india-weather-imd-incois-climate-change-3063207-2026-12-17",
-        "https://mausam.imd.gov.in/index_en.php"
-      ],
-      "date": "2026-12-21T01:32:09.846827+00:00"
-    },
-    {
       "title": "Mistral AI Launches Mixtral Models That Top Open‑Weight Benchmarks Outside China",
       "urls": [
         "https://digitimes.com/news/a20261221PD200/mistral-ai-startup-nvidia-cost-cybersecurity.html",
@@ -5142,7 +5131,18 @@
         "https://www.aninews.in/news/business/rising-power-demand-may-accelerate-signing-of-pending-renewable-energy-contracts-in-india-report20261215135627"
       ],
       "date": "2026-12-31T01:31:53.073246+00:00"
+    },
+    {
+      "title": "CoRover.ai Lists BharatGPT Models On IndiaAI AIKosh Platform To Boost Sovereign AI",
+      "urls": [
+        "https://www.moneycontrol.com/technology/corover-s-bharatgpt-models-listed-on-indiaai-s-aikosh-platform-article-14064742.html",
+        "https://indianexpress.com/article/india/india-breaking-news-today-live-updates-30-december-2026-himachal-avalanche-alert-meghalaya-coal-mine-blast-cyberattack-sheikh-hasina-parliament-narendra-modi-rahul-gandhi-11026449",
+        "https://www.expresscomputer.in/news/corovers-bharatgpt-models-listed-on-indiaais-aikosh-platform-following-meity-review/140795",
+        "https://economictimes.indiatimes.com/tech/information-tech/corover-ai-tech-mahindra-partner-on-india-origin-ai/articleshow/134414036.cms",
+        "https://economictimes.indiatimes.com/topic/bharatgpt"
+      ],
+      "date": "2026-12-31T02:02:16.564926+00:00"
     }
   ],
-  "lastUpdated": "2026-12-31T01:31:53.073309+00:00"
+  "lastUpdated": "2026-12-31T02:02:16.564979+00:00"
 }
