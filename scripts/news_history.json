@@ -1,25 +1,6 @@
 {
   "entries": [
     {
-      "title": "Flash focuses on rapid inference, using the same 6.7 billion‑parameter architecture to produce faster outputs while preserving the reasoning depth",
-      "urls": [
-        "https://en.wikipedia.org/wiki/Mistral_AI",
-        "https://casrai.org/news/mistral-5-nano-flash-open-weight-previews-nvidia-2026"
-      ],
-      "date": "2026-12-21T18:31:53.928130+00:00"
-    },
-    {
-      "title": "CMS Issues New AI Guidelines Restricting Medicare Claims Automation to Protect Patients",
-      "urls": [
-        "https://zacks.com/stock/news/3048525/3-medical-info-systems-stocks-for-2027-as-ai-targets-provider-costs",
-        "https://distance.physiology.med.ufl.edu/about/articles/general/7-medical-sciences-trends-shaping-healthcare-in-2026",
-        "https://www.mojeek.com/search?q=healthcare+technology+innovation+AI+medical+news+key+updates+December+2026&fmt=news",
-        "https://beevr.ai/blog/healthcare-ai-regulation-news-december-2026",
-        "https://www.who.int/news/item/07-12-2026-advancing-ai-for-health--from-innovation-to-impact-through-global-collaboration"
-      ],
-      "date": "2026-12-21T19:02:03.292751+00:00"
-    },
-    {
       "title": "IBM Opens Quantum Center in Dayton to Boost Aerospace Research and Local Economy",
       "urls": [
         "https://joineta.org/blog/brief-from-our-chief-superintelligence-officer-week-of-december-21-2026",
@@ -5133,7 +5114,14 @@
         "https://siliconangle.com/2026/10/06/mistral-launches-open-source-mistral-large-4-details-ai-roadmap"
       ],
       "date": "2026-12-31T18:31:49.195620+00:00"
+    },
+    {
+      "title": "Diagnostic Imaging Launches AI Focus Page Covering Heart, Lung and Appendicitis Imaging Advances",
+      "urls": [
+        "https://diagnosticimaging.com/view/advances-in-ai-december-2026"
+      ],
+      "date": "2026-12-31T19:02:14.233021+00:00"
     }
   ],
-  "lastUpdated": "2026-12-31T18:31:49.195680+00:00"
+  "lastUpdated": "2026-12-31T19:02:14.233100+00:00"
 }
