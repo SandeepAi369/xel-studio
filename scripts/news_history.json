@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "Nvidia Acquires Hugging Face for $12.9 Billion to Accelerate Open‑Source AI Platform",
-      "urls": [
-        "https://huggingface.co/blog/state-of-open-models-summer-2026",
-        "https://www.firstpost.com/tech/nvidias-12-9-billion-hugging-face-deal-expands-its-open-source-ai-push-14043015.html",
-        "https://www.livemint.com/ai/what-would-jensen-huang-s-nvidia-exit-mean-for-open-source-ai-hugging-face-ceo-responds-11794555931102.html",
-        "https://huggingface.blog",
-        "https://www.heise.de/news/KI-Modelle-von-OpenAI-haben-Cyberangriff-auf-Hugging-Face-autonom-ausgefuehrt-11372797.html"
-      ],
-      "date": "2026-12-21T14:31:58.195282+00:00"
-    },
-    {
       "title": "Hangzhou AI Health Summit Showcases Responsible Medicine Applications and Clinician Identity Shift",
       "urls": [
         "https://www.paho.org/en/news/14-12-2026-advancing-ai-health-innovation-impact-through-global-collaboration",
@@ -5130,7 +5119,15 @@
         "https://www.servotech.in/blog/ev-policy-updates-in-india-2026"
       ],
       "date": "2026-12-31T14:03:24.101659+00:00"
+    },
+    {
+      "title": "OpenAI Faces California Lawsuit Over Alleged Role in Hugging Face Attack",
+      "urls": [
+        "https://blog.adafruit.com/2026/12/01/state-of-open-source-on-hugging-face-fall-2026",
+        "https://www.bbc.com/news/articles/c6wy4xv2mxglo"
+      ],
+      "date": "2026-12-31T14:32:25.349548+00:00"
     }
   ],
-  "lastUpdated": "2026-12-31T14:03:24.101728+00:00"
+  "lastUpdated": "2026-12-31T14:32:25.349642+00:00"
 }
