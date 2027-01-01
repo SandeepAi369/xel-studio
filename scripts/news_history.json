@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "title": "India Faces Drought Risk as Super El Niño 2026 Threatens Key States",
-      "urls": [
-        "https://en.wikipedia.org/wiki/2026_Pacific_typhoon_season",
-        "https://mausam.imd.gov.in/responsive/monsooninformation.php",
-        "https://indianexpress.com/article/india/el-nino-2026-noaa-forecast-india-impact-10832538",
-        "https://www.livemint.com/news/india/drought-in-delhi-floods-in-chennai-how-super-el-nino-could-impact-india-2026-monsoon-which-cities-will-be-hit-hardest-11778990058786.html",
-        "https://www.cnbctv18.com/india/environment/skymet-warns-of-higher-risk-of-subpar-2026-monsoon-as-el-nino-signals-emerge-ws-l-19796665.htm",
-        "https://www.nature.com/articles/s41558-025-02521-9"
-      ],
-      "date": "2026-12-22T01:33:22.936348+00:00"
-    },
-    {
       "title": "Hugging Face Exposes Coordinated Bot Breach That Compromised Thousands of Model Files",
       "urls": [
         "https://huggingface.co",
@@ -5150,7 +5138,23 @@
         "https://spectrum.ieee.org/topic/climate-tech"
       ],
       "date": "2027-01-01T01:32:15.202298+00:00"
+    },
+    {
+      "title": "India Emerges As Fastest‑Growing Developer Hub With 7.5 Million AI Contributions",
+      "urls": [
+        "https://www.mojeek.com/search?q=Indian+developers+open+source+AI+contributions+news+latest+updates+January+2027&fmt=news",
+        "https://www.ciol.com/news/github-27-million-developers-india-open-source-ai-growth-11720405",
+        "https://www.moneycontrol.com/news/business/indian-developers-are-second-biggest-in-generative-ai-project-contributions-on-github-11712481.html",
+        "https://gdea.substack.com/p/january-2027",
+        "https://analyticsindiamag.com/ai-news-updates/microsoft-github-now-boasts-17-million-indian-developers",
+        "https://ai4indiaweekly.substack.com/p/2027-what-will-happen-to-indias-ai",
+        "https://analyticsindiamag.com/ai-features/30-people-shaping-indian-ai-in-2027",
+        "https://thenewstack.io/ai-models-predictions-2027",
+        "https://timesofindia.indiatimes.com/business/india-business/india-to-become-largest-software-developer-by-2027-ai-fueling-economic-boom-github-ceo/articleshow/112958278.cms",
+        "https://economictimes.indiatimes.com/tech/artificial-intelligence/indias-semiconductor-and-ai-investments-gather-pace-in-2026-focus-shifts-to-execution-in-2027/articleshow/137204471.cms"
+      ],
+      "date": "2027-01-01T02:02:06.285047+00:00"
     }
   ],
-  "lastUpdated": "2027-01-01T01:32:15.202364+00:00"
+  "lastUpdated": "2027-01-01T02:02:06.285111+00:00"
 }
