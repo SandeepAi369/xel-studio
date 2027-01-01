@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "Five AI Labs Release Seven Models In Eleven Days After Two‑Week Pause",
-      "urls": [
-        "https://new.iaidl.org/blog/ai-news-december-2026-models-agents-and-safety-shifts-2026-12-01",
-        "https://modelpick.dev/news/archive/2026-12",
-        "https://contextstudios.ai/blog/open-ai-models-december-2026",
-        "https://aitoolly.com/ai-news/2026-12-22",
-        "https://fourweekmba.com/ai-model-releases-december-2026-seven-in-11-days"
-      ],
-      "date": "2026-12-22T05:02:19.083512+00:00"
-    },
-    {
       "title": "Neurodivergent News Highlights Growing Media Representation and Employment Gains in 2026",
       "urls": [
         "https://neurodivergentnews.co.uk",
@@ -5164,7 +5153,17 @@
         "https://www.indiatoday.in/sports/badminton/story/india-squad-badminton-asia-mixed-team-championships-2027-pv-sindhu-lakshya-sen-3052851-2026-12-03"
       ],
       "date": "2027-01-01T04:32:21.650766+00:00"
+    },
+    {
+      "title": "NVIDIA Develops Two Trillion Parameter LLM Set for 2027 Launch",
+      "urls": [
+        "https://lmmarketcap.com/llm-updates",
+        "https://www.mojeek.com/search?q=open+source+large+language+model+release+news+latest+updates+January+2027&fmt=news",
+        "https://techiehub.blog/best-open-source-llm",
+        "https://en.3dmgame.com/news/15007"
+      ],
+      "date": "2027-01-01T05:02:24.592243+00:00"
     }
   ],
-  "lastUpdated": "2027-01-01T04:32:21.650845+00:00"
+  "lastUpdated": "2027-01-01T05:02:24.592319+00:00"
 }
