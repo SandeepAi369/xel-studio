@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "Fortune noted that these additions raise OpenAI’s annual model releases to 51, illustrating a rapid development cadence that could influence",
-      "urls": [
-        "https://openai.com/news",
-        "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
-        "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year"
-      ],
-      "date": "2026-12-22T22:02:07.622983+00:00"
-    },
-    {
       "title": "War Drives Gasoline Prices Sky High, Threatening US Offshore Wind Projects",
       "urls": [
         "https://www.mojeek.com/search?q=climate+technology+clean+energy+innovation+news+fresh+announcements+December+2026&fmt=news",
@@ -5285,7 +5276,19 @@
         "https://moneycontrol.com/news/business/stocks/it-q3-earnings-preview-nomura-expects-infosys-to-cut-fy27-guidance-sees-midcaps-outperforming-largecaps-14114907.html"
       ],
       "date": "2027-01-01T22:02:04.988850+00:00"
+    },
+    {
+      "title": "Axpo Signs Three Agreements With Zelestra to Launch Hybrid Solar Battery Projects",
+      "urls": [
+        "https://renewanews.com/briefing/2027-01-01",
+        "https://www.mojeek.com/search?q=renewable+energy+solar+wind+power+news+latest+updates+January+2027&fmt=news",
+        "https://en.wikipedia.org/wiki/Wind_power_in_the_Netherlands",
+        "https://stellarsolar.net/2026/12/30/sdge-january-2027-rate-change-solar",
+        "https://abc10.com/article/money/consumer/pge-bills-are-going-down-in-january-2027-heres-how-much-customers-could-save/103-83bbcfb8-d317-48f2-a8c0-0c68943353ef",
+        "https://energymagz.com"
+      ],
+      "date": "2027-01-01T22:31:55.007675+00:00"
     }
   ],
-  "lastUpdated": "2027-01-01T22:02:04.988917+00:00"
+  "lastUpdated": "2027-01-01T22:31:55.007757+00:00"
 }
