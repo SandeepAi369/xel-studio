@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "SpaceX Delays Final Starship Launch After Fuel Leak Halts Countdown",
-      "urls": [
-        "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt",
-        "https://www.nasa.gov/news/recently-published",
-        "https://www.space.com/space-exploration/launches-spacecraft",
-        "https://usnews.com/news/us/articles/2026-12-20/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship"
-      ],
-      "date": "2026-12-22T03:32:36.857668+00:00"
-    },
-    {
       "title": "OpenAI Launches Voyager Model Offering Advanced AI Capabilities to Select Companies",
       "urls": [
         "https://openai.com/index/gpt-6-astra",
@@ -5164,7 +5154,23 @@
         "https://zacks.com/stock/news/3052972/3-undervalued-tech-stocks-for-2027-with-an-earnings-recovery-to-watch"
       ],
       "date": "2027-01-01T03:31:42.639096+00:00"
+    },
+    {
+      "title": "Samsung Unveils First Humanoid Robot Prototype at CES, Signaling New Market Push",
+      "urls": [
+        "https://www.digitaltrends.com/home/lg-cloid-bipedal-humanoid-robot-ces-2027",
+        "https://www.mojeek.com/search?q=robotics+automation+humanoid+robot+news+fresh+announcements+January+2027&fmt=news",
+        "https://www.newsbytesapp.com/news/science/samsung-to-debut-humanoid-robot-prototype-at-ces-in-january-2027/tldr",
+        "https://www.techrepublic.com/article/news-humanoid-robots-2027-real-world-deployment",
+        "https://www.originofbots.com/articles/top-10-humanoid-robot-companies-in-2026-ranked-by-technology-real-world-deployments-market-impact",
+        "https://autonomousfuture.co/news/humanoid-robots-2027",
+        "https://finance.yahoo.com/technology/ai/articles/humanoid-robots-could-mainstream-2027-163006879.html",
+        "https://www.humanoid.press/humanoid-daily",
+        "https://www.mtu.edu/academics/robotics/what",
+        "https://roboticsandautomationnews.com/2026/12/16/pudu-robotics-ces-2027-humanoid-d7-tomo-s/108776"
+      ],
+      "date": "2027-01-01T04:01:58.371847+00:00"
     }
   ],
-  "lastUpdated": "2027-01-01T03:31:42.639155+00:00"
+  "lastUpdated": "2027-01-01T04:01:58.371884+00:00"
 }
