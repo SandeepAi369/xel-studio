@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "American Printing House Hosts Four-Hour Virtual National Coding Symposium for DeafBlind Community",
-      "urls": [
-        "https://www.tavip.org.uk/tavip-december-2026-news-and-updates",
-        "https://www.mojeek.com/search?q=visually+impaired+blind+students+assistive+technology+news+key+updates+December+2026&fmt=news",
-        "https://www.aph.org",
-        "https://www.tandfonline.com/doi/pdf/10.1080/10400435.2026.2636752"
-      ],
-      "date": "2026-12-22T09:32:07.737316+00:00"
-    },
-    {
       "title": "CoRover Unveils BharatGPT Mini Compact Transformer Language Model for Indian Text Applications",
       "urls": [
         "https://analyticsindiamag.com/ai-features/indian-llms-2026-scorecard-what-shipped-and-what-stalled",
@@ -5208,7 +5198,15 @@
         "https://theprint.in/feature/disability-census-2027-avoid-leaving-indias-missing-millions/3074537"
       ],
       "date": "2027-01-01T09:31:47.184323+00:00"
+    },
+    {
+      "title": "Mistral AI Deploys Language Model Architecture for Vehicle Stress Simulation with Stellantis",
+      "urls": [
+        "https://docs.mistral.ai",
+        "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics"
+      ],
+      "date": "2027-01-01T10:02:11.744727+00:00"
     }
   ],
-  "lastUpdated": "2027-01-01T09:31:47.184380+00:00"
+  "lastUpdated": "2027-01-01T10:02:11.744818+00:00"
 }
