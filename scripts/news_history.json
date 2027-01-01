@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "Conservationists call for immediate surveys across Fiji’s islands",
-      "urls": [
-        "https://www.sciencedaily.com/news/earth_climate/biodiversity",
-        "https://en.wikipedia.org/wiki/Endangered_Species_Act_of_1973",
-        "https://wfhb.org/eco-report-december-18th-2026",
-        "https://www.worldwildlife.org/news/stories/conservation-highlights-of-2026"
-      ],
-      "date": "2026-12-22T14:02:26.016094+00:00"
-    },
-    {
       "title": "Mistral AI Releases Mistral 5 Nano and Flash Models to Expand Open-Weight Ecosystem",
       "urls": [
         "https://www.digitimes.com/news/a20261221PD200/mistral-ai-startup-nvidia-cost-cybersecurity.html",
@@ -5237,7 +5227,20 @@
         "https://accuweather.com/en/winter-weather/california-faces-blizzards-flooding-and-mudslides-into-2027-with-major-travel-disruptions/1981631"
       ],
       "date": "2027-01-01T14:02:02.368742+00:00"
+    },
+    {
+      "title": "CoRover.ai Launches BharatGPT as India’s First Indigenous Generative AI Service",
+      "urls": [
+        "https://www.livemint.com/money/personal-finance/are-sbi-hdfc-icici-and-pnb-branches-closed-across-india-on-new-years-day-1-january-2027-check-rbi-bank-holiday-list-11798763768977.html",
+        "https://www.business-standard.com/india-news/new-year-on-jan-1-2027-know-what-is-open-closed-today-india-check-list-nc-127010100322_1.html",
+        "https://www.jagranjosh.com/general-knowledge/new-year-january-1-2027-holiday-or-working-day-in-delhi-maharashtra-telangana-uttar-pradesh-haryana-check-what-is-open-and-closed-in-india-1820015429-1",
+        "https://timesofindia.indiatimes.com/gadgets-news/bharatgpt-hanooman-all-you-need-to-know-about-the-ai-model-developed-by-reliance-and-9-iits-across-the-country/articleshow/107879328.cms",
+        "https://m.timesofindia.com/india/coroverai-unveils-bharatgpt-indias-first-indigenous-generative-ai-llm/articleshow/106888408.cms",
+        "https://unite4india.com/digital-india/open-source-development-india-linux-kernel-bharatgpt",
+        "https://analyticsindiamag.com/ai-features/bharatgpt-neysa-lay-out-indias-strong-push-for-ai-independence"
+      ],
+      "date": "2027-01-01T14:32:23.136586+00:00"
     }
   ],
-  "lastUpdated": "2027-01-01T14:02:02.368813+00:00"
+  "lastUpdated": "2027-01-01T14:32:23.136673+00:00"
 }
