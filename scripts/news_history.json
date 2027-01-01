@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "Mistral AI Releases Mistral 5 Nano and Flash Models to Expand Open-Weight Ecosystem",
-      "urls": [
-        "https://www.digitimes.com/news/a20261221PD200/mistral-ai-startup-nvidia-cost-cybersecurity.html",
-        "https://www.tagesschau.de/wirtschaft/digitales/mistral-arthur-mensch-100.html",
-        "https://mistral.ai/news/mistral-5",
-        "https://www.forbes.com/sites/iainmartin/2026/04/16/how-frances-mistral-built-a-14-billion-ai-empire-by-not-being-american",
-        "https://techtimes.com/articles/332811/20261221/mistral-5-flash-preview-tops-non-chinese-open-models-firms-above-1b-revenue-must-buy-license.htm"
-      ],
-      "date": "2026-12-22T14:32:33.640777+00:00"
-    },
-    {
       "title": "Modern Healthcare Launches Live AI Healthcare Tracking Updates for Industry Professionals",
       "urls": [
         "https://www.healthitanswers.net/ai-in-healthcare-news-and-updates-december-2026",
@@ -5240,7 +5229,21 @@
         "https://analyticsindiamag.com/ai-features/bharatgpt-neysa-lay-out-indias-strong-push-for-ai-independence"
       ],
       "date": "2027-01-01T14:32:23.136586+00:00"
+    },
+    {
+      "title": "National Centre for Disease Control Launches CD Alert Newsletter to Boost Disease Control Efforts",
+      "urls": [
+        "https://thehindu.com/news/top-news-of-the-day-january-1-2027/article71880384.ece",
+        "https://indianexpress.com/article/upsc-current-affairs/upsc-key-avalanche-gdp-back-series-and-foreign-secretary-of-india-11029704",
+        "https://www.mojeek.com/search?q=India+public+health+WHO+disease+prevention+news+top+stories+January+2027&fmt=news",
+        "https://www.who.int/india/news-room",
+        "https://www.who.int/india",
+        "https://ncdc.mohfw.gov.in",
+        "https://www.cdc.gov/global-health/impact/featured-stories-india.html",
+        "https://indiatoday.in/health/story/preventive-health-check-ups-essential-screenings-2027-3072610-2027-01-01"
+      ],
+      "date": "2027-01-01T15:01:58.771336+00:00"
     }
   ],
-  "lastUpdated": "2027-01-01T14:32:23.136673+00:00"
+  "lastUpdated": "2027-01-01T15:01:58.771400+00:00"
 }
