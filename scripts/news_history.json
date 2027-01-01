@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "CoRover Unveils BharatGPT Mini Compact Transformer Language Model for Indian Text Applications",
-      "urls": [
-        "https://analyticsindiamag.com/ai-features/indian-llms-2026-scorecard-what-shipped-and-what-stalled",
-        "https://aikosh.indiaai.gov.in/home/models/details/corover_bharatgpt_mini.html",
-        "https://www.educationtimes.com/news/school-assembly-news-headlines-for-22-december-2026-top-india-international-sports-and-business-updates/articleshow/136921474.cms"
-      ],
-      "date": "2026-12-22T10:02:26.245970+00:00"
-    },
-    {
       "title": "Delhi EV Registrations Surge 51.8 Percent As New Policy Boosts Demand",
       "urls": [
         "https://www.mojeek.com/search?q=India+electric+vehicle+EV+adoption+policy+news+this+week+December+2026&fmt=news",
@@ -5206,7 +5197,22 @@
         "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics"
       ],
       "date": "2027-01-01T10:02:11.744727+00:00"
+    },
+    {
+      "title": "India Mandates Domestic Solar Cells for New Projects to Boost Local Manufacturing",
+      "urls": [
+        "https://www.reuters.com/business/energy/solar",
+        "https://www.mojeek.com/search?q=renewable+energy+solar+wind+power+news+news+today+January+2027&fmt=news",
+        "https://thehindu.com/news/national/govt-expenditure-on-solar-energy-development-rises-while-wind-and-hydro-spends-fall/article71872752.ece",
+        "https://powermag.com/power-digest-january-2027",
+        "https://solarquarter.com/2026/12/18/indonesias-pln-to-launch-1275-mw-gigawatt-scale-wind-energy-tender-in-january-2027",
+        "https://www.eia.gov/todayinenergy/detail.php?id=67005",
+        "https://www.deloitte.com/us/en/insights/industry/renewable-energy/renewable-energy-industry-outlook.html",
+        "https://www.eurasiareview.com/08122026-turkeys-energy-outlook-for-2027-energy-security-domestic-hydrocarbons-and-climate-diplomacy-analysis",
+        "https://cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html"
+      ],
+      "date": "2027-01-01T10:31:47.558338+00:00"
     }
   ],
-  "lastUpdated": "2027-01-01T10:02:11.744818+00:00"
+  "lastUpdated": "2027-01-01T10:31:47.558402+00:00"
 }
