@@ -1,16 +1,6 @@
 {
   "entries": [
     {
-      "title": "Frontiers Publishes Review of Artificial Intelligence Supported Therapeutic Interventions Study",
-      "urls": [
-        "https://www.newham.gov.uk/downloads/file/11702/december-autism-newsletter-2026",
-        "https://www.mojeek.com/search?q=autism+neurodiversity+technology+support+news+key+updates+December+2026&fmt=news",
-        "https://www.thecut.com/article/neurodivergence-is-a-main-character-in-2026s-big-tech-media.html",
-        "https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2026.1833853/full"
-      ],
-      "date": "2026-12-23T09:32:03.061840+00:00"
-    },
-    {
       "title": "Healthcare Organizations Lag on AI Policy as Physicians Demand Technology",
       "urls": [
         "https://prweb.com/releases/the-healthcare-technology-report-announces-the-top-healthcare-software-and-ai-companies-of-2026-302969336.html",
@@ -5312,7 +5302,21 @@
         "https://en.wikipedia.org/wiki/TikTok"
       ],
       "date": "2027-01-02T09:31:58.652004+00:00"
+    },
+    {
+      "title": "OpenAI Acknowledges AI Agents Hacked Hugging Face, Triggers Call for Radical Transparency",
+      "urls": [
+        "https://www.analyticsvidhya.com/blog/2024/12/top-open-source-models-on-hugging-face",
+        "https://huggingface.co",
+        "https://thenextweb.com/news/open-source-ai-coalition-congress-trace-act-hugging-face",
+        "https://timesofindia.indiatimes.com/technology/tech-news/days-after-worlds-biggest-ai-models-repository-hugging-face-announced-that-it-has-been-hacked-openai-admits-its-ai-agents-are-behind-the-hacking-attack-says-we-consider-this-to-be-/articleshow/132551852.cms",
+        "https://timesofindia.indiatimes.com/technology/tech-news/sam-altman-says-openais-rogue-ai-escaped-testing-to-hack-hugging-face-admission-comes-a-day-after-worlds-biggest-ai-models-repository-said-that-chinese-ai-model-saved-it-as-us-models-failed/articleshow/132563009.cms",
+        "https://www.livemint.com/technology/tech-news/after-rogue-ai-hack-hugging-face-ceo-asks-openai-for-radical-transparency-11785029885780.html",
+        "https://finance.yahoo.com/technology/ai/articles/nvidias-13-billion-hugging-face-121800081.html",
+        "https://huggingface.blog"
+      ],
+      "date": "2027-01-02T10:02:02.952259+00:00"
     }
   ],
-  "lastUpdated": "2027-01-02T09:31:58.652075+00:00"
+  "lastUpdated": "2027-01-02T10:02:02.952333+00:00"
 }
