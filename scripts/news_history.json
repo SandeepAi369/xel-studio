@@ -1,15 +1,6 @@
 {
   "entries": [
     {
-      "title": "India Research Section Launches Centralized Repository for Official Notices Nationwide",
-      "urls": [
-        "https://ehealth.eletsonline.com/2026/12/new-aiims-3-crore-diagnostic-tests",
-        "https://indianexpress.com/about/delhi-aiims",
-        "https://research.aiims.edu/notices"
-      ],
-      "date": "2026-12-23T15:02:30.393135+00:00"
-    },
-    {
       "title": "Meity Government Technology Policy India Digital Recent Highlights December 2026 — Latest Developments and Key Updates",
       "urls": [
         "https://government.economictimes.indiatimes.com/news/digital-india/india-ai-impact-summit-2026-meitys-vision-for-ai-semiconductors-and-digital-governance/126342770",
@@ -5332,7 +5323,21 @@
         "https://tateeda.com/blog/healthcare-technology-trends"
       ],
       "date": "2027-01-02T15:02:15.112710+00:00"
+    },
+    {
+      "title": "ISRO Schedules Fourteen Launches in 2027 Including Gaganyaan Crewed Mission",
+      "urls": [
+        "https://indianmasterminds.com/news/gaganyaan-mission-g1-launch-update-263375",
+        "https://economictimes.indiatimes.com/news/india/india-now-a-technology-provider-isro-chief-on-gaganyaan-pslv-2027-launch-and-space-ambitions/videoshow/136123335.cms",
+        "https://theweek.in/news/sci-tech/2027/01/01/global-and-indian-space-industry-trends-2027.html",
+        "https://indianmasterminds.com/news/isro-2027-plan-space-mission-expansion-262904",
+        "https://www.isro.gov.in/recent_updates.html",
+        "https://hindustantimes.com/india-news/isro-plans-14-launches-in-2027-no-disruptions-in-space-sector-centre-in-lok-sabha-101798622589328.html",
+        "https://indianspacehub.com/news",
+        "https://thehindu.com/news/national/isro-plans-14-launches-in-2027-minister-jitendra-singh/article71872358.ece"
+      ],
+      "date": "2027-01-02T15:31:52.791931+00:00"
     }
   ],
-  "lastUpdated": "2027-01-02T15:02:15.112779+00:00"
+  "lastUpdated": "2027-01-02T15:31:52.792000+00:00"
 }
