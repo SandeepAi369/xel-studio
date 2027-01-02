@@ -1,18 +1,6 @@
 {
   "entries": [
     {
-      "title": "Delhi Faces Spike In Air Pollution As Early Winter Levels Reach Three-Year High",
-      "urls": [
-        "https://business-standard.com/amp/india-news/delhi-ncr-air-pollution-very-poor-aqi-calm-winds-december-forecast-126122100661_1.html",
-        "https://livemint.com/news/india/delhi-weather-today-imd-forecasts-moderate-fog-temperatures-to-reach-23-c-aqi-remains-very-poor-11797996494643.html",
-        "https://hindustantimes.com/india-news/dense-fog-envelops-parts-of-delhi-ncr-aqi-remains-very-poor-weather-pollution-update-101797997777034.html",
-        "https://economictimes.indiatimes.com/news/india/delhis-decades-long-battle-against-air-pollution-from-dusty-skies-to-ai-powered-monitoring/articleshow/135170029.cms",
-        "https://newdelhitimes.com/delhi-air-quality-very-poor-december-22-2026",
-        "https://thehindu.com/news/cities/Delhi/citys-early-winter-air-pollution-highest-in-3-years-study/article71691227.ece"
-      ],
-      "date": "2026-12-23T14:02:12.789405+00:00"
-    },
-    {
       "title": "BenchLM.ai Publishes Comprehensive 2026 Open‑Source LLM Leaderboard Ranking Ninety‑Five Models",
       "urls": [
         "https://llm-stats.com/ai-news",
@@ -5335,7 +5323,17 @@
         "https://timesofindia.indiatimes.com/city/delhi/delhi-air-pollution-live-updates-toxic-air-aqi-level-grap-4-restrictions-schools-private-offices/liveblog/115468723.cms"
       ],
       "date": "2027-01-02T14:01:59.426590+00:00"
+    },
+    {
+      "title": "Jammu and Kashmir Avalanche Claims 72 Lives as Inquiry Ordered Into Mitigation Delays",
+      "urls": [
+        "https://www.thehindu.com/news/top-news-of-the-day-january-1-2027/article71880384.ece",
+        "https://thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
+        "https://bharatgpt.ai",
+        "https://aitoolsrecap.com/Blog/ai-news-january-2-2027"
+      ],
+      "date": "2027-01-02T14:31:48.734002+00:00"
     }
   ],
-  "lastUpdated": "2027-01-02T14:01:59.426646+00:00"
+  "lastUpdated": "2027-01-02T14:31:48.734071+00:00"
 }
