@@ -1,17 +1,6 @@
 {
   "entries": [
     {
-      "title": "Texas A&M Researchers Launch DreAMS AI Tool to Personalize Patient Treatment Plans",
-      "urls": [
-        "https://time.com/article/2026/12/21/ai-industry-backlash-future",
-        "https://stories.tamu.edu/news/2026/12/22/researchers-develop-ai-tool-to-help-doctors-personalize-treatment-plans",
-        "https://www.onedayadvisor.com/2026/12/AI-medicine.html",
-        "https://medicine.stanford.edu/news/stories/2026/01/clinical-ai-has-boomed.html",
-        "https://www.onedaymd.com/2026/12/biggest-medical-breakthroughs.html"
-      ],
-      "date": "2026-12-23T11:02:43.204181+00:00"
-    },
-    {
       "title": "Google Funds IIT Kharagpur AI Centre With $5 Million to Boost Indigenous Technology",
       "urls": [
         "https://www.livemint.com/news/trends/who-is-vidhya-parshuramkar-iit-graduate-s-millet-innovation-earns-her-a-place-on-time-s-100-next-india-2026-list-11795271566009.html",
@@ -5325,7 +5314,18 @@
         "https://timesofindia.indiatimes.com/city/vijayawada/demand-for-additional-aiims-gains-ground-to-strengthen-rayalaseema-healthcare/articleshow/137231614.cms"
       ],
       "date": "2027-01-02T11:02:29.009795+00:00"
+    },
+    {
+      "title": "Google Reports Hacker Theft of Two Gemini AI Model Codes",
+      "urls": [
+        "https://deepmind.google/blog",
+        "https://cbc.ca/news/business/google-gemini-hack-9.7477071",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+        "https://deepmind.google/research",
+        "https://deepmind.google/models/gemini"
+      ],
+      "date": "2027-01-02T11:31:44.098767+00:00"
     }
   ],
-  "lastUpdated": "2027-01-02T11:02:29.009831+00:00"
+  "lastUpdated": "2027-01-02T11:31:44.098835+00:00"
 }
