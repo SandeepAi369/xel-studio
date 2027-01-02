@@ -1,20 +1,6 @@
 {
   "entries": [
     {
-      "title": "Nasdaq Slides 1.2 Percent as Nvidia Drag Lowers Tech Stocks",
-      "urls": [
-        "https://americanbankingnews.com/2026/12/22/top-technology-stocks-to-follow-now-december-20th.html",
-        "https://fool.com/investing/2026/12/21/2-tech-stocks-buy-december-hold-for-10-years",
-        "https://zacks.com/stock/news/3048663/company-news-for-dec-22-2026",
-        "https://nasdaq.com/articles/top-stock-picks-week-december-21-2026",
-        "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
-        "https://analysisofficial.substack.com/p/after-hours-technology-earnings-monday-31e",
-        "https://zacks.com/commentary/3047330/tech-stocks-rebound-here-are-5-top-ranked-names-to-watch?art_rec=home-home-trending_topics_latest-ID15-txt-3047330",
-        "https://www.zacks.com/featured-articles/461/best-growth-stocks"
-      ],
-      "date": "2026-12-23T03:33:57.485936+00:00"
-    },
-    {
       "title": "LogRocket Publishes AI Tool Rankings Highlighting GPT‑6.2 Sol’s Cost‑Effective Performance",
       "urls": [
         "https://blog.logrocket.com/ai-dev-tool-power-rankings",
@@ -5294,7 +5280,18 @@
         "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
       ],
       "date": "2027-01-02T03:31:45.036301+00:00"
+    },
+    {
+      "title": "FourWeekMBA Announces 20 AI Models Shutting Down Across Five Dates",
+      "urls": [
+        "https://martech.org/the-latest-ai-powered-martech-news-and-releases",
+        "https://rssdsaisection.substack.com/p/january-2027-newsletter",
+        "https://www.mojeek.com/search?q=generative+AI+tools+products+launches+today+new+developments+January+2027&fmt=news",
+        "https://new.iaidl.org/blog/ai-january-2027-models-regulations-and-skills-2027-01-01",
+        "https://fourweekmba.com/models-shutting-down-january-2027-openai-anthropic-google"
+      ],
+      "date": "2027-01-02T04:02:02.683785+00:00"
     }
   ],
-  "lastUpdated": "2027-01-02T03:31:45.036363+00:00"
+  "lastUpdated": "2027-01-02T04:02:02.683849+00:00"
 }
